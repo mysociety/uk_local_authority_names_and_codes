@@ -137,3 +137,21 @@ def test_valid_replaced_by(both_dfs: list[pd.DataFrame]):
         valid_authorities = df["local-authority-code"]
         df["replaced-by"] = df["replaced-by"].dropna()
         assert ~(df["replaced-by"].isin(valid_authorities)).any() == False
+
+
+def test_county_region_matches_districts():
+    """
+    A county council should be in the same region as its current districts
+    """
+    source = top_level / "data" / "source" / "local-authority-info.json"
+    df = pd.read_json(source, dtype=False)
+    current = df[df["end-date"] == ""]
+    regions = current.set_index("local-authority-code")["region"]
+    districts = current[current["county-la"] != ""]
+    county_regions = districts["county-la"].map(regions)
+    mismatched = districts[
+        county_regions.notna() & (county_regions != districts["region"])
+    ]
+    assert mismatched.empty, mismatched[
+        ["local-authority-code", "region", "county-la"]
+    ].to_dict("records")
