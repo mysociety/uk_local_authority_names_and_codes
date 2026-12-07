@@ -137,3 +137,26 @@ def test_valid_replaced_by(both_dfs: list[pd.DataFrame]):
         valid_authorities = df["local-authority-code"]
         df["replaced-by"] = df["replaced-by"].dropna()
         assert ~(df["replaced-by"].isin(valid_authorities)).any() == False
+
+
+def test_combined_authority_codes_exist():
+    """
+    Every council's combined-authority code should be a combined authority
+    (or the GLA) in the source file.
+    """
+    import json
+
+    source = top_level / "data" / "source" / "local-authority-info.json"
+    authorities = json.loads(source.read_text())
+    combined = {
+        a["local-authority-code"]
+        for a in authorities
+        if a["local-authority-type-name"]
+        in ("Combined authority", "Strategic Regional Authority")
+    }
+    unknown = {
+        a["local-authority-code"]: a["combined-authority"]
+        for a in authorities
+        if a["combined-authority"] and a["combined-authority"] not in combined
+    }
+    assert unknown == {}

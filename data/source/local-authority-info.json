@@ -842,7 +842,7 @@
         "region": "North West",
         "local-authority-type-name": "Unitary authority",
         "county-la": "",
-        "combined-authority": "",
+        "combined-authority": "CWCA",
         "alt-names": [
             "Warrington",
             "Warrington UA",
@@ -3893,6 +3893,40 @@
         ],
         "former-gss-codes": [],
         "notes": ""
+    },
+    {
+        "local-authority-code": "CUCA",
+        "official-name": "Cumbria Combined Authority",
+        "nice-name": "Cumbria CA",
+        "gss-code": "E47000020",
+        "start-date": "2026-02-24",
+        "end-date": "",
+        "replaced-by": "",
+        "nation": "England",
+        "region": "North West",
+        "local-authority-type-name": "Combined authority",
+        "county-la": "",
+        "combined-authority": "",
+        "alt-names": [],
+        "former-gss-codes": [],
+        "notes": "Mayoral functions come into force on 2027-05-10"
+    },
+    {
+        "local-authority-code": "CWCA",
+        "official-name": "Cheshire and Warrington Combined Authority",
+        "nice-name": "Cheshire and Warrington CA",
+        "gss-code": "E47000019",
+        "start-date": "2026-02-24",
+        "end-date": "",
+        "replaced-by": "",
+        "nation": "England",
+        "region": "North West",
+        "local-authority-type-name": "Combined authority",
+        "county-la": "",
+        "combined-authority": "",
+        "alt-names": [],
+        "former-gss-codes": [],
+        "notes": "Mayoral functions come into force on 2027-05-10"
     },
     {
         "local-authority-code": "DTCA",
@@ -7580,7 +7614,7 @@
         "region": "North West",
         "local-authority-type-name": "Unitary authority",
         "county-la": "",
-        "combined-authority": "",
+        "combined-authority": "CUCA",
         "alt-names": [
             "Westmorland and Furness Council",
             "westmorland and furness Council"
@@ -7600,7 +7634,7 @@
         "region": "North West",
         "local-authority-type-name": "Unitary authority",
         "county-la": "",
-        "combined-authority": "",
+        "combined-authority": "CUCA",
         "alt-names": [
             "Cumberland",
             "cumberland"
@@ -8255,7 +8289,7 @@
         "region": "North West",
         "local-authority-type-name": "Unitary authority",
         "county-la": "",
-        "combined-authority": "",
+        "combined-authority": "CWCA",
         "alt-names": [
             "Cheshire West and Chester",
             "Cheshire West And Chester UA"
@@ -8275,7 +8309,7 @@
         "region": "North West",
         "local-authority-type-name": "Unitary authority",
         "county-la": "",
-        "combined-authority": "",
+        "combined-authority": "CWCA",
         "alt-names": [
             "Cheshire East",
             "Cheshire East UA"
