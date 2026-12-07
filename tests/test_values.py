@@ -155,3 +155,26 @@ def test_county_region_matches_districts():
     assert mismatched.empty, mismatched[
         ["local-authority-code", "region", "county-la"]
     ].to_dict("records")
+
+
+def test_combined_authority_codes_exist() -> None:
+    """
+    Every council's combined-authority code should be a combined authority
+    (or the GLA) in the source file.
+    """
+    import json
+
+    source = top_level / "data" / "source" / "local-authority-info.json"
+    authorities = json.loads(source.read_text())
+    combined = {
+        a["local-authority-code"]
+        for a in authorities
+        if a["local-authority-type-name"]
+        in ("Combined authority", "Strategic Regional Authority")
+    }
+    unknown = {
+        a["local-authority-code"]: a["combined-authority"]
+        for a in authorities
+        if a["combined-authority"] and a["combined-authority"] not in combined
+    }
+    assert unknown == {}
