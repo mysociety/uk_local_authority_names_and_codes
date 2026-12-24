@@ -92,3 +92,62 @@ def test_combined_authority_start_dates(
                 assert register[member]["combined-authority"] == (
                     code if include else ""
                 )
+
+
+@pytest.mark.parametrize(
+    ("as_of", "active"), [(date(2027, 3, 31), False), (date(2027, 4, 1), True)]
+)
+def test_surrey_reorganisation(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, as_of: date, active: bool
+) -> None:
+    """
+    Switch Surrey councils and their LSOAs together, leaving Wokingham unchanged.
+    """
+    interim = tmp_path / "interim"
+    interim.mkdir()
+    monkeypatch.setattr(build, "data_dir", tmp_path)
+    monkeypatch.setattr(build, "current_package", tmp_path)
+    build.create_overall_file(dest=interim, as_of=as_of)
+    build.create_without_future(as_of=as_of)
+    build.lsoa_to_registry()
+
+    successors = {
+        **dict.fromkeys(["ELM", "EPS", "MOL", "REI", "TAN"], "ESY"),
+        **dict.fromkeys(["GRT", "RUN", "SPE", "SUR", "WAE", "WOI"], "WSY"),
+        "SRY": "ESY,WSY",
+    }
+    for path, include in [
+        (interim / "uk_local_authorities_future.json", True),
+        (tmp_path / "uk_local_authorities_current.json", active),
+    ]:
+        register = {
+            row["local-authority-code"]: row for row in json.loads(path.read_text())
+        }
+        for code in ("ESY", "WSY"):
+            assert (code in register) == include
+            if include:
+                assert register[code]["start-date"] == "2027-04-01"
+                assert register[code]["current-authority"] is active
+        for code, successor in successors.items():
+            assert register[code]["current-authority"] is not active
+            assert register[code]["end-date"] == ("2027-04-01" if include else "")
+            assert register[code]["replaced-by"] == (successor if include else "")
+        assert register["WOK"]["current-authority"]
+        assert register["WOK"]["replaced-by"] == ""
+
+    source = build.top_level / "data" / "source" / "lsoa_la_2021.csv"
+    with (
+        source.open() as original,
+        (tmp_path / "lookup_lsoa_to_registry.csv").open() as result,
+    ):
+        lookup = {
+            row["lsoa"]: row["local-authority-code"] for row in csv.DictReader(result)
+        }
+        checked: set[str] = set()
+        for row in csv.DictReader(original):
+            district = row["local-authority-code"]
+            if district in successors or district == "WOK":
+                checked.add(district)
+                expected = successors.get(district, district) if active else district
+                assert lookup[row["lsoa"]] == expected
+        assert checked == (set(successors) - {"SRY"}) | {"WOK"}
