@@ -8,10 +8,10 @@ Lookup between the many, many different ways of naming and coding UK local autho
 
 If you ever try to match UK local authority statistics against each other you'll quickly find your efforts frustrated by inconsistent uses of official codes and different versions of LA names. These lookups are an on-going tool to help translate between these. 
 
-To update this information, update the files in the `data\source` folder:
+To update this information, update the files in the `data/source` folder:
 
-* `data\source\local-authority-info.json` is the core file, with most key relational information. 
-* `data\source\lookups` contains csvs which will be merged on the basis of keys in the main file. This is mostly for lookups between ID schemes. 
+* `data/source/local-authority-info.json` is the core file, with most key relational information.
+* `data/source/lookups` contains csvs which will be merged on the basis of keys in the main file. This is mostly for lookups between ID schemes.
 
 Updating these files and pushing to github will trigger a rebuild and test of the output files.
 
@@ -24,13 +24,12 @@ The output files available are in the `data` directory:
 
 ## Testing offline
 
-Follow steps in 'Set up package for local testing'
-Run `dataset build --all` to generate the package data, you can then use `dataset validate --all` to check underlying tests are met.
+Initialise the submodule, then build and validate both packages with uv.
 
-## Set up package for local testing
 ```sh
 git submodule update --init --recursive
-poetry install
+uv run dataset build --all
+uv run dataset validate --all
 ```
 
 ## What is 'local-authority-code'
