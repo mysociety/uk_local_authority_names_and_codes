@@ -1,11 +1,12 @@
 title: Name to local authority code lookup
-description: >-
-  Official and alternative names for current and selected former UK councils,
-  with one row for each name and council code pairing. Several councils can
-  share a name. For example, Somerset can mean Somerset County Council or
-  Somerset Council. The date, location and type of council can help distinguish
-  them.
+description: Official and alternative names for current and selected former UK
+  councils, with one row for each name and council code pairing. Several
+  councils can share a name. For example, Somerset can mean Somerset County
+  Council or Somerset Council. The date, location and type of council can help
+  distinguish them.
 custom:
+  use_for:
+  - Match council names in a spreadsheet
   row_count: 1785
 path: lookup_name_to_registry.csv
 name: lookup_name_to_registry

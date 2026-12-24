@@ -1,10 +1,11 @@
 title: GSS to local authority code lookup
-description: >-
-  This table links UK statistical geography codes (GSS codes) to the councils
-  that cover those areas. Each row pairs a council with a current or former
-  geography code, where available. A council can have several rows as its
+description: This table links UK statistical geography codes (GSS codes) to the
+  councils that cover those areas. Each row pairs a council with a current or
+  former geography code, where available. A council can have several rows as its
   boundaries change, so matching by council alone can repeat figures.
 custom:
+  use_for:
+  - Match current or historical GSS codes to councils
   row_count: 488
 path: lookup_gss_to_registry.csv
 name: lookup_gss_to_registry
@@ -17,11 +18,11 @@ schema:
   fields:
   - name: gss-code
     type: string
-    description: >-
-      A GSS code for an area served by a council, including counties and
-      combined authorities. The codes cover different boundary years and have no
-      recorded dates of use. A blank means the code is missing. A reliable match
-      depends on the individual code, the date and the tier of local government.
+    description: A GSS code for an area served by a council, including counties
+      and combined authorities. The codes cover different boundary years and
+      have no recorded dates of use. A blank means the code is missing. A
+      reliable match depends on the individual code, the date and the tier of
+      local government.
     constraints:
       unique: false
     example: E06000001

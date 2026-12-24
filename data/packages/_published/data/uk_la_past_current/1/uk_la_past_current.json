@@ -1,7 +1,7 @@
 {
     "name": "uk_la_past_current",
     "title": "UK Local Authorities (past and current)",
-    "description": "A dataset that includes current and some past local authorities",
+    "description": "A register of current and selected former local authorities across the UK, with their names, codes and dates of operation where known. You can look up a council by name, GSS code or 2011 small area, follow changes in local government and match council records across datasets.",
     "version": "1.9.0",
     "keywords": [
         "UK Local data",
@@ -23,38 +23,65 @@
     ],
     "resources": [
         {
-            "title": "GSS to local authority code lookup",
-            "description": "Dataset that maps current and past gss codes (e.g. E07000239) for an area to the ID for the council.",
-            "custom": {
-                "row_count": 488
-            },
             "name": "lookup_gss_to_registry",
-            "profile": "tabular-data-resource",
-            "format": "json",
-            "hashing": "md5",
-            "encoding": "utf-8",
+            "title": "GSS to local authority code lookup",
+            "description": "This table links UK statistical geography codes (GSS codes) to the councils that cover those areas. Each row pairs a council with a current or former geography code, where available. A council can have several rows as its boundaries change, so matching by council alone can repeat figures.",
+            "custom": {
+                "row_count": 488,
+                "use_for": [
+                    "Match current or historical GSS codes to councils"
+                ]
+            },
             "schema": {
                 "fields": [
                     {
                         "name": "gss-code",
                         "type": "string",
-                        "description": "Code for the statistical geography of a council. A council may have multiple codes (past and present) as a result of boundary changes.",
+                        "title": "GSS geography code",
+                        "description": "A GSS code for an area served by a council, including counties and combined authorities. The codes cover different boundary years and have no recorded dates of use. A blank means the code is missing. A reliable match depends on the individual code, the date and the tier of local government.",
+                        "example": "E06000001",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "E06000001"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:gss-lad-unknown",
+                                "role": "geography"
+                            }
+                        }
                     },
                     {
                         "name": "local-authority-code",
                         "type": "string",
-                        "description": "Fixed ID for council, not linked to boundary changes.",
+                        "title": "Council code",
+                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
+                        "example": "ABC",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "ABC"
+                        "custom": {
+                            "concept": "mysoc:local-authority-code",
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "subject"
+                            }
+                        }
+                    }
+                ],
+                "foreignKeys": [
+                    {
+                        "fields": "local-authority-code",
+                        "reference": {
+                            "resource": "uk_local_authorities_current",
+                            "fields": "local-authority-code"
+                        }
                     }
                 ]
             },
+            "profile": "tabular-data-resource",
+            "format": "json",
+            "hashing": "md5",
+            "encoding": "utf-8",
             "hash": "833f31b52cb253750fca0639bf6d11b4",
             "data": [
                 {
@@ -2012,67 +2039,87 @@
             ]
         },
         {
-            "title": "UK Local Authorities (past/current)",
-            "description": "Table of information about local authorities, and mapping between different ID schemes. Includes current and some past authorities.",
-            "custom": {
-                "row_count": 473
-            },
             "name": "uk_local_authorities_current",
-            "profile": "tabular-data-resource",
-            "format": "json",
-            "hashing": "md5",
-            "encoding": "utf-8",
+            "title": "UK Local Authorities (past/current)",
+            "description": "Each row describes one UK local authority, including its responsibilities and the area it serves. The register covers current councils and some former councils, with links to their successors where known. It leaves out planned changes, including future closure dates.",
+            "custom": {
+                "row_count": 473,
+                "use_for": [
+                    "Find current and former councils and their codes",
+                    "Check which councils replaced a former council"
+                ]
+            },
             "schema": {
                 "fields": [
                     {
                         "name": "local-authority-code",
                         "type": "string",
-                        "description": "Fixed ID for council, not linked to boundary changes. Based on old local authorities register.",
+                        "title": "Council code",
+                        "description": "A unique mySociety code that stays with the council when its boundaries change. Codes vary in length and can include punctuation, as in NIR-A. The code links records for the same council across datasets, even when the area covered by those records differs.",
+                        "example": "ABC",
                         "constraints": {
                             "unique": true
                         },
-                        "example": "ABC"
+                        "custom": {
+                            "concept": "mysoc:local-authority-code",
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "primary"
+                            }
+                        }
                     },
                     {
                         "name": "official-name",
                         "type": "string",
-                        "description": "Official long name for council (may not *always* be legal name)",
+                        "title": "Full council name",
+                        "description": "The council\u2019s full name as recorded in the register. It may differ from the legal name. The register does not show when each name was in use.",
+                        "example": "Aberdeen City Council",
                         "constraints": {
                             "unique": true
-                        },
-                        "example": "Aberdeen City Council"
+                        }
                     },
                     {
                         "name": "nice-name",
                         "type": "string",
-                        "description": "A shorter name for the council.",
+                        "title": "Short name",
+                        "description": "A shorter name for the council, such as Somerset. Several councils may share it.",
+                        "example": "Aberdeen City",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "Aberdeen City"
+                        }
                     },
                     {
                         "name": "gss-code",
                         "type": "string",
-                        "description": "The code for the statistical geography of the boundaries of the authority",
+                        "title": "GSS geography code",
+                        "description": "The main statistical geography code (GSS code) for the area the council serves or last served. The register covers several tiers of government, including counties and combined authorities. Boundary years vary across councils. A blank means no code is available.",
+                        "example": "E06000001",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "E06000001"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:gss-lad-unknown",
+                                "role": "geography"
+                            }
+                        }
                     },
                     {
                         "name": "start-date",
                         "type": "string",
-                        "description": "The date the authority came into existance (YYYY-MM-DD). Can be blank.",
+                        "title": "Start date",
+                        "description": "The first day the council is treated as active (YYYY-MM-DD). A blank means the start date is unknown. This usually means the council was formed more than five years ago.",
+                        "example": "1974-04-01",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "1974-04-01"
+                        }
                     },
                     {
                         "name": "end-date",
                         "type": "string",
-                        "description": "The date the authority was abolished (YYYY-MM-DD). Can be blank.",
+                        "title": "End date",
+                        "description": "The date from which the register treats the council as inactive (YYYY-MM-DD). A blank usually means the council is still active. The past and current register leaves out planned end dates. Some councils have an end date one day before their successor\u2019s start date.",
+                        "example": "2015-03-31",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2084,22 +2131,32 @@
                                 "2024-05-07",
                                 "nan"
                             ]
-                        },
-                        "example": "2015-03-31"
+                        }
                     },
                     {
                         "name": "replaced-by",
                         "type": "string",
-                        "description": "If the council was abolished a comma seperated list of successor bodies. Comma seperated when there are multiple (rare - when a county council area is divided into two unitaries).",
+                        "title": "Successor councils",
+                        "description": "The mySociety codes of the councils that took over, or are due to take over, from this council. Commas separate multiple successors. A blank means no successor is listed. Where responsibilities or areas changed, these links alone cannot tell you how to divide historical figures.",
+                        "example": "BPC",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "BPC"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "successor",
+                                "multiple": true,
+                                "separator": ","
+                            }
+                        }
                     },
                     {
                         "name": "nation",
                         "type": "string",
-                        "description": "Nation of the UK (England, Scotland, Wales, Northern Ireland)",
+                        "title": "UK nation",
+                        "description": "The UK nation in which the council is based.",
+                        "example": "England",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2108,13 +2165,14 @@
                                 "Scotland",
                                 "Wales"
                             ]
-                        },
-                        "example": "England"
+                        }
                     },
                     {
                         "name": "region",
                         "type": "string",
-                        "description": "English region, but using the nation for non-English authorities.",
+                        "title": "Region",
+                        "description": "The region for councils in England, or the nation for councils elsewhere in the UK.",
+                        "example": "East Midlands",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2132,13 +2190,14 @@
                                 "Yorkshire and The Humber",
                                 "nan"
                             ]
-                        },
-                        "example": "East Midlands"
+                        }
                     },
                     {
                         "name": "local-authority-type",
                         "type": "string",
-                        "description": "The short-code for type of local authority.",
+                        "title": "Council type code",
+                        "description": "An abbreviation for the type of council, such as CTY for a county council, NMD for a non-metropolitan district or UA for a unitary authority. The local-authority-type-name column gives the full label.",
+                        "example": "CC",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2154,13 +2213,14 @@
                                 "UA",
                                 "WPA"
                             ]
-                        },
-                        "example": "CC"
+                        }
                     },
                     {
                         "name": "local-authority-type-name",
                         "type": "string",
-                        "description": "The name of the type of local authority.",
+                        "title": "Council type",
+                        "description": "The type of local authority, such as a London borough or a county council.",
+                        "example": "City corporation",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2176,49 +2236,74 @@
                                 "Unitary authority",
                                 "Welsh unitary authority"
                             ]
-                        },
-                        "example": "City corporation"
+                        }
                     },
                     {
                         "name": "county-la",
                         "type": "string",
-                        "description": "If this council overlaps with a county council, the local-authority-code of this council. Can be none.",
+                        "title": "County council",
+                        "description": "The mySociety code of the county council that provides upper-tier services in the same area, where recorded. The register gives no dates for this relationship.",
+                        "example": "BKM",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "BKM"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "overlapping-county"
+                            }
+                        }
                     },
                     {
                         "name": "combined-authority",
                         "type": "string",
-                        "description": "If the council overlaps with a combined authority, the local-authority-code of this council. Can be done.",
+                        "title": "Combined or regional authority",
+                        "description": "The mySociety code of the combined authority or strategic regional authority covering the same area, where recorded. The register gives no dates for membership.",
+                        "example": "CPCA",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "CPCA"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "combined-authority"
+                            }
+                        }
                     },
                     {
                         "name": "alt-names",
                         "type": "string",
-                        "description": "Legacy comma-separated aliases. Use alt-names-pipe-separated to preserve commas within names.",
+                        "title": "Alternative names",
+                        "description": "Alternative names separated by commas. Some names contain commas themselves, so the alt-names-pipe-separated column is more reliable for separating individual names.",
+                        "example": "Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city council,aberdeen cuty,aberdeen,city of aberdeen",
                         "constraints": {
                             "unique": true
-                        },
-                        "example": "Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city council,aberdeen cuty,aberdeen,city of aberdeen"
+                        }
                     },
                     {
                         "name": "former-gss-codes",
                         "type": "string",
-                        "description": "A list of any gss codes for an area that apply to the former boundaries of a local authority.",
+                        "title": "Former GSS codes",
+                        "description": "Earlier GSS codes for areas served by this council, separated by commas. The dates when each boundary applied are unknown. A blank means no former codes are recorded.",
+                        "example": "E06000048",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "E06000048"
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:gss-lad-unknown",
+                                "role": "former-geography",
+                                "multiple": true,
+                                "separator": ","
+                            }
+                        }
                     },
                     {
                         "name": "notes",
                         "type": "string",
+                        "title": "Notes",
                         "description": "Any notes on columns or values that require special interpretation.",
+                        "example": "Renamed from North East Mayoral Combined Authority on 2026-05-18",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2226,116 +2311,128 @@
                                 "iso code and internal code may differ",
                                 "nan"
                             ]
-                        },
-                        "example": "Renamed from North East Mayoral Combined Authority on 2026-05-18"
+                        }
                     },
                     {
                         "name": "current-authority",
                         "type": "boolean",
-                        "description": "a boolean saying if the authority is currently a legal authority (not a past or future authority)",
+                        "title": "Active at publication",
+                        "description": "Whether the council was active when this edition of the register was produced. The register counts a council as active from its start date up to, but excluding, its end date. A missing date leaves that end of the period open.",
+                        "example": "False",
                         "constraints": {
                             "unique": false,
                             "enum": [
                                 false,
                                 true
                             ]
-                        },
-                        "example": "False"
+                        }
                     },
                     {
                         "name": "BS-6879",
                         "type": "string",
-                        "description": "A 3-4 letter code for the authority. Substancially the same as local-authority-code, but local-authority-code is now assigned seperately and there may be drift.",
+                        "title": "BS 6879 code",
+                        "description": "The council\u2019s code under the BS 6879 standard. This may differ from its mySociety code.",
+                        "example": "ABC",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "ABC"
+                        }
                     },
                     {
                         "name": "ecode",
                         "type": "string",
+                        "title": "Financial reporting code",
                         "description": "A code for local authorities used in financial documents.",
+                        "example": "E0101",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "E0101"
+                        }
                     },
                     {
                         "name": "even-older-register-and-code",
                         "type": "string",
+                        "title": "Earlier register and code",
                         "description": "A combination of register and code used in the former official registers.",
+                        "example": "local-authority-wls:AGY",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "local-authority-wls:AGY"
+                        }
                     },
                     {
                         "name": "gov-uk-slug",
                         "type": "string",
-                        "description": "A url slug for an authority used by gov.uk",
+                        "title": "GOV.UK address",
+                        "description": "The part of a GOV.UK web address that identifies the council.",
+                        "example": "aberdeen",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "aberdeen"
+                        }
                     },
                     {
                         "name": "area",
                         "type": "number",
-                        "description": "The area of the boundaries of a local authority, in km squared.",
+                        "title": "Area in square kilometres",
+                        "description": "The area covered by the council, in square kilometres.",
+                        "example": "101.0",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "101.0"
+                        }
                     },
                     {
                         "name": "pop-2020",
                         "type": "number",
+                        "title": "Estimated population in 2020",
                         "description": "The estimated number of people living in the local authority in 2020.",
+                        "example": "100008.0",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "100008.0"
+                        }
                     },
                     {
                         "name": "x",
                         "type": "number",
-                        "description": "X coordinate for the center of the local authority.",
+                        "title": "Centre point (x)",
+                        "description": "The x coordinate of the centre of the council area.",
+                        "example": "106921.9690787888",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "106921.9690787888"
+                        }
                     },
                     {
                         "name": "y",
                         "type": "number",
-                        "description": "Y coordinate for the center of the local authority.",
+                        "title": "Centre point (y)",
+                        "description": "The y coordinate of the centre of the council area.",
+                        "example": "100809.8963936076",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "100809.8963936076"
+                        }
                     },
                     {
                         "name": "lat",
                         "type": "number",
-                        "description": "Latitude of the center of the local authority",
+                        "title": "Latitude",
+                        "description": "The latitude of the centre of the council area.",
+                        "example": "49.9369329141",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "49.9369329141"
+                        }
                     },
                     {
                         "name": "long",
                         "type": "number",
-                        "description": "Longitude of the center of the local authority",
+                        "title": "Longitude",
+                        "description": "The longitude of the centre of the council area.",
+                        "example": "-0.008257932",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "-0.008257932"
+                        }
                     },
                     {
                         "name": "powers",
                         "type": "string",
-                        "description": "A grouping of local authority type based on the actual powers of an area (merges several effective 'unitary' categories)",
+                        "title": "Council responsibilities",
+                        "description": "A grouping of councils by the services they provide. County and district councils can serve the same residents, so adding figures across both tiers can count people twice.",
+                        "example": "combined",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2345,26 +2442,28 @@
                                 "unitary",
                                 "upper tier"
                             ]
-                        },
-                        "example": "combined"
+                        }
                     },
                     {
                         "name": "lower-or-unitary",
                         "type": "boolean",
-                        "description": "Boolean stating if the council is a district (lower tier) or unitary council",
+                        "title": "Lower-tier or unitary council",
+                        "description": "Whether the council is a lower-tier or unitary authority. This includes Northern Ireland districts and excludes counties, combined authorities and strategic regional authorities.",
+                        "example": "False",
                         "constraints": {
                             "unique": false,
                             "enum": [
                                 false,
                                 true
                             ]
-                        },
-                        "example": "False"
+                        }
                     },
                     {
                         "name": "mapit-area-code",
                         "type": "string",
-                        "description": "Where avaliable, the kind of geography this authority is in mapit.",
+                        "title": "MapIt area type",
+                        "description": "The code for the type of area used by MapIt, where available.",
+                        "example": "COI",
                         "constraints": {
                             "unique": false,
                             "enum": [
@@ -2376,92 +2475,121 @@
                                 "UTA",
                                 "nan"
                             ]
-                        },
-                        "example": "COI"
+                        }
                     },
                     {
                         "name": "ofcom",
                         "type": "string",
+                        "title": "Ofcom survey code",
                         "description": "Variant on snac authority code used in coding survey responses",
+                        "example": "00-BL",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "00-BL"
+                        }
                     },
                     {
                         "name": "old-ons-la-code",
                         "type": "string",
+                        "title": "Former ONS code",
                         "description": "Old ONS code for local authorities.",
+                        "example": "11UB",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "11UB"
+                        }
                     },
                     {
                         "name": "old-register-and-code",
                         "type": "string",
+                        "title": "Previous register and code",
                         "description": "A lookup to the paired register and code on the former register project.",
+                        "example": "local-authority-eng:ADU",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "local-authority-eng:ADU"
+                        }
                     },
                     {
                         "name": "open-council-data-id",
                         "type": "number",
-                        "description": "The id used for the council on opencouncildata.co.uk/",
+                        "title": "Open Council Data ID",
+                        "description": "The council\u2019s identifier on opencouncildata.co.uk.",
+                        "example": "1.0",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "1.0"
+                        }
                     },
                     {
                         "name": "os-file",
                         "type": "string",
-                        "description": "Form of name used in some ordnance survey datasets.",
+                        "title": "Ordnance Survey name",
+                        "description": "The council name used in some Ordnance Survey datasets.",
+                        "example": "ABERDEENSHIRE",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "ABERDEENSHIRE"
+                        }
                     },
                     {
                         "name": "os",
                         "type": "number",
-                        "description": "Numeric ID assigned by ordnance survey",
+                        "title": "Ordnance Survey ID",
+                        "description": "The numeric identifier assigned by Ordnance Survey.",
+                        "example": "7000000000000000.0",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "7000000000000000.0"
+                        }
                     },
                     {
                         "name": "snac",
                         "type": "string",
+                        "title": "SNAC code",
                         "description": "Old ONS Standard Names and Codes code",
+                        "example": "00AA",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "00AA"
+                        }
                     },
                     {
                         "name": "wdtk-id",
                         "type": "number",
-                        "description": "ID of authority in WhatDoTheyKnow",
+                        "title": "WhatDoTheyKnow ID",
+                        "description": "The council\u2019s identifier on WhatDoTheyKnow.",
+                        "example": "100.0",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "100.0"
+                        }
                     },
                     {
                         "name": "alt-names-pipe-separated",
                         "type": "string",
+                        "title": "Alternative names separated by pipes",
                         "description": "Alternative names separated by pipes (|). A blank cell means there are no alternative names.",
+                        "example": "Cumberland|cumberland",
                         "constraints": {
                             "unique": true
-                        },
-                        "example": "Cumberland|cumberland"
+                        }
+                    }
+                ],
+                "primaryKey": "local-authority-code",
+                "foreignKeys": [
+                    {
+                        "fields": "county-la",
+                        "reference": {
+                            "resource": "",
+                            "fields": "local-authority-code"
+                        }
+                    },
+                    {
+                        "fields": "combined-authority",
+                        "reference": {
+                            "resource": "",
+                            "fields": "local-authority-code"
+                        }
                     }
                 ]
             },
+            "profile": "tabular-data-resource",
+            "format": "json",
+            "hashing": "md5",
+            "encoding": "utf-8",
             "_sheet_order": 1,
             "hash": "3fee64ae94b5fa4e555b59c181f470ef",
             "data": [
@@ -21861,39 +21989,64 @@
             ]
         },
         {
-            "title": "Name to local authority code lookup",
-            "description": "Dataset that maps variations on a name to the the ID for the council.",
-            "custom": {
-                "row_count": 1787
-            },
             "name": "lookup_name_to_registry",
-            "profile": "tabular-data-resource",
-            "format": "json",
-            "hashing": "md5",
-            "encoding": "utf-8",
+            "title": "Name to local authority code lookup",
+            "description": "Official and alternative names for current and selected former UK councils, with one row for each name and council code pairing. Several councils can share a name. For example, Somerset can mean Somerset County Council or Somerset Council. The date, location and type of council can help distinguish them.",
+            "custom": {
+                "row_count": 1785,
+                "use_for": [
+                    "Match council names in a spreadsheet"
+                ]
+            },
             "schema": {
                 "fields": [
                     {
                         "name": "la-name",
                         "type": "string",
-                        "description": "Variations in format and spelling of local authority names.",
+                        "title": "Name used for the council",
+                        "description": "An official or alternative council name, including variations in spelling and capitalisation. A search that ignores case may find the same council more than once. The dates when each name was in use are unknown.",
+                        "example": "Aberdeen City",
                         "constraints": {
                             "unique": false
-                        },
-                        "example": "Aberdeen City"
+                        }
                     },
                     {
                         "name": "local-authority-code",
                         "type": "string",
-                        "description": "Fixed ID for council, not linked to boundary changes.",
+                        "title": "Council code",
+                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
+                        "example": "ABC",
                         "constraints": {
                             "unique": false
                         },
-                        "example": "ABC"
+                        "custom": {
+                            "concept": "mysoc:local-authority-code",
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "subject"
+                            }
+                        }
+                    }
+                ],
+                "primaryKey": [
+                    "la-name",
+                    "local-authority-code"
+                ],
+                "foreignKeys": [
+                    {
+                        "fields": "local-authority-code",
+                        "reference": {
+                            "resource": "uk_local_authorities_current",
+                            "fields": "local-authority-code"
+                        }
                     }
                 ]
             },
-            "hash": "e9004ecca6da380deb525b19f5844915",
+            "profile": "tabular-data-resource",
+            "format": "json",
+            "hashing": "md5",
+            "encoding": "utf-8",
+            "hash": "7034ac804fa6a1da46e23e0261262eea",
             "data": [
                 {
                     "la-name": "Armagh City, Banbridge and Craigavon Borough Council",
@@ -23598,10 +23751,6 @@
                 {
                     "la-name": "derry city and strabane",
                     "local-authority-code": "DRS"
-                },
-                {
-                    "la-name": "Dorset Council",
-                    "local-authority-code": "DST"
                 },
                 {
                     "la-name": "Dorset Council",
@@ -28318,10 +28467,6 @@
                 {
                     "la-name": "Waverley",
                     "local-authority-code": "WAE"
-                },
-                {
-                    "la-name": "Westmorland and Furness Council",
-                    "local-authority-code": "WAF"
                 },
                 {
                     "la-name": "Westmorland and Furness Council",

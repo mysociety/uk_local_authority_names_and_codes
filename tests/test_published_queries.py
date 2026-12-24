@@ -8,7 +8,7 @@ import duckdb
 import pytest
 
 from data_common.dataset.resource_management import DataPackage
-from data_common.dataset.site.catalogue import SiteCatalogue
+from data_common.dataset.site import create_app
 from data_common.dataset.site.models import route_version
 from data_common.dataset.site.settings import get_site_settings
 
@@ -38,7 +38,9 @@ def test_published_queries(
     package.check_build_integrity()
     directory = package.build_path()
     descriptor = json.loads((directory / "datapackage.json").read_text())
-    site = SiteCatalogue(get_site_settings())
+    settings = get_site_settings()
+    app = create_app(settings=settings)
+    site = app.extensions["dataset_catalogue"]
     version = descriptor["version"]
     page = site.dataset(slug, route_version(version))
     details = page.data.model_dump(by_alias=True, exclude_unset=True)
@@ -51,6 +53,25 @@ def test_published_queries(
     assert details["resources"] == descriptor["resources"]
     assert details["description"] == descriptor["description"]
 
+    response = app.test_client().get(
+        settings.site_path(f"datasets/{slug}/{route_version(version)}")
+    )
+    assert response.status_code == 200
+    html = response.get_data(as_text=True)
+    assert html.index("Which table do I need?") < html.index("Individual tables")
+    if slug == "uk_la_past_current":
+        guide, tables = html.split("Individual tables", 1)
+        assert guide.index('href="#uk_local_authorities_current"') < guide.index(
+            'href="#lookup_'
+        )
+        assert tables.index('id="uk_local_authorities_current"') < tables.index(
+            'id="lookup_'
+        )
+    assert "Primary key" in html
+    assert "Worked examples" not in html
+    assert "Related tables" not in html
+    assert "Coverage</th>" not in html
+
     with duckdb.connect() as db:
         db.execute(f"CREATE SCHEMA {slug}")
         for resource in details["resources"]:
@@ -62,10 +83,13 @@ def test_published_queries(
                 )
             db.read_parquet(str(directory / f"{name}.parquet")).create_view(name)
             db.execute(f"CREATE VIEW {slug}.{name} AS SELECT * FROM main.{name}")
+            tasks = resource["custom"]["use_for"]
+            assert isinstance(tasks, list) and tasks
+            assert all(task in html for task in tasks)
             schema = resource["schema"]
             fields = {field["name"]: field for field in schema["fields"]}
             assert all(
-                field["description"] and "shared_field" not in field
+                field["title"] and field["description"] and "shared_field" not in field
                 for field in fields.values()
             )
             assert (

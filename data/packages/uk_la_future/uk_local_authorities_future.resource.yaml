@@ -1,10 +1,12 @@
 title: UK Local Authorities (past/current/future)
-description: >-
-  Each row describes one current, former or planned UK local authority,
-  including its responsibilities and the area it serves. The register shows when
-  new councils are expected to take over and which councils they will replace.
-  Plans and dates may change.
+description: Each row describes one current, former or planned UK local
+  authority, including its responsibilities and the area it serves. The register
+  shows when new councils are expected to take over and which councils they will
+  replace. Plans and dates may change.
 custom:
+  use_for:
+  - See which councils are due to replace others
+  - Check when a new council is expected to start
   row_count: 477
 path: uk_local_authorities_future.csv
 name: uk_local_authorities_future
@@ -17,11 +19,10 @@ schema:
   fields:
   - name: local-authority-code
     type: string
-    description: >-
-      A unique mySociety code that stays with the council when its boundaries
-      change. Codes vary in length and can include punctuation, as in NIR-A. The
-      code links records for the same council across datasets, even when the
-      area covered by those records differs.
+    description: A unique mySociety code that stays with the council when its
+      boundaries change. Codes vary in length and can include punctuation, as in
+      NIR-A. The code links records for the same council across datasets, even
+      when the area covered by those records differs.
     constraints:
       unique: true
     example: ABC
@@ -144,8 +145,8 @@ schema:
     type: string
     constraints:
       unique: false
-    example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city council,aberdeen
-      cuty,aberdeen,city of aberdeen
+    example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city
+      council,aberdeen cuty,aberdeen,city of aberdeen
   - name: former-gss-codes
     type: string
     constraints:
@@ -156,8 +157,8 @@ schema:
     constraints:
       unique: false
       enum:
-      - Established on 2026-02-24. The register uses the start of mayoral functions on
-        2027-05-10.
+      - Established on 2026-02-24. The register uses the start of mayoral
+        functions on 2027-05-10.
       - Renamed from North East Mayoral Combined Authority on 2026-05-18
       - iso code and internal code may differ
       - nan

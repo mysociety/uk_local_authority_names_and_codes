@@ -1,10 +1,12 @@
 title: UK Local Authorities (past/current)
-description: >-
-  Each row describes one UK local authority, including its responsibilities and
-  the area it serves. The register covers current councils and some former
-  councils, with links to their successors where known. It leaves out planned
-  changes, including future closure dates.
+description: Each row describes one UK local authority, including its
+  responsibilities and the area it serves. The register covers current councils
+  and some former councils, with links to their successors where known. It
+  leaves out planned changes, including future closure dates.
 custom:
+  use_for:
+  - Find current and former councils and their codes
+  - Check which councils replaced a former council
   row_count: 473
 path: uk_local_authorities_current.csv
 name: uk_local_authorities_current
@@ -17,11 +19,10 @@ schema:
   fields:
   - name: local-authority-code
     type: string
-    description: >-
-      A unique mySociety code that stays with the council when its boundaries
-      change. Codes vary in length and can include punctuation, as in NIR-A. The
-      code links records for the same council across datasets, even when the
-      area covered by those records differs.
+    description: A unique mySociety code that stays with the council when its
+      boundaries change. Codes vary in length and can include punctuation, as in
+      NIR-A. The code links records for the same council across datasets, even
+      when the area covered by those records differs.
     constraints:
       unique: true
     example: ABC
@@ -143,8 +144,8 @@ schema:
     type: string
     constraints:
       unique: true
-    example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city council,aberdeen
-      cuty,aberdeen,city of aberdeen
+    example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city
+      council,aberdeen cuty,aberdeen,city of aberdeen
   - name: former-gss-codes
     type: string
     constraints:
@@ -304,5 +305,5 @@ schema:
     reference:
       resource: ''
       fields: local-authority-code
-_sheet_order: 1
+_sheet_order: -1
 hash: 3fee64ae94b5fa4e555b59c181f470ef
