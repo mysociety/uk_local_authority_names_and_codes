@@ -23,6 +23,80 @@ custom:
       description: >-
         The mySociety code for the council in the register. Several names,
         geography codes or small areas can refer to the same council.
+  recipes:
+  - id: somerset-emissions
+    dialect: duckdb
+    views:
+    - uk_la_past_current.lookup_name_to_registry
+    - uk_la_past_current.uk_local_authorities_current
+    result_grain: One distinct council organisation matching Somerset, with its recorded dates.
+    question: How did Somerset's council emissions change across the reorganisation?
+    caveat: >-
+      Ask whether emissions cover council operations or the whole area. Check the
+      publisher's units, periods, boundaries and service coverage. Never add the
+      county to its districts. A successor link alone cannot establish a trend.
+    minimum_rows: 2
+    sql: |
+      WITH candidates AS (
+        SELECT DISTINCT "local-authority-code"
+        FROM uk_la_past_current.lookup_name_to_registry
+        WHERE lower(trim("la-name")) = 'somerset'
+      )
+      SELECT "local-authority-code", "official-name", "local-authority-type",
+             "start-date", "end-date", "gss-code", "replaced-by"
+      FROM uk_la_past_current.uk_local_authorities_current
+      JOIN candidates USING ("local-authority-code")
+      ORDER BY "start-date" NULLS FIRST
+  - id: somerset-predecessors
+    dialect: duckdb
+    views:
+    - uk_la_past_current.uk_local_authorities_current
+    result_grain: One direct predecessor link to Somerset Council.
+    question: Which organisations did Somerset Council replace in 2023?
+    caveat: >-
+      One receiving council has five direct predecessors across two overlapping
+      tiers. Splitting links duplicates rows for bodies with several successors.
+    minimum_rows: 5
+    sql: |
+      SELECT "local-authority-code", "official-name", powers, "county-la", "end-date"
+      FROM uk_la_past_current.uk_local_authorities_current,
+           unnest(string_split("replaced-by", ',')) AS links(successor)
+      WHERE trim(successor) = 'SMT'
+      ORDER BY "local-authority-code"
+  - id: historical-gss
+    dialect: duckdb
+    views:
+    - uk_la_past_current.lookup_gss_to_registry
+    - uk_la_past_current.uk_local_authorities_current
+    result_grain: One geography-to-organisation link for the supplied code.
+    question: Which Scottish council used historical geography S12000009?
+    caveat: >-
+      Compare the matched code with the main and former codes. Obtain boundary
+      validity dates from a geography source before assigning an observation year.
+    minimum_rows: 1
+    sql: |
+      SELECT g."gss-code" AS matched, c."local-authority-code", c."official-name",
+             c."gss-code" AS main_code, c."former-gss-codes", c.powers
+      FROM uk_la_past_current.lookup_gss_to_registry g
+      LEFT JOIN uk_la_past_current.uk_local_authorities_current c USING ("local-authority-code")
+      WHERE nullif(trim(g."gss-code"), '') = 'S12000009'
+  - id: small-area-tiers
+    dialect: duckdb
+    views:
+    - uk_la_past_current.lookup_lsoa_to_registry
+    - uk_la_past_current.uk_local_authorities_current
+    result_grain: One small area with its mapped council and recorded overlapping tiers.
+    question: Which councils serve 2011 small area E01017943?
+    caveat: >-
+      Choose the service and date. District, county and combined authority can
+      overlap. Check membership separately and count the area only once.
+    minimum_rows: 1
+    sql: |
+      SELECT a.lsoa, c."local-authority-code", c."official-name", c."county-la",
+             c."combined-authority", c."current-authority"
+      FROM uk_la_past_current.lookup_lsoa_to_registry a
+      LEFT JOIN uk_la_past_current.uk_local_authorities_current c USING ("local-authority-code")
+      WHERE a.lsoa = 'E01017943'
   build: uk_local_authority_names_and_codes.build:create_past_current_files
   tests:
   - test_basic_requirements
