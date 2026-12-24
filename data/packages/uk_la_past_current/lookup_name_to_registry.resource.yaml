@@ -2,7 +2,7 @@ title: Name to local authority code lookup
 description: Dataset that maps variations on a name to the the ID for the 
   council.
 custom:
-  row_count: 1787
+  row_count: 1785
 path: lookup_name_to_registry.csv
 name: lookup_name_to_registry
 profile: tabular-data-resource
@@ -24,4 +24,4 @@ schema:
     constraints:
       unique: false
     example: ABC
-hash: e9004ecca6da380deb525b19f5844915
+hash: 7034ac804fa6a1da46e23e0261262eea

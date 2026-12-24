@@ -29,7 +29,7 @@ def test_future_build_creates_complete_name_lookup(
     expected = [
         [name, authority["local-authority-code"]]
         for authority in register
-        for name in [authority["official-name"], *authority["alt-names"]]
+        for name in {authority["official-name"], *authority["alt-names"]}
     ]
     with (tmp_path / "lookup_name_to_registry.csv").open(
         encoding="utf-8", newline=""
