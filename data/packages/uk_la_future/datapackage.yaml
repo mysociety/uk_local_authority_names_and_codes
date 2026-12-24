@@ -23,6 +23,28 @@ custom:
       description: >-
         The mySociety code for the council listed under this name. A council can
         appear under several names, all with the same code.
+  recipes:
+  - id: surrey-successors
+    dialect: duckdb
+    views:
+    - uk_la_future.uk_local_authorities_future
+    result_grain: One direct link from Surrey County Council to a successor.
+    question: Which councils are listed to replace Surrey County Council?
+    caveat: >-
+      Check the effective date and latest plans. The links give no shares for
+      allocating a county total. Ask for a location to choose between successors.
+    minimum_rows: 2
+    sql: |
+      WITH links AS (
+        SELECT "local-authority-code" AS predecessor, "end-date",
+               trim(unnest(string_split("replaced-by", ','))) AS successor
+        FROM uk_la_future.uk_local_authorities_future
+        WHERE "local-authority-code" = 'SRY'
+      )
+      SELECT l.*, c."official-name", c."start-date", c."gss-code"
+      FROM links l LEFT JOIN uk_la_future.uk_local_authorities_future c
+        ON l.successor = c."local-authority-code"
+      ORDER BY successor
   build: uk_local_authority_names_and_codes.build:create_future_only
   tests:
   - test_basic_requirements

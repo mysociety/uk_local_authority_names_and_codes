@@ -20,7 +20,8 @@ def test_published_queries(
     slug: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """
-    Check the resolved resource schemas and versioned downloads in isolation.
+    Publish in isolation, import into the publisher site and run the descriptor
+    queries against the generated Parquet files under the portal view names.
     """
     shutil.copy(ROOT / "pyproject.toml", tmp_path)
     shutil.copy(ROOT / "data/packages/shared_fields.yaml", tmp_path)
@@ -46,6 +47,7 @@ def test_published_queries(
         f"/data/{slug}/{version}/datapackage.json"
     )
     assert "shared_fields" not in descriptor["custom"]
+    assert details["custom"]["recipes"] == descriptor["custom"]["recipes"]
     assert details["resources"] == descriptor["resources"]
     assert details["description"] == descriptor["description"]
 
@@ -100,3 +102,26 @@ def test_published_queries(
                 if column in {"replaced-by", "former-gss-codes"}:
                     identifier.update(multiple=True, separator=",")
                 assert fields[column]["custom"]["identifier"] == identifier
+
+        views = {f"{slug}.{resource.name}" for resource in page.data.resources}
+        recipes = page.data.custom.recipes
+        assert recipes
+        for recipe in recipes:
+            assert recipe.dialect == "duckdb" and recipe.result_grain
+            assert recipe.views
+            assert set(recipe.views) == {view for view in views if view in recipe.sql}
+            assert recipe.minimum_rows is not None
+            assert recipe.caveat and recipe.question
+            rows = db.execute(recipe.sql).fetchall()
+            assert len(rows) >= recipe.minimum_rows
+            if recipe.id == "somerset-emissions":
+                assert [row[0] for row in rows] == ["SOM", "SMT"]
+            elif recipe.id == "somerset-predecessors":
+                assert [row[0] for row in rows] == ["MEN", "SEG", "SOM", "SSO", "SWT"]
+            elif recipe.id == "historical-gss":
+                assert len(rows) == 1
+                assert rows[0][1] == "EDU" and "S12000009" in rows[0][4]
+            elif recipe.id == "small-area-tiers":
+                assert len(rows) == 1 and rows[0][1] == "CAB"
+            elif recipe.id == "surrey-successors":
+                assert [row[2] for row in rows] == ["ESY", "WSY"]
