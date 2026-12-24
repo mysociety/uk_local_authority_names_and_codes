@@ -2,7 +2,7 @@
     "name": "uk_la_past_current",
     "title": "UK Local Authorities (past and current)",
     "description": "A dataset that includes current and some past local authorities",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "keywords": [
         "UK Local data",
         "UK"
@@ -81,11 +81,12 @@
             "1.6.0": "Change in data for resource(s): uk_local_authorities_current,lookup_gss_to_registry,lookup_name_to_registry",
             "1.6.1": "Minor change in data for resource(s): uk_local_authorities_current",
             "1.7.0": "Change in data for resource(s): lookup_gss_to_registry,uk_local_authorities_current,lookup_name_to_registry",
-            "1.8.0": "Change in data for resource(s): lookup_gss_to_registry,lookup_name_to_registry"
+            "1.8.0": "Change in data for resource(s): lookup_gss_to_registry,lookup_name_to_registry",
+            "1.9.0": "New field(s) added to end of resource: alt-names-pipe-separated"
         },
         "datasette": {
             "about": "Info & Downloads",
-            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_8_0"
+            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0"
         }
     },
     "resources": [
@@ -96,7 +97,7 @@
                 "row_count": 488,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_8_0#lookup_gss_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_gss_to_registry"
                 }
             },
             "path": "lookup_gss_to_registry.csv",
@@ -137,7 +138,7 @@
                 "row_count": 42619,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_8_0#lookup_lsoa_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_lsoa_to_registry"
                 }
             },
             "path": "lookup_lsoa_to_registry.csv",
@@ -178,7 +179,7 @@
                 "row_count": 473,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_8_0#uk_local_authorities_current"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#uk_local_authorities_current"
                 }
             },
             "path": "uk_local_authorities_current.csv",
@@ -366,7 +367,7 @@
                     {
                         "name": "alt-names",
                         "type": "string",
-                        "description": "Comma seperated list of alternative names for a local authority.",
+                        "description": "Legacy comma-separated aliases. Use alt-names-pipe-separated to preserve commas within names.",
                         "constraints": {
                             "unique": true
                         },
@@ -616,11 +617,20 @@
                             "unique": false
                         },
                         "example": "100.0"
+                    },
+                    {
+                        "name": "alt-names-pipe-separated",
+                        "type": "string",
+                        "description": "Alternative names separated by pipes (|). A blank cell means there are no alternative names.",
+                        "constraints": {
+                            "unique": true
+                        },
+                        "example": "Cumberland|cumberland"
                     }
                 ]
             },
             "_sheet_order": 1,
-            "hash": "c5def3a25c8d6e3ec1e9b1f665aee3f1"
+            "hash": "3fee64ae94b5fa4e555b59c181f470ef"
         },
         {
             "title": "Name to local authority code lookup",
@@ -629,7 +639,7 @@
                 "row_count": 1787,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_8_0#lookup_name_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_name_to_registry"
                 }
             },
             "path": "lookup_name_to_registry.csv",

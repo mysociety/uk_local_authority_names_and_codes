@@ -152,8 +152,8 @@ schema:
     example: CPCA
   - name: alt-names
     type: string
-    description: Legacy comma-separated aliases. Use alt-names-pipe-separated
-      to preserve commas within names.
+    description: Legacy comma-separated aliases. Use alt-names-pipe-separated to
+      preserve commas within names.
     constraints:
       unique: true
     example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city 
@@ -339,7 +339,7 @@ schema:
     example: '100.0'
   - name: alt-names-pipe-separated
     type: string
-    description: Alternative names separated by pipes (|). A blank cell means
+    description: Alternative names separated by pipes (|). A blank cell means 
       there are no alternative names.
     constraints:
       unique: true

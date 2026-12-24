@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -78,11 +78,12 @@
             "1.9.0": "Change in data for resource(s): lookup_name_to_registry",
             "1.10.0": "Change in data for resource(s): lookup_name_to_registry",
             "1.11.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future",
-            "1.12.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future"
+            "1.12.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future",
+            "1.13.0": "New field(s) added to end of resource: alt-names-pipe-separated"
         },
         "datasette": {
             "about": "Info & Downloads",
-            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0"
+            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_13_0"
         }
     },
     "resources": [
@@ -93,7 +94,7 @@
                 "row_count": 1791,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0#lookup_name_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_13_0#lookup_name_to_registry"
                 }
             },
             "path": "lookup_name_to_registry.csv",
@@ -134,7 +135,7 @@
                 "row_count": 477,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0#uk_local_authorities_future"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_13_0#uk_local_authorities_future"
                 }
             },
             "path": "uk_local_authorities_future.csv",
@@ -323,7 +324,7 @@
                     {
                         "name": "alt-names",
                         "type": "string",
-                        "description": "Comma seperated list of alternative names for a local authority.",
+                        "description": "Legacy comma-separated aliases. Use alt-names-pipe-separated to preserve commas within names.",
                         "constraints": {
                             "unique": false
                         },
@@ -574,11 +575,20 @@
                             "unique": false
                         },
                         "example": "100.0"
+                    },
+                    {
+                        "name": "alt-names-pipe-separated",
+                        "type": "string",
+                        "description": "Alternative names separated by pipes (|). A blank cell means there are no alternative names.",
+                        "constraints": {
+                            "unique": false
+                        },
+                        "example": "Cumberland|cumberland"
                     }
                 ]
             },
             "_sheet_order": 1,
-            "hash": "579e517d2b5a7e6e91c26730ec7c4138"
+            "hash": "ab128fcaf64e3b6e8a051a772488a936"
         }
     ]
 }

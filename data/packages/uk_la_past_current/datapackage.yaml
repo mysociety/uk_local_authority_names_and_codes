@@ -1,7 +1,7 @@
 name: uk_la_past_current
 title: UK Local Authorities (past and current)
 description: A dataset that includes current and some past local authorities
-version: 1.8.0
+version: 1.9.0
 keywords:
 - UK Local data
 - UK
@@ -68,3 +68,4 @@ custom:
     1.6.1: 'Minor change in data for resource(s): uk_local_authorities_current'
     1.7.0: 'Change in data for resource(s): lookup_gss_to_registry,uk_local_authorities_current,lookup_name_to_registry'
     1.8.0: 'Change in data for resource(s): lookup_gss_to_registry,lookup_name_to_registry'
+    1.9.0: 'New field(s) added to end of resource: alt-names-pipe-separated'

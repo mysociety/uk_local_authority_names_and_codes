@@ -2,7 +2,7 @@ name: uk_la_future
 title: UK Local Authorities (including future)
 description: "A dataset that includes current and previous local authorities, as well
   as some planned but not in force yet\n"
-version: 1.12.0
+version: 1.13.0
 keywords:
 - UK Local data
 - United Kingdom
@@ -71,3 +71,4 @@ custom:
     1.10.0: 'Change in data for resource(s): lookup_name_to_registry'
     1.11.0: 'Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future'
     1.12.0: 'Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future'
+    1.13.0: 'New field(s) added to end of resource: alt-names-pipe-separated'

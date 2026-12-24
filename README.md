@@ -106,12 +106,12 @@ This are optional columns, and not entirely populated.
 
 | column | complete | % |
 | :--- | :--- | :--- |
-| pop-2020 | 392 | 98.5% |
 | area | 392 | 98.5% |
+| pop-2020 | 392 | 98.5% |
 | x | 389 | 97.7% |
+| long | 389 | 97.7% |
 | lat | 389 | 97.7% |
 | y | 389 | 97.7% |
-| long | 389 | 97.7% |
 | wdtk-id | 388 | 97.5% |
 | BS-6879 | 385 | 96.7% |
 | old-register-and-code | 384 | 96.5% |

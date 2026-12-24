@@ -2,7 +2,7 @@
     "name": "uk_la_past_current",
     "title": "UK Local Authorities (past and current)",
     "description": "A dataset that includes current and some past local authorities",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "keywords": [
         "UK Local data",
         "UK"
@@ -2200,7 +2200,7 @@
                     {
                         "name": "alt-names",
                         "type": "string",
-                        "description": "Comma seperated list of alternative names for a local authority.",
+                        "description": "Legacy comma-separated aliases. Use alt-names-pipe-separated to preserve commas within names.",
                         "constraints": {
                             "unique": true
                         },
@@ -2450,11 +2450,20 @@
                             "unique": false
                         },
                         "example": "100.0"
+                    },
+                    {
+                        "name": "alt-names-pipe-separated",
+                        "type": "string",
+                        "description": "Alternative names separated by pipes (|). A blank cell means there are no alternative names.",
+                        "constraints": {
+                            "unique": true
+                        },
+                        "example": "Cumberland|cumberland"
                     }
                 ]
             },
             "_sheet_order": 1,
-            "hash": "c5def3a25c8d6e3ec1e9b1f665aee3f1",
+            "hash": "3fee64ae94b5fa4e555b59c181f470ef",
             "data": [
                 {
                     "local-authority-code": "ABC",
@@ -2494,7 +2503,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54906.0
+                    "wdtk-id": 54906.0,
+                    "alt-names-pipe-separated": "Armagh City, Banbridge and Craigavon|armagh city, banbridge and craigavon|armagh, banbridge and craigavon"
                 },
                 {
                     "local-authority-code": "ABD",
@@ -2534,7 +2544,8 @@
                     "os-file": "ABERDEENSHIRE",
                     "os": 7000000000030110.0,
                     "snac": "00QB",
-                    "wdtk-id": 40.0
+                    "wdtk-id": 40.0,
+                    "alt-names-pipe-separated": "Aberdeenshire|aberdeenshire|aberdeenshire council"
                 },
                 {
                     "local-authority-code": "ABE",
@@ -2574,7 +2585,8 @@
                     "os-file": "ABERDEEN_CITY",
                     "os": 7000000000030420.0,
                     "snac": "00QA",
-                    "wdtk-id": 39.0
+                    "wdtk-id": 39.0,
+                    "alt-names-pipe-separated": "Aberdeen City|aberdeen c ity|aberdeen city|aberdeen city council|aberdeen cuty|aberdeen|city of aberdeen"
                 },
                 {
                     "local-authority-code": "ADU",
@@ -2614,7 +2626,8 @@
                     "os-file": "",
                     "os": 7000000000016220.0,
                     "snac": "45UB",
-                    "wdtk-id": 41.0
+                    "wdtk-id": 41.0,
+                    "alt-names-pipe-separated": "Adur"
                 },
                 {
                     "local-authority-code": "AGB",
@@ -2654,7 +2667,8 @@
                     "os-file": "ARGYLL_AND_BUTE",
                     "os": 7000000000030100.0,
                     "snac": "00QD",
-                    "wdtk-id": 48.0
+                    "wdtk-id": 48.0,
+                    "alt-names-pipe-separated": "Argyll and Bute|argyll and bute|argyll and bute council"
                 },
                 {
                     "local-authority-code": "AGY",
@@ -2694,7 +2708,8 @@
                     "os-file": "SIR_YNYS_MON_-_ISLE_OF_ANGLESEY",
                     "os": 7000000000025480.0,
                     "snac": "00NA",
-                    "wdtk-id": 222.0
+                    "wdtk-id": 222.0,
+                    "alt-names-pipe-separated": "Isle of Anglesey|Sir Ynys M\u00ef\u00bf\u00bdn|anglesey|isle of anglesey|isle of anglesey county council|ynys mn"
                 },
                 {
                     "local-authority-code": "ALL",
@@ -2734,7 +2749,8 @@
                     "os-file": "",
                     "os": 7000000000013060.0,
                     "snac": "16UB",
-                    "wdtk-id": 42.0
+                    "wdtk-id": 42.0,
+                    "alt-names-pipe-separated": "Allerdale"
                 },
                 {
                     "local-authority-code": "AMB",
@@ -2774,7 +2790,8 @@
                     "os-file": "",
                     "os": 7000000000013400.0,
                     "snac": "17UB",
-                    "wdtk-id": 44.0
+                    "wdtk-id": 44.0,
+                    "alt-names-pipe-separated": "Amber Valley"
                 },
                 {
                     "local-authority-code": "AND",
@@ -2814,7 +2831,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54914.0
+                    "wdtk-id": 54914.0,
+                    "alt-names-pipe-separated": "Ards and North Down|ards and north down|north down and ards"
                 },
                 {
                     "local-authority-code": "ANN",
@@ -2854,7 +2872,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54905.0
+                    "wdtk-id": 54905.0,
+                    "alt-names-pipe-separated": "Antrim and Newtownabbey|antrim and newtownabbey"
                 },
                 {
                     "local-authority-code": "ANS",
@@ -2894,7 +2913,8 @@
                     "os-file": "ANGUS",
                     "os": 7000000000030210.0,
                     "snac": "00QC",
-                    "wdtk-id": 45.0
+                    "wdtk-id": 45.0,
+                    "alt-names-pipe-separated": "Angus|angus|angus council"
                 },
                 {
                     "local-authority-code": "ARU",
@@ -2934,7 +2954,8 @@
                     "os-file": "",
                     "os": 7000000000016430.0,
                     "snac": "45UC",
-                    "wdtk-id": 50.0
+                    "wdtk-id": 50.0,
+                    "alt-names-pipe-separated": "Arun"
                 },
                 {
                     "local-authority-code": "ASF",
@@ -2974,7 +2995,8 @@
                     "os-file": "",
                     "os": 7000000000018230.0,
                     "snac": "29UB",
-                    "wdtk-id": 52.0
+                    "wdtk-id": 52.0,
+                    "alt-names-pipe-separated": "Ashford"
                 },
                 {
                     "local-authority-code": "ASH",
@@ -3014,7 +3036,8 @@
                     "os-file": "",
                     "os": 7000000000007960.0,
                     "snac": "37UB",
-                    "wdtk-id": 51.0
+                    "wdtk-id": 51.0,
+                    "alt-names-pipe-separated": "Ashfield"
                 },
                 {
                     "local-authority-code": "AYL",
@@ -3054,7 +3077,8 @@
                     "os-file": "",
                     "os": 7000000000011900.0,
                     "snac": "11UB",
-                    "wdtk-id": 53.0
+                    "wdtk-id": 53.0,
+                    "alt-names-pipe-separated": "Aylesbury Vale"
                 },
                 {
                     "local-authority-code": "BAB",
@@ -3094,7 +3118,8 @@
                     "os-file": "",
                     "os": 7000000000015690.0,
                     "snac": "42UB",
-                    "wdtk-id": 54.0
+                    "wdtk-id": 54.0,
+                    "alt-names-pipe-separated": "Babergh"
                 },
                 {
                     "local-authority-code": "BAE",
@@ -3134,7 +3159,8 @@
                     "os-file": "",
                     "os": 7000000000008120.0,
                     "snac": "37UC",
-                    "wdtk-id": 64.0
+                    "wdtk-id": 64.0,
+                    "alt-names-pipe-separated": "Bassetlaw"
                 },
                 {
                     "local-authority-code": "BAI",
@@ -3174,7 +3200,8 @@
                     "os-file": "",
                     "os": 7000000000019730.0,
                     "snac": "22UB",
-                    "wdtk-id": 62.0
+                    "wdtk-id": 62.0,
+                    "alt-names-pipe-separated": "Basildon|basildon|basildon borough council|basildon district"
                 },
                 {
                     "local-authority-code": "BAN",
@@ -3214,7 +3241,8 @@
                     "os-file": "",
                     "os": 7000000000017650.0,
                     "snac": "24UB",
-                    "wdtk-id": 63.0
+                    "wdtk-id": 63.0,
+                    "alt-names-pipe-separated": "Basingstoke and Deane|Basingstoke & Deane"
                 },
                 {
                     "local-authority-code": "BAR",
@@ -3254,7 +3282,8 @@
                     "os-file": "",
                     "os": 7000000000012940.0,
                     "snac": "16UC",
-                    "wdtk-id": 61.0
+                    "wdtk-id": 61.0,
+                    "alt-names-pipe-separated": "Barrow-in-Furness"
                 },
                 {
                     "local-authority-code": "BAS",
@@ -3294,7 +3323,8 @@
                     "os-file": "BATH_AND_NORTH_EAST_SOMERSET",
                     "os": 7000000000025550.0,
                     "snac": "00HA",
-                    "wdtk-id": 65.0
+                    "wdtk-id": 65.0,
+                    "alt-names-pipe-separated": "Bath and North East Somerset|Bath & North East Somerset UA|bath and north east somerset|bath and north east somerset council"
                 },
                 {
                     "local-authority-code": "BBD",
@@ -3334,7 +3364,8 @@
                     "os-file": "BLACKBURN_WITH_DARWEN_(B)",
                     "os": 7000000000038840.0,
                     "snac": "00EX",
-                    "wdtk-id": 73.0
+                    "wdtk-id": 73.0,
+                    "alt-names-pipe-separated": "Blackburn with Darwen|Blackburn With Darwen UA|blackburn|blackburn with darwen|blackburn with darwen borough council"
                 },
                 {
                     "local-authority-code": "BDF",
@@ -3374,7 +3405,8 @@
                     "os-file": "BEDFORD_(B)",
                     "os": 7000000000043870.0,
                     "snac": "00KB",
-                    "wdtk-id": 66.0
+                    "wdtk-id": 66.0,
+                    "alt-names-pipe-separated": "Bedford|Bedford UA|bedford|bedford borough council"
                 },
                 {
                     "local-authority-code": "BDG",
@@ -3414,7 +3446,8 @@
                     "os-file": "",
                     "os": 7000000000010940.0,
                     "snac": "00AB",
-                    "wdtk-id": 58.0
+                    "wdtk-id": 58.0,
+                    "alt-names-pipe-separated": "Barking and Dagenham|Barking & Dagenham|barking and dagenham|barking and dagenham london boro|london borough of barking and dagenham"
                 },
                 {
                     "local-authority-code": "BEN",
@@ -3454,7 +3487,8 @@
                     "os-file": "",
                     "os": 7000000000011440.0,
                     "snac": "00AE",
-                    "wdtk-id": 85.0
+                    "wdtk-id": 85.0,
+                    "alt-names-pipe-separated": "Brent|brent|brent london boro|london borough of brent"
                 },
                 {
                     "local-authority-code": "BEX",
@@ -3494,7 +3528,8 @@
                     "os-file": "",
                     "os": 7000000000010750.0,
                     "snac": "00AD",
-                    "wdtk-id": 70.0
+                    "wdtk-id": 70.0,
+                    "alt-names-pipe-separated": "Bexley|bexley|bexley london boro|london borough of bexley"
                 },
                 {
                     "local-authority-code": "BFS",
@@ -3534,7 +3569,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95Z",
-                    "wdtk-id": 68.0
+                    "wdtk-id": 68.0,
+                    "alt-names-pipe-separated": "Belfast|belfast|belfast city|belfast city council"
                 },
                 {
                     "local-authority-code": "BGE",
@@ -3574,7 +3610,8 @@
                     "os-file": "PEN-Y-BONT_AR_OGWR_-_BRIDGEND",
                     "os": 7000000000025490.0,
                     "snac": "00PB",
-                    "wdtk-id": 87.0
+                    "wdtk-id": 87.0,
+                    "alt-names-pipe-separated": "Bridgend|Pen-y-bont ar Ogwr|bridgend|bridgend county borough|bridgend county borough council|pen-y-bont ar ogwr"
                 },
                 {
                     "local-authority-code": "BGW",
@@ -3614,7 +3651,8 @@
                     "os-file": "BLAENAU_GWENT_-_BLAENAU_GWENT",
                     "os": 7000000000025490.0,
                     "snac": "00PL",
-                    "wdtk-id": 75.0
+                    "wdtk-id": 75.0,
+                    "alt-names-pipe-separated": "Blaenau Gwent|blaenau gwent|blaenau gwent county borough council"
                 },
                 {
                     "local-authority-code": "BIR",
@@ -3654,7 +3692,8 @@
                     "os-file": "BIRMINGHAM_DISTRICT_(B)",
                     "os": 7000000000000010.0,
                     "snac": "00CN",
-                    "wdtk-id": 71.0
+                    "wdtk-id": 71.0,
+                    "alt-names-pipe-separated": "Birmingham|birmingham|birmingham city council|birmingham district"
                 },
                 {
                     "local-authority-code": "BKM",
@@ -3694,7 +3733,8 @@
                     "os-file": "BUCKINGHAMSHIRE_COUNTY",
                     "os": 7000000000011900.0,
                     "snac": "11",
-                    "wdtk-id": 96.0
+                    "wdtk-id": 96.0,
+                    "alt-names-pipe-separated": "Buckinghamshire County|buckinghamshire county|buckinghamshire county council"
                 },
                 {
                     "local-authority-code": "BLA",
@@ -3734,7 +3774,8 @@
                     "os-file": "",
                     "os": 7000000000023580.0,
                     "snac": "31UB",
-                    "wdtk-id": 72.0
+                    "wdtk-id": 72.0,
+                    "alt-names-pipe-separated": "Blaby"
                 },
                 {
                     "local-authority-code": "BMH",
@@ -3774,7 +3815,8 @@
                     "os-file": "",
                     "os": 7000000000038340.0,
                     "snac": "00HN",
-                    "wdtk-id": 80.0
+                    "wdtk-id": 80.0,
+                    "alt-names-pipe-separated": "Bournemouth|Bournemouth UA|bournemouth|bournemouth borough council"
                 },
                 {
                     "local-authority-code": "BNE",
@@ -3814,7 +3856,8 @@
                     "os-file": "",
                     "os": 7000000000011370.0,
                     "snac": "00AC",
-                    "wdtk-id": 59.0
+                    "wdtk-id": 59.0,
+                    "alt-names-pipe-separated": "Barnet"
                 },
                 {
                     "local-authority-code": "BNH",
@@ -3854,7 +3897,8 @@
                     "os-file": "THE_CITY_OF_BRIGHTON_AND_HOVE_(B)",
                     "os": 7000000000036740.0,
                     "snac": "00ML",
-                    "wdtk-id": 89.0
+                    "wdtk-id": 89.0,
+                    "alt-names-pipe-separated": "Brighton and Hove|Brighton & Hove UA|brighton and hove|brighton and hove city council|city of brighton and hove|the city of brighton and hove"
                 },
                 {
                     "local-authority-code": "BNS",
@@ -3894,7 +3938,8 @@
                     "os-file": "BARNSLEY_DISTRICT_(B)",
                     "os": 7000000000009180.0,
                     "snac": "00CC",
-                    "wdtk-id": 60.0
+                    "wdtk-id": 60.0,
+                    "alt-names-pipe-separated": "Barnsley|barnsley|barnsley district|barnsley metropolitan borough council"
                 },
                 {
                     "local-authority-code": "BOL",
@@ -3934,7 +3979,8 @@
                     "os-file": "BOLTON_DISTRICT_(B)",
                     "os": 7000000000018830.0,
                     "snac": "00BL",
-                    "wdtk-id": 78.0
+                    "wdtk-id": 78.0,
+                    "alt-names-pipe-separated": "Bolton|bolton|bolton district|bolton metropolitan borough council"
                 },
                 {
                     "local-authority-code": "BOS",
@@ -3974,7 +4020,8 @@
                     "os-file": "",
                     "os": 7000000000013350.0,
                     "snac": "17UC",
-                    "wdtk-id": 77.0
+                    "wdtk-id": 77.0,
+                    "alt-names-pipe-separated": "Bolsover"
                 },
                 {
                     "local-authority-code": "BOT",
@@ -4014,7 +4061,8 @@
                     "os-file": "",
                     "os": 7000000000005300.0,
                     "snac": "32UB",
-                    "wdtk-id": 79.0
+                    "wdtk-id": 79.0,
+                    "alt-names-pipe-separated": "Boston"
                 },
                 {
                     "local-authority-code": "BPC",
@@ -4054,7 +4102,8 @@
                     "os-file": "BOURNEMOUTH,_CHRISTCHURCH_AND_POOLE",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91513.0
+                    "wdtk-id": 91513.0,
+                    "alt-names-pipe-separated": "Bournemouth, Christchurch and Poole|Bournemouth Christchurch and Poole|bournemouth, christchurch and poole borough council"
                 },
                 {
                     "local-authority-code": "BPL",
@@ -4094,7 +4143,8 @@
                     "os-file": "BLACKPOOL_(B)",
                     "os": 7000000000038860.0,
                     "snac": "00EY",
-                    "wdtk-id": 74.0
+                    "wdtk-id": 74.0,
+                    "alt-names-pipe-separated": "Blackpool|Blackpool UA|blackpool|blackpool borough council"
                 },
                 {
                     "local-authority-code": "BRA",
@@ -4134,7 +4184,8 @@
                     "os-file": "",
                     "os": 7000000000019790.0,
                     "snac": "22UC",
-                    "wdtk-id": 83.0
+                    "wdtk-id": 83.0,
+                    "alt-names-pipe-separated": "Braintree|braintree|braintree district|braintree district council"
                 },
                 {
                     "local-authority-code": "BRC",
@@ -4174,7 +4225,8 @@
                     "os-file": "BRACKNELL_FOREST_(B)",
                     "os": 7000000000038890.0,
                     "snac": "00MA",
-                    "wdtk-id": 81.0
+                    "wdtk-id": 81.0,
+                    "alt-names-pipe-separated": "Bracknell Forest|Bracknell Forest UA"
                 },
                 {
                     "local-authority-code": "BRD",
@@ -4214,7 +4266,8 @@
                     "os-file": "BRADFORD_DISTRICT_(B)",
                     "os": 7000000000016720.0,
                     "snac": "00CX",
-                    "wdtk-id": 82.0
+                    "wdtk-id": 82.0,
+                    "alt-names-pipe-separated": "Bradford|bradford|bradford district|bradford mdc|bradford metropolitan district council"
                 },
                 {
                     "local-authority-code": "BRE",
@@ -4254,7 +4307,8 @@
                     "os-file": "",
                     "os": 7000000000006910.0,
                     "snac": "33UB",
-                    "wdtk-id": 84.0
+                    "wdtk-id": 84.0,
+                    "alt-names-pipe-separated": "Breckland"
                 },
                 {
                     "local-authority-code": "BRM",
@@ -4294,7 +4348,8 @@
                     "os-file": "",
                     "os": 7000000000003080.0,
                     "snac": "47UB",
-                    "wdtk-id": 93.0
+                    "wdtk-id": 93.0,
+                    "alt-names-pipe-separated": "Bromsgrove|bromsgrove|bromsgrove district|bromsgrove district council"
                 },
                 {
                     "local-authority-code": "BRO",
@@ -4334,7 +4389,8 @@
                     "os-file": "",
                     "os": 7000000000006550.0,
                     "snac": "33UC",
-                    "wdtk-id": 91.0
+                    "wdtk-id": 91.0,
+                    "alt-names-pipe-separated": "Broadland|broadland|broadland district|broadland district council"
                 },
                 {
                     "local-authority-code": "BRT",
@@ -4374,7 +4430,8 @@
                     "os-file": "",
                     "os": 7000000000007990.0,
                     "snac": "37UD",
-                    "wdtk-id": 95.0
+                    "wdtk-id": 95.0,
+                    "alt-names-pipe-separated": "Broxtowe"
                 },
                 {
                     "local-authority-code": "BRW",
@@ -4414,7 +4471,8 @@
                     "os-file": "",
                     "os": 7000000000019980.0,
                     "snac": "22UD",
-                    "wdtk-id": 86.0
+                    "wdtk-id": 86.0,
+                    "alt-names-pipe-separated": "Brentwood"
                 },
                 {
                     "local-authority-code": "BRX",
@@ -4454,7 +4512,8 @@
                     "os-file": "",
                     "os": 7000000000003620.0,
                     "snac": "26UB",
-                    "wdtk-id": 94.0
+                    "wdtk-id": 94.0,
+                    "alt-names-pipe-separated": "Broxbourne|borough of broxbourne"
                 },
                 {
                     "local-authority-code": "BRY",
@@ -4494,7 +4553,8 @@
                     "os-file": "",
                     "os": 7000000000010770.0,
                     "snac": "00AF",
-                    "wdtk-id": 92.0
+                    "wdtk-id": 92.0,
+                    "alt-names-pipe-separated": "Bromley|bromley|bromley london boro|london borough of bromley"
                 },
                 {
                     "local-authority-code": "BST",
@@ -4534,7 +4594,8 @@
                     "os-file": "CITY_OF_BRISTOL_(B)",
                     "os": 7000000000025520.0,
                     "snac": "00HB",
-                    "wdtk-id": 90.0
+                    "wdtk-id": 90.0,
+                    "alt-names-pipe-separated": "City of Bristol|Bristol, City of|Bristol UA|bristol|bristol city council|bristol city of|bristol, city of|city of bristol"
                 },
                 {
                     "local-authority-code": "BUC",
@@ -4574,7 +4635,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 96.0
+                    "wdtk-id": 96.0,
+                    "alt-names-pipe-separated": "Buckinghamshire|buckinghamshire"
                 },
                 {
                     "local-authority-code": "BUN",
@@ -4614,7 +4676,8 @@
                     "os-file": "",
                     "os": 7000000000004560.0,
                     "snac": "30UD",
-                    "wdtk-id": 97.0
+                    "wdtk-id": 97.0,
+                    "alt-names-pipe-separated": "Burnley"
                 },
                 {
                     "local-authority-code": "BUR",
@@ -4654,7 +4717,8 @@
                     "os-file": "BURY_DISTRICT_(B)",
                     "os": 7000000000018840.0,
                     "snac": "00BM",
-                    "wdtk-id": 98.0
+                    "wdtk-id": 98.0,
+                    "alt-names-pipe-separated": "Bury|bury|bury district|bury metropolitan borough council"
                 },
                 {
                     "local-authority-code": "CAB",
@@ -4694,7 +4758,8 @@
                     "os-file": "",
                     "os": 7000000000001250.0,
                     "snac": "12UB",
-                    "wdtk-id": 101.0
+                    "wdtk-id": 101.0,
+                    "alt-names-pipe-separated": "Cambridge"
                 },
                 {
                     "local-authority-code": "CAM",
@@ -4734,7 +4799,8 @@
                     "os-file": "CAMBRIDGESHIRE_COUNTY",
                     "os": 7000000000001380.0,
                     "snac": "12",
-                    "wdtk-id": 102.0
+                    "wdtk-id": 102.0,
+                    "alt-names-pipe-separated": "Cambridgeshire|cambridgeshire|cambridgeshire county|cambridgeshire county council"
                 },
                 {
                     "local-authority-code": "CAN",
@@ -4774,7 +4840,8 @@
                     "os-file": "",
                     "os": 7000000000014860.0,
                     "snac": "41UB",
-                    "wdtk-id": 104.0
+                    "wdtk-id": 104.0,
+                    "alt-names-pipe-separated": "Cannock Chase"
                 },
                 {
                     "local-authority-code": "CAR",
@@ -4814,7 +4881,8 @@
                     "os-file": "",
                     "os": 7000000000012710.0,
                     "snac": "16UD",
-                    "wdtk-id": 108.0
+                    "wdtk-id": 108.0,
+                    "alt-names-pipe-separated": "Carlisle"
                 },
                 {
                     "local-authority-code": "CAS",
@@ -4854,7 +4922,8 @@
                     "os-file": "",
                     "os": 7000000000019450.0,
                     "snac": "22UE",
-                    "wdtk-id": 113.0
+                    "wdtk-id": 113.0,
+                    "alt-names-pipe-separated": "Castle Point"
                 },
                 {
                     "local-authority-code": "CAT",
@@ -4894,7 +4963,8 @@
                     "os-file": "",
                     "os": 7000000000018130.0,
                     "snac": "29UC",
-                    "wdtk-id": 105.0
+                    "wdtk-id": 105.0,
+                    "alt-names-pipe-separated": "Canterbury"
                 },
                 {
                     "local-authority-code": "CAY",
@@ -4934,7 +5004,8 @@
                     "os-file": "CAERFFILI_-_CAERPHILLY",
                     "os": 7000000000025490.0,
                     "snac": "00PK",
-                    "wdtk-id": 99.0
+                    "wdtk-id": 99.0,
+                    "alt-names-pipe-separated": "Caerphilly|Caerffili|caerffili|caerphilly|caerphilly county borough|caerphilly county borough council"
                 },
                 {
                     "local-authority-code": "CBD",
@@ -4974,7 +5045,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Cumberland|cumberland"
                 },
                 {
                     "local-authority-code": "CBF",
@@ -5014,7 +5086,8 @@
                     "os-file": "CENTRAL_BEDFORDSHIRE",
                     "os": 7000000000043870.0,
                     "snac": "00KC",
-                    "wdtk-id": 4311.0
+                    "wdtk-id": 4311.0,
+                    "alt-names-pipe-separated": "Central Bedfordshire|Central Bedfordshire UA|central bedfordshire|central bedfordshire council"
                 },
                 {
                     "local-authority-code": "CCG",
@@ -5054,7 +5127,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54907.0
+                    "wdtk-id": 54907.0,
+                    "alt-names-pipe-separated": "Causeway Coast and Glens|causeway coast and glens"
                 },
                 {
                     "local-authority-code": "CGN",
@@ -5094,7 +5168,8 @@
                     "os-file": "SIR_CEREDIGION_-_CEREDIGION",
                     "os": 7000000000025480.0,
                     "snac": "00NQ",
-                    "wdtk-id": 115.0
+                    "wdtk-id": 115.0,
+                    "alt-names-pipe-separated": "Ceredigion|ceredigion|ceredigion county council"
                 },
                 {
                     "local-authority-code": "CHA",
@@ -5134,7 +5209,8 @@
                     "os-file": "",
                     "os": 7000000000023450.0,
                     "snac": "31UC",
-                    "wdtk-id": 116.0
+                    "wdtk-id": 116.0,
+                    "alt-names-pipe-separated": "Charnwood"
                 },
                 {
                     "local-authority-code": "CHC",
@@ -5174,7 +5250,8 @@
                     "os-file": "",
                     "os": 7000000000014200.0,
                     "snac": "19UC",
-                    "wdtk-id": 127.0
+                    "wdtk-id": 127.0,
+                    "alt-names-pipe-separated": "Christchurch"
                 },
                 {
                     "local-authority-code": "CHE",
@@ -5214,7 +5291,8 @@
                     "os-file": "CHESHIRE_EAST_(B)",
                     "os": 7000000000043550.0,
                     "snac": "00EQ",
-                    "wdtk-id": 4305.0
+                    "wdtk-id": 4305.0,
+                    "alt-names-pipe-separated": "Cheshire East|Cheshire East UA"
                 },
                 {
                     "local-authority-code": "CHI",
@@ -5254,7 +5332,8 @@
                     "os-file": "",
                     "os": 7000000000016440.0,
                     "snac": "45UD",
-                    "wdtk-id": 124.0
+                    "wdtk-id": 124.0,
+                    "alt-names-pipe-separated": "Chichester|chichester|chichester district|chichester district council"
                 },
                 {
                     "local-authority-code": "CHL",
@@ -5294,7 +5373,8 @@
                     "os-file": "",
                     "os": 7000000000019700.0,
                     "snac": "22UF",
-                    "wdtk-id": 117.0
+                    "wdtk-id": 117.0,
+                    "alt-names-pipe-separated": "Chelmsford|chelmsford|chelmsford city council|chelmsford district"
                 },
                 {
                     "local-authority-code": "CHN",
@@ -5334,7 +5414,8 @@
                     "os-file": "",
                     "os": 7000000000011770.0,
                     "snac": "11UC",
-                    "wdtk-id": 125.0
+                    "wdtk-id": 125.0,
+                    "alt-names-pipe-separated": "Chiltern"
                 },
                 {
                     "local-authority-code": "CHO",
@@ -5374,7 +5455,8 @@
                     "os-file": "",
                     "os": 7000000000004760.0,
                     "snac": "30UE",
-                    "wdtk-id": 126.0
+                    "wdtk-id": 126.0,
+                    "alt-names-pipe-separated": "Chorley"
                 },
                 {
                     "local-authority-code": "CHR",
@@ -5414,7 +5496,8 @@
                     "os-file": "",
                     "os": 7000000000008500.0,
                     "snac": "38UB",
-                    "wdtk-id": 119.0
+                    "wdtk-id": 119.0,
+                    "alt-names-pipe-separated": "Cherwell"
                 },
                 {
                     "local-authority-code": "CHS",
@@ -5454,7 +5537,8 @@
                     "os-file": "",
                     "os": 7000000000013710.0,
                     "snac": "17UD",
-                    "wdtk-id": 123.0
+                    "wdtk-id": 123.0,
+                    "alt-names-pipe-separated": "Chesterfield"
                 },
                 {
                     "local-authority-code": "CHT",
@@ -5494,7 +5578,8 @@
                     "os-file": "",
                     "os": 7000000000020270.0,
                     "snac": "23UB",
-                    "wdtk-id": 118.0
+                    "wdtk-id": 118.0,
+                    "alt-names-pipe-separated": "Cheltenham|cheltenham|cheltenham borough council|cheltenham district"
                 },
                 {
                     "local-authority-code": "CHW",
@@ -5534,7 +5619,8 @@
                     "os-file": "CHESHIRE_WEST_AND_CHESTER_(B)",
                     "os": 7000000000043550.0,
                     "snac": "00EW",
-                    "wdtk-id": 4306.0
+                    "wdtk-id": 4306.0,
+                    "alt-names-pipe-separated": "Cheshire West and Chester|Cheshire West And Chester UA"
                 },
                 {
                     "local-authority-code": "CLD",
@@ -5574,7 +5660,8 @@
                     "os-file": "CALDERDALE_DISTRICT_(B)",
                     "os": 7000000000016710.0,
                     "snac": "00CY",
-                    "wdtk-id": 100.0
+                    "wdtk-id": 100.0,
+                    "alt-names-pipe-separated": "Calderdale|calderdale|calderdale district|calderdale metropolitan borough council"
                 },
                 {
                     "local-authority-code": "CLK",
@@ -5614,7 +5701,8 @@
                     "os-file": "CLACKMANNANSHIRE",
                     "os": 7000000000030410.0,
                     "snac": "00QF",
-                    "wdtk-id": 130.0
+                    "wdtk-id": 130.0,
+                    "alt-names-pipe-separated": "Clackmannanshire|clackmannan|clackmannanshire|clackmannanshire council"
                 },
                 {
                     "local-authority-code": "CMA",
@@ -5654,7 +5742,8 @@
                     "os-file": "CUMBRIA_COUNTY",
                     "os": 7000000000013240.0,
                     "snac": "16",
-                    "wdtk-id": 147.0
+                    "wdtk-id": 147.0,
+                    "alt-names-pipe-separated": "Cumbria|cumbria|cumbria county|cumbria county council"
                 },
                 {
                     "local-authority-code": "CMD",
@@ -5694,7 +5783,8 @@
                     "os-file": "",
                     "os": 7000000000011240.0,
                     "snac": "00AG",
-                    "wdtk-id": 103.0
+                    "wdtk-id": 103.0,
+                    "alt-names-pipe-separated": "Camden|camden|camden london boro|london borough of camden"
                 },
                 {
                     "local-authority-code": "CMN",
@@ -5734,7 +5824,8 @@
                     "os-file": "SIR_GAERFYRDDIN_-_CARMARTHENSHIRE",
                     "os": 7000000000025480.0,
                     "snac": "00NU",
-                    "wdtk-id": 109.0
+                    "wdtk-id": 109.0,
+                    "alt-names-pipe-separated": "Carmarthenshire|Sir Gaerfyrddin|carmarthenshire|carmarthenshire county council|sir gaerfyrddin"
                 },
                 {
                     "local-authority-code": "COL",
@@ -5774,7 +5865,8 @@
                     "os-file": "",
                     "os": 7000000000019560.0,
                     "snac": "22UG",
-                    "wdtk-id": 131.0
+                    "wdtk-id": 131.0,
+                    "alt-names-pipe-separated": "Colchester"
                 },
                 {
                     "local-authority-code": "CON",
@@ -5814,7 +5906,8 @@
                     "os-file": "CORNWALL",
                     "os": 7000000000043750.0,
                     "snac": "00HE",
-                    "wdtk-id": 139.0
+                    "wdtk-id": 139.0,
+                    "alt-names-pipe-separated": "Cornwall|Cornwall UA|cornwall|cornwall council"
                 },
                 {
                     "local-authority-code": "COP",
@@ -5854,7 +5947,8 @@
                     "os-file": "",
                     "os": 7000000000012960.0,
                     "snac": "16UE",
-                    "wdtk-id": 137.0
+                    "wdtk-id": 137.0,
+                    "alt-names-pipe-separated": "Copeland"
                 },
                 {
                     "local-authority-code": "COR",
@@ -5894,7 +5988,8 @@
                     "os-file": "",
                     "os": 7000000000007280.0,
                     "snac": "34UB",
-                    "wdtk-id": 138.0
+                    "wdtk-id": 138.0,
+                    "alt-names-pipe-separated": "Corby"
                 },
                 {
                     "local-authority-code": "COT",
@@ -5934,7 +6029,8 @@
                     "os-file": "",
                     "os": 7000000000020220.0,
                     "snac": "23UC",
-                    "wdtk-id": 140.0
+                    "wdtk-id": 140.0,
+                    "alt-names-pipe-separated": "Cotswold"
                 },
                 {
                     "local-authority-code": "COV",
@@ -5974,7 +6070,8 @@
                     "os-file": "COVENTRY_DISTRICT_(B)",
                     "os": 7000000000000030.0,
                     "snac": "00CQ",
-                    "wdtk-id": 141.0
+                    "wdtk-id": 141.0,
+                    "alt-names-pipe-separated": "Coventry|coventry|coventry city council|coventry district"
                 },
                 {
                     "local-authority-code": "CPCA",
@@ -6014,7 +6111,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 64630.0
+                    "wdtk-id": 64630.0,
+                    "alt-names-pipe-separated": "Cambridgeshire and Peterborough CA"
                 },
                 {
                     "local-authority-code": "CRA",
@@ -6054,7 +6152,8 @@
                     "os-file": "",
                     "os": 7000000000021690.0,
                     "snac": "36UB",
-                    "wdtk-id": 143.0
+                    "wdtk-id": 143.0,
+                    "alt-names-pipe-separated": "Craven"
                 },
                 {
                     "local-authority-code": "CRF",
@@ -6094,7 +6193,8 @@
                     "os-file": "CAERDYDD_-_CARDIFF",
                     "os": 7000000000025480.0,
                     "snac": "00PT",
-                    "wdtk-id": 107.0
+                    "wdtk-id": 107.0,
+                    "alt-names-pipe-separated": "Cardiff|Caerdydd|The City of Cardiff Council|caerdydd|cardiff|Cardiff Council|city of cardiff council"
                 },
                 {
                     "local-authority-code": "CRW",
@@ -6134,7 +6234,8 @@
                     "os-file": "",
                     "os": 7000000000016350.0,
                     "snac": "45UE",
-                    "wdtk-id": 144.0
+                    "wdtk-id": 144.0,
+                    "alt-names-pipe-separated": "Crawley|crawley|crawley borough council|crawley district"
                 },
                 {
                     "local-authority-code": "CRY",
@@ -6174,7 +6275,8 @@
                     "os-file": "",
                     "os": 7000000000010890.0,
                     "snac": "00AH",
-                    "wdtk-id": 146.0
+                    "wdtk-id": 146.0,
+                    "alt-names-pipe-separated": "Croydon|croydon|croydon london boro|london borough of croydon"
                 },
                 {
                     "local-authority-code": "CWY",
@@ -6214,7 +6316,8 @@
                     "os-file": "CONWY_-_CONWY",
                     "os": 7000000000025490.0,
                     "snac": "00NE",
-                    "wdtk-id": 135.0
+                    "wdtk-id": 135.0,
+                    "alt-names-pipe-separated": "Conwy|conwy|conwy county borough council"
                 },
                 {
                     "local-authority-code": "DAC",
@@ -6254,7 +6357,8 @@
                     "os-file": "",
                     "os": 7000000000003920.0,
                     "snac": "26UC",
-                    "wdtk-id": 148.0
+                    "wdtk-id": 148.0,
+                    "alt-names-pipe-separated": "Dacorum"
                 },
                 {
                     "local-authority-code": "DAL",
@@ -6294,7 +6398,8 @@
                     "os-file": "DARLINGTON_(B)",
                     "os": 7000000000038400.0,
                     "snac": "00EH",
-                    "wdtk-id": 149.0
+                    "wdtk-id": 149.0,
+                    "alt-names-pipe-separated": "Darlington|Darlington UA|darlington|darlington borough council"
                 },
                 {
                     "local-authority-code": "DAR",
@@ -6334,7 +6439,8 @@
                     "os-file": "",
                     "os": 7000000000018630.0,
                     "snac": "29UD",
-                    "wdtk-id": 150.0
+                    "wdtk-id": 150.0,
+                    "alt-names-pipe-separated": "Dartford"
                 },
                 {
                     "local-authority-code": "DAV",
@@ -6374,7 +6480,8 @@
                     "os-file": "",
                     "os": 7000000000007450.0,
                     "snac": "34UC",
-                    "wdtk-id": 151.0
+                    "wdtk-id": 151.0,
+                    "alt-names-pipe-separated": "Daventry"
                 },
                 {
                     "local-authority-code": "DBY",
@@ -6414,7 +6521,8 @@
                     "os-file": "DERBYSHIRE_COUNTY",
                     "os": 7000000000013680.0,
                     "snac": "17",
-                    "wdtk-id": 154.0
+                    "wdtk-id": 154.0,
+                    "alt-names-pipe-separated": "Derbyshire|derbyshire|derbyshire county|derbyshire county council"
                 },
                 {
                     "local-authority-code": "DEB",
@@ -6454,7 +6562,8 @@
                     "os-file": "",
                     "os": 7000000000013670.0,
                     "snac": "17UF",
-                    "wdtk-id": 155.0
+                    "wdtk-id": 155.0,
+                    "alt-names-pipe-separated": "Derbyshire Dales"
                 },
                 {
                     "local-authority-code": "DEN",
@@ -6494,7 +6603,8 @@
                     "os-file": "SIR_DDINBYCH_-_DENBIGHSHIRE",
                     "os": 7000000000025480.0,
                     "snac": "00NG",
-                    "wdtk-id": 152.0
+                    "wdtk-id": 152.0,
+                    "alt-names-pipe-separated": "Denbighshire|Sir Ddinbych|denbighshire|denbighshire county council|sir ddinbych"
                 },
                 {
                     "local-authority-code": "DER",
@@ -6534,7 +6644,8 @@
                     "os-file": "CITY_OF_DERBY_(B)",
                     "os": 7000000000037530.0,
                     "snac": "00FK",
-                    "wdtk-id": 153.0
+                    "wdtk-id": 153.0,
+                    "alt-names-pipe-separated": "Derby|Derby City UA|Derby UA|city of derby|derby|derby city|derby city council"
                 },
                 {
                     "local-authority-code": "DEV",
@@ -6574,7 +6685,8 @@
                     "os-file": "DEVON_COUNTY",
                     "os": 7000000000023140.0,
                     "snac": "18",
-                    "wdtk-id": 157.0
+                    "wdtk-id": 157.0,
+                    "alt-names-pipe-separated": "Devon|devon|devon county|devon county council"
                 },
                 {
                     "local-authority-code": "DGY",
@@ -6614,7 +6726,8 @@
                     "os-file": "DUMFRIES_AND_GALLOWAY",
                     "os": 7000000000031900.0,
                     "snac": "00QH",
-                    "wdtk-id": 162.0
+                    "wdtk-id": 162.0,
+                    "alt-names-pipe-separated": "Dumfries and Galloway|Dumfries & Galloway Council|dumfries and galloway|dumfries and galloway council"
                 },
                 {
                     "local-authority-code": "DNC",
@@ -6654,7 +6767,8 @@
                     "os-file": "DONCASTER_DISTRICT_(B)",
                     "os": 7000000000009080.0,
                     "snac": "00CE",
-                    "wdtk-id": 158.0
+                    "wdtk-id": 158.0,
+                    "alt-names-pipe-separated": "Doncaster|doncaster|doncaster district|doncaster metropolitan borough council|city of doncaster council|city of doncaster|doncaster city council|doncaster city"
                 },
                 {
                     "local-authority-code": "DND",
@@ -6694,7 +6808,8 @@
                     "os-file": "DUNDEE_CITY",
                     "os": 7000000000030210.0,
                     "snac": "00QJ",
-                    "wdtk-id": 163.0
+                    "wdtk-id": 163.0,
+                    "alt-names-pipe-separated": "Dundee City|city of dundee|dundee|dundee city|dundee city council"
                 },
                 {
                     "local-authority-code": "DOR",
@@ -6734,7 +6849,8 @@
                     "os-file": "DORSET",
                     "os": 7000000000014360.0,
                     "snac": "19",
-                    "wdtk-id": 159.0
+                    "wdtk-id": 159.0,
+                    "alt-names-pipe-separated": "Dorset County|dorset county|dorset county council"
                 },
                 {
                     "local-authority-code": "DOV",
@@ -6774,7 +6890,8 @@
                     "os-file": "",
                     "os": 7000000000017970.0,
                     "snac": "29UE",
-                    "wdtk-id": 160.0
+                    "wdtk-id": 160.0,
+                    "alt-names-pipe-separated": "Dover"
                 },
                 {
                     "local-authority-code": "DRS",
@@ -6814,7 +6931,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54908.0
+                    "wdtk-id": 54908.0,
+                    "alt-names-pipe-separated": "Derry City and Strabane|derry and strabane|derry city and strabane"
                 },
                 {
                     "local-authority-code": "DST",
@@ -6854,7 +6972,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91365.0
+                    "wdtk-id": 91365.0,
+                    "alt-names-pipe-separated": "Dorset Council|Dorset|dorset"
                 },
                 {
                     "local-authority-code": "DTCA",
@@ -6894,7 +7013,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 155459.0
+                    "wdtk-id": 155459.0,
+                    "alt-names-pipe-separated": "Devon and Torbay CA|Devon and Torbay Combined Authority|Devon & Torbay Combined County Authority|Devon & Torbay CA|Devon & Torbay Combined Authority"
                 },
                 {
                     "local-authority-code": "DUD",
@@ -6934,7 +7054,8 @@
                     "os-file": "DUDLEY_DISTRICT_(B)",
                     "os": 7000000000000100.0,
                     "snac": "00CR",
-                    "wdtk-id": 161.0
+                    "wdtk-id": 161.0,
+                    "alt-names-pipe-separated": "Dudley|dudley|dudley district|dudley metropolitan borough council"
                 },
                 {
                     "local-authority-code": "DUR",
@@ -6974,7 +7095,8 @@
                     "os-file": "COUNTY_DURHAM",
                     "os": 7000000000043600.0,
                     "snac": "00EJ",
-                    "wdtk-id": 165.0
+                    "wdtk-id": 165.0,
+                    "alt-names-pipe-separated": "County Durham|Durham|Durham UA|county durham|durham|durham county council"
                 },
                 {
                     "local-authority-code": "EAL",
@@ -7014,7 +7136,8 @@
                     "os-file": "",
                     "os": 7000000000011390.0,
                     "snac": "00AJ",
-                    "wdtk-id": 166.0
+                    "wdtk-id": 166.0,
+                    "alt-names-pipe-separated": "Ealing|ealing|ealing london boro|london borough of ealing"
                 },
                 {
                     "local-authority-code": "EAS",
@@ -7054,7 +7177,8 @@
                     "os-file": "",
                     "os": 7000000000002630.0,
                     "snac": "21UC",
-                    "wdtk-id": 182.0
+                    "wdtk-id": 182.0,
+                    "alt-names-pipe-separated": "Eastbourne"
                 },
                 {
                     "local-authority-code": "EAT",
@@ -7094,7 +7218,8 @@
                     "os-file": "",
                     "os": 7000000000017590.0,
                     "snac": "24UD",
-                    "wdtk-id": 183.0
+                    "wdtk-id": 183.0,
+                    "alt-names-pipe-separated": "Eastleigh"
                 },
                 {
                     "local-authority-code": "EAY",
@@ -7134,7 +7259,8 @@
                     "os-file": "EAST_AYRSHIRE",
                     "os": 7000000000043390.0,
                     "snac": "00QK",
-                    "wdtk-id": 168.0
+                    "wdtk-id": 168.0,
+                    "alt-names-pipe-separated": "East Ayrshire|east ayrshire|east ayrshire council"
                 },
                 {
                     "local-authority-code": "ECA",
@@ -7174,7 +7300,8 @@
                     "os-file": "",
                     "os": 7000000000001340.0,
                     "snac": "12UC",
-                    "wdtk-id": 169.0
+                    "wdtk-id": 169.0,
+                    "alt-names-pipe-separated": "East Cambridgeshire"
                 },
                 {
                     "local-authority-code": "EDE",
@@ -7214,7 +7341,8 @@
                     "os-file": "",
                     "os": 7000000000022710.0,
                     "snac": "18UB",
-                    "wdtk-id": 170.0
+                    "wdtk-id": 170.0,
+                    "alt-names-pipe-separated": "East Devon|east devon|east devon district|east devon district council"
                 },
                 {
                     "local-authority-code": "EDH",
@@ -7254,7 +7382,8 @@
                     "os-file": "CITY_OF_EDINBURGH",
                     "os": 7000000000030500.0,
                     "snac": "00QP",
-                    "wdtk-id": 185.0
+                    "wdtk-id": 185.0,
+                    "alt-names-pipe-separated": "City of Edinburgh|city of edinburgh|city of edinburgh council|edinburgh|edinburgh (city of)|edinburgh, city of"
                 },
                 {
                     "local-authority-code": "EDN",
@@ -7294,7 +7423,8 @@
                     "os-file": "",
                     "os": 7000000000013040.0,
                     "snac": "16UF",
-                    "wdtk-id": 184.0
+                    "wdtk-id": 184.0,
+                    "alt-names-pipe-separated": "Eden"
                 },
                 {
                     "local-authority-code": "EDO",
@@ -7334,7 +7464,8 @@
                     "os-file": "",
                     "os": 7000000000014420.0,
                     "snac": "19UD",
-                    "wdtk-id": 171.0
+                    "wdtk-id": 171.0,
+                    "alt-names-pipe-separated": "East Dorset|east dorset|east dorset district|east dorset district council"
                 },
                 {
                     "local-authority-code": "EDU",
@@ -7374,7 +7505,8 @@
                     "os-file": "EAST_DUNBARTONSHIRE",
                     "os": 7000000000030500.0,
                     "snac": "00QL",
-                    "wdtk-id": 172.0
+                    "wdtk-id": 172.0,
+                    "alt-names-pipe-separated": "East Dunbartonshire|ease dunbartonshire|east dunbaronshire|east dunbarton|east dunbartonshire|east dunbartonshire council|east dunnbartonshire"
                 },
                 {
                     "local-authority-code": "EHA",
@@ -7414,7 +7546,8 @@
                     "os-file": "",
                     "os": 7000000000017310.0,
                     "snac": "24UC",
-                    "wdtk-id": 173.0
+                    "wdtk-id": 173.0,
+                    "alt-names-pipe-separated": "East Hampshire|east hampshire|east hampshire district|east hampshire district council"
                 },
                 {
                     "local-authority-code": "EHE",
@@ -7454,7 +7587,8 @@
                     "os-file": "",
                     "os": 7000000000003670.0,
                     "snac": "26UD",
-                    "wdtk-id": 174.0
+                    "wdtk-id": 174.0,
+                    "alt-names-pipe-separated": "East Hertfordshire|east hertfordshire|east hertfordshire district|east hertfordshire district council"
                 },
                 {
                     "local-authority-code": "ELI",
@@ -7494,7 +7628,8 @@
                     "os-file": "",
                     "os": 7000000000005310.0,
                     "snac": "32UC",
-                    "wdtk-id": 175.0
+                    "wdtk-id": 175.0,
+                    "alt-names-pipe-separated": "East Lindsey|east lindsey|east lindsey district|east lindsey district council"
                 },
                 {
                     "local-authority-code": "ELM",
@@ -7534,7 +7669,8 @@
                     "os-file": "",
                     "os": 7000000000013980.0,
                     "snac": "43UB",
-                    "wdtk-id": 600.0
+                    "wdtk-id": 600.0,
+                    "alt-names-pipe-separated": "Elmbridge"
                 },
                 {
                     "local-authority-code": "ELN",
@@ -7574,7 +7710,8 @@
                     "os-file": "EAST_LOTHIAN",
                     "os": 7000000000030500.0,
                     "snac": "00QM",
-                    "wdtk-id": 176.0
+                    "wdtk-id": 176.0,
+                    "alt-names-pipe-separated": "East Lothian|east lothian|east lothian council"
                 },
                 {
                     "local-authority-code": "ELS",
@@ -7614,7 +7751,8 @@
                     "os-file": "NA_H-EILEANAN_AN_IAR",
                     "os": 7000000000030020.0,
                     "snac": "00RJ",
-                    "wdtk-id": 133.0
+                    "wdtk-id": 133.0,
+                    "alt-names-pipe-separated": "Eilean Siar|Western Isles Council|Na h-Eileanan Siar|comhairle nan eilean siar|comhairle nan eilean siar (western isles)|eilean|eilean siar|na h-eileanan an iar|western isles"
                 },
                 {
                     "local-authority-code": "EMCA",
@@ -7654,7 +7792,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "East Midlands CC"
                 },
                 {
                     "local-authority-code": "ENF",
@@ -7694,7 +7833,8 @@
                     "os-file": "",
                     "os": 7000000000011320.0,
                     "snac": "00AK",
-                    "wdtk-id": 1604.0
+                    "wdtk-id": 1604.0,
+                    "alt-names-pipe-separated": "Enfield|enfield|enfield london boro|london borough of enfield"
                 },
                 {
                     "local-authority-code": "ENO",
@@ -7734,7 +7874,8 @@
                     "os-file": "",
                     "os": 7000000000007300.0,
                     "snac": "34UD",
-                    "wdtk-id": 177.0
+                    "wdtk-id": 177.0,
+                    "alt-names-pipe-separated": "East Northamptonshire"
                 },
                 {
                     "local-authority-code": "EPP",
@@ -7774,7 +7915,8 @@
                     "os-file": "",
                     "os": 7000000000019960.0,
                     "snac": "22UH",
-                    "wdtk-id": 186.0
+                    "wdtk-id": 186.0,
+                    "alt-names-pipe-separated": "Epping Forest"
                 },
                 {
                     "local-authority-code": "EPS",
@@ -7814,7 +7956,8 @@
                     "os-file": "",
                     "os": 7000000000013940.0,
                     "snac": "43UC",
-                    "wdtk-id": 187.0
+                    "wdtk-id": 187.0,
+                    "alt-names-pipe-separated": "Epsom and Ewell|Epsom & Ewell"
                 },
                 {
                     "local-authority-code": "ERE",
@@ -7854,7 +7997,8 @@
                     "os-file": "",
                     "os": 7000000000013260.0,
                     "snac": "17UG",
-                    "wdtk-id": 188.0
+                    "wdtk-id": 188.0,
+                    "alt-names-pipe-separated": "Erewash"
                 },
                 {
                     "local-authority-code": "ERW",
@@ -7894,7 +8038,8 @@
                     "os-file": "EAST_RENFREWSHIRE",
                     "os": 7000000000030840.0,
                     "snac": "00QN",
-                    "wdtk-id": 178.0
+                    "wdtk-id": 178.0,
+                    "alt-names-pipe-separated": "East Renfrewshire|east renfrewshire|east renfrewshire council"
                 },
                 {
                     "local-authority-code": "ERY",
@@ -7934,7 +8079,8 @@
                     "os-file": "EAST_RIDING_OF_YORKSHIRE",
                     "os": 7000000000025630.0,
                     "snac": "00FB",
-                    "wdtk-id": 179.0
+                    "wdtk-id": 179.0,
+                    "alt-names-pipe-separated": "East Riding of Yorkshire|East Riding Of Yorkshire UA|east riding of yorkshire|east riding of yorkshire council"
                 },
                 {
                     "local-authority-code": "ESK",
@@ -7974,7 +8120,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91370.0
+                    "wdtk-id": 91370.0,
+                    "alt-names-pipe-separated": "East Suffolk"
                 },
                 {
                     "local-authority-code": "ESS",
@@ -8014,7 +8161,8 @@
                     "os-file": "ESSEX__COUNTY",
                     "os": 7000000000019680.0,
                     "snac": "22",
-                    "wdtk-id": 189.0
+                    "wdtk-id": 189.0,
+                    "alt-names-pipe-separated": "Essex|essex|essex county|essex county council"
                 },
                 {
                     "local-authority-code": "EST",
@@ -8054,7 +8202,8 @@
                     "os-file": "",
                     "os": 7000000000015060.0,
                     "snac": "41UC",
-                    "wdtk-id": 180.0
+                    "wdtk-id": 180.0,
+                    "alt-names-pipe-separated": "East Staffordshire|east staffordshire|east staffordshire borough council|east staffordshire district"
                 },
                 {
                     "local-authority-code": "ESX",
@@ -8094,7 +8243,8 @@
                     "os-file": "EAST_SUSSEX_COUNTY",
                     "os": 7000000000002620.0,
                     "snac": "21",
-                    "wdtk-id": 181.0
+                    "wdtk-id": 181.0,
+                    "alt-names-pipe-separated": "East Sussex|east sussex|east sussex county|east sussex county council"
                 },
                 {
                     "local-authority-code": "EXE",
@@ -8134,7 +8284,8 @@
                     "os-file": "",
                     "os": 7000000000022600.0,
                     "snac": "18UC",
-                    "wdtk-id": 190.0
+                    "wdtk-id": 190.0,
+                    "alt-names-pipe-separated": "Exeter"
                 },
                 {
                     "local-authority-code": "FAL",
@@ -8174,7 +8325,8 @@
                     "os-file": "FALKIRK",
                     "os": 7000000000030500.0,
                     "snac": "00QQ",
-                    "wdtk-id": 191.0
+                    "wdtk-id": 191.0,
+                    "alt-names-pipe-separated": "Falkirk|falkirk|falkirk council"
                 },
                 {
                     "local-authority-code": "FAR",
@@ -8214,7 +8366,8 @@
                     "os-file": "",
                     "os": 7000000000017540.0,
                     "snac": "24UE",
-                    "wdtk-id": 601.0
+                    "wdtk-id": 601.0,
+                    "alt-names-pipe-separated": "Fareham"
                 },
                 {
                     "local-authority-code": "FEN",
@@ -8254,7 +8407,8 @@
                     "os-file": "",
                     "os": 7000000000001350.0,
                     "snac": "12UD",
-                    "wdtk-id": 192.0
+                    "wdtk-id": 192.0,
+                    "alt-names-pipe-separated": "Fenland"
                 },
                 {
                     "local-authority-code": "FIF",
@@ -8294,7 +8448,8 @@
                     "os-file": "FIFE",
                     "os": 7000000000030410.0,
                     "snac": "00QR",
-                    "wdtk-id": 603.0
+                    "wdtk-id": 603.0,
+                    "alt-names-pipe-separated": "Fife|fife|fife council"
                 },
                 {
                     "local-authority-code": "FLN",
@@ -8334,7 +8489,8 @@
                     "os-file": "SIR_Y_FFLINT_-_FLINTSHIRE",
                     "os": 7000000000025770.0,
                     "snac": "00NJ",
-                    "wdtk-id": 193.0
+                    "wdtk-id": 193.0,
+                    "alt-names-pipe-separated": "Flintshire|Sir y Fflint|flintshire|flintshire county council|sir y fflint"
                 },
                 {
                     "local-authority-code": "FMO",
@@ -8374,7 +8530,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54909.0
+                    "wdtk-id": 54909.0,
+                    "alt-names-pipe-separated": "Fermanagh and Omagh|fermanagh and omagh"
                 },
                 {
                     "local-authority-code": "FOE",
@@ -8414,7 +8571,8 @@
                     "os-file": "",
                     "os": 7000000000020500.0,
                     "snac": "23UD",
-                    "wdtk-id": 605.0
+                    "wdtk-id": 605.0,
+                    "alt-names-pipe-separated": "Forest of Dean"
                 },
                 {
                     "local-authority-code": "FOR",
@@ -8454,7 +8612,8 @@
                     "os-file": "",
                     "os": 7000000000015860.0,
                     "snac": "42UC",
-                    "wdtk-id": 604.0
+                    "wdtk-id": 604.0,
+                    "alt-names-pipe-separated": "Forest Heath"
                 },
                 {
                     "local-authority-code": "FYL",
@@ -8494,7 +8653,8 @@
                     "os-file": "",
                     "os": 7000000000004980.0,
                     "snac": "30UF",
-                    "wdtk-id": 194.0
+                    "wdtk-id": 194.0,
+                    "alt-names-pipe-separated": "Fylde"
                 },
                 {
                     "local-authority-code": "GAT",
@@ -8534,7 +8694,8 @@
                     "os-file": "GATESHEAD_DISTRICT_(B)",
                     "os": 7000000000009710.0,
                     "snac": "00CH",
-                    "wdtk-id": 195.0
+                    "wdtk-id": 195.0,
+                    "alt-names-pipe-separated": "Gateshead|gateshead|gateshead district|gateshead metropolitan borough council"
                 },
                 {
                     "local-authority-code": "GED",
@@ -8574,7 +8735,8 @@
                     "os-file": "",
                     "os": 7000000000007910.0,
                     "snac": "37UE",
-                    "wdtk-id": 196.0
+                    "wdtk-id": 196.0,
+                    "alt-names-pipe-separated": "Gedling"
                 },
                 {
                     "local-authority-code": "GLA",
@@ -8614,7 +8776,8 @@
                     "os-file": "GREATER_LONDON_AUTHORITY",
                     "os": 7000000000041440.0,
                     "snac": "",
-                    "wdtk-id": 606.0
+                    "wdtk-id": 606.0,
+                    "alt-names-pipe-separated": "Greater London|greater london"
                 },
                 {
                     "local-authority-code": "GLCA",
@@ -8654,7 +8817,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Greater Lincolnshire CA"
                 },
                 {
                     "local-authority-code": "GLG",
@@ -8694,7 +8858,8 @@
                     "os-file": "GLASGOW_CITY",
                     "os": 7000000000030630.0,
                     "snac": "00QS",
-                    "wdtk-id": 197.0
+                    "wdtk-id": 197.0,
+                    "alt-names-pipe-separated": "Glasgow City|city of glasgow|glasgow|glasgow city|glasgow city coucil|glasgow city council"
                 },
                 {
                     "local-authority-code": "GLO",
@@ -8734,7 +8899,8 @@
                     "os-file": "",
                     "os": 7000000000020390.0,
                     "snac": "23UE",
-                    "wdtk-id": 198.0
+                    "wdtk-id": 198.0,
+                    "alt-names-pipe-separated": "Gloucester"
                 },
                 {
                     "local-authority-code": "GLS",
@@ -8774,7 +8940,8 @@
                     "os-file": "GLOUCESTERSHIRE_COUNTY",
                     "os": 7000000000020610.0,
                     "snac": "23",
-                    "wdtk-id": 199.0
+                    "wdtk-id": 199.0,
+                    "alt-names-pipe-separated": "Gloucestershire|gloucestershire|gloucestershire county|gloucestershire county council"
                 },
                 {
                     "local-authority-code": "GMCA",
@@ -8814,7 +8981,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 8211.0
+                    "wdtk-id": 8211.0,
+                    "alt-names-pipe-separated": "Greater Manchester CA"
                 },
                 {
                     "local-authority-code": "GOS",
@@ -8854,7 +9022,8 @@
                     "os-file": "",
                     "os": 7000000000017370.0,
                     "snac": "24UF",
-                    "wdtk-id": 200.0
+                    "wdtk-id": 200.0,
+                    "alt-names-pipe-separated": "Gosport"
                 },
                 {
                     "local-authority-code": "GRA",
@@ -8894,7 +9063,8 @@
                     "os-file": "",
                     "os": 7000000000018510.0,
                     "snac": "29UG",
-                    "wdtk-id": 201.0
+                    "wdtk-id": 201.0,
+                    "alt-names-pipe-separated": "Gravesham"
                 },
                 {
                     "local-authority-code": "GRE",
@@ -8934,7 +9104,8 @@
                     "os-file": "",
                     "os": 7000000000010770.0,
                     "snac": "00AL",
-                    "wdtk-id": 203.0
+                    "wdtk-id": 203.0,
+                    "alt-names-pipe-separated": "Greenwich|greenwich|greenwich london boro|royal borough of greenwich"
                 },
                 {
                     "local-authority-code": "GRT",
@@ -8974,7 +9145,8 @@
                     "os-file": "",
                     "os": 7000000000014000.0,
                     "snac": "43UD",
-                    "wdtk-id": 204.0
+                    "wdtk-id": 204.0,
+                    "alt-names-pipe-separated": "Guildford"
                 },
                 {
                     "local-authority-code": "GRY",
@@ -9014,7 +9186,8 @@
                     "os-file": "",
                     "os": 7000000000006390.0,
                     "snac": "33UD",
-                    "wdtk-id": 202.0
+                    "wdtk-id": 202.0,
+                    "alt-names-pipe-separated": "Great Yarmouth|great yarmouth|great yarmouth borough council|great yarmouth district"
                 },
                 {
                     "local-authority-code": "GWN",
@@ -9054,7 +9227,8 @@
                     "os-file": "GWYNEDD_-_GWYNEDD",
                     "os": 7000000000025480.0,
                     "snac": "00NC",
-                    "wdtk-id": 205.0
+                    "wdtk-id": 205.0,
+                    "alt-names-pipe-separated": "Gwynedd|gwynedd|gwynedd council|gwynedd county council"
                 },
                 {
                     "local-authority-code": "HAA",
@@ -9094,7 +9268,8 @@
                     "os-file": "",
                     "os": 7000000000017290.0,
                     "snac": "24UH",
-                    "wdtk-id": 610.0
+                    "wdtk-id": 610.0,
+                    "alt-names-pipe-separated": "Havant"
                 },
                 {
                     "local-authority-code": "HAE",
@@ -9134,7 +9309,8 @@
                     "os-file": "",
                     "os": 7000000000021480.0,
                     "snac": "36UC",
-                    "wdtk-id": 207.0
+                    "wdtk-id": 207.0,
+                    "alt-names-pipe-separated": "Hambleton"
                 },
                 {
                     "local-authority-code": "HAG",
@@ -9174,7 +9350,8 @@
                     "os-file": "",
                     "os": 7000000000021490.0,
                     "snac": "36UD",
-                    "wdtk-id": 589.0
+                    "wdtk-id": 589.0,
+                    "alt-names-pipe-separated": "Harrogate"
                 },
                 {
                     "local-authority-code": "HAL",
@@ -9214,7 +9391,8 @@
                     "os-file": "HALTON_(B)",
                     "os": 7000000000038840.0,
                     "snac": "00ET",
-                    "wdtk-id": 607.0
+                    "wdtk-id": 607.0,
+                    "alt-names-pipe-separated": "Halton|Halton UA|halton|halton borough council"
                 },
                 {
                     "local-authority-code": "HAM",
@@ -9254,7 +9432,8 @@
                     "os-file": "HAMPSHIRE_COUNTY",
                     "os": 7000000000017760.0,
                     "snac": "24",
-                    "wdtk-id": 209.0
+                    "wdtk-id": 209.0,
+                    "alt-names-pipe-separated": "Hampshire|hampshire|hampshire county|hampshire county council"
                 },
                 {
                     "local-authority-code": "HAO",
@@ -9294,7 +9473,8 @@
                     "os-file": "",
                     "os": 7000000000023270.0,
                     "snac": "31UD",
-                    "wdtk-id": 210.0
+                    "wdtk-id": 210.0,
+                    "alt-names-pipe-separated": "Harborough"
                 },
                 {
                     "local-authority-code": "HAR",
@@ -9334,7 +9514,8 @@
                     "os-file": "",
                     "os": 7000000000020080.0,
                     "snac": "22UJ",
-                    "wdtk-id": 608.0
+                    "wdtk-id": 608.0,
+                    "alt-names-pipe-separated": "Harlow"
                 },
                 {
                     "local-authority-code": "HAS",
@@ -9374,7 +9555,8 @@
                     "os-file": "",
                     "os": 7000000000002580.0,
                     "snac": "21UD",
-                    "wdtk-id": 214.0
+                    "wdtk-id": 214.0,
+                    "alt-names-pipe-separated": "Hastings"
                 },
                 {
                     "local-authority-code": "HAT",
@@ -9414,7 +9596,8 @@
                     "os-file": "",
                     "os": 7000000000017480.0,
                     "snac": "24UG",
-                    "wdtk-id": 212.0
+                    "wdtk-id": 212.0,
+                    "alt-names-pipe-separated": "Hart|hart|hart district|hart district council"
                 },
                 {
                     "local-authority-code": "HAV",
@@ -9454,7 +9637,8 @@
                     "os-file": "",
                     "os": 7000000000010800.0,
                     "snac": "00AR",
-                    "wdtk-id": 611.0
+                    "wdtk-id": 611.0,
+                    "alt-names-pipe-separated": "Havering|havering|havering london boro|london borough of havering"
                 },
                 {
                     "local-authority-code": "HCK",
@@ -9494,7 +9678,8 @@
                     "os-file": "",
                     "os": 7000000000011190.0,
                     "snac": "00AM",
-                    "wdtk-id": 206.0
+                    "wdtk-id": 206.0,
+                    "alt-names-pipe-separated": "Hackney|hackney|hackney london boro|london borough of hackney"
                 },
                 {
                     "local-authority-code": "HEF",
@@ -9534,7 +9719,8 @@
                     "os-file": "COUNTY_OF_HEREFORDSHIRE",
                     "os": 7000000000038900.0,
                     "snac": "00GA",
-                    "wdtk-id": 612.0
+                    "wdtk-id": 612.0,
+                    "alt-names-pipe-separated": "Herefordshire|Herefordshire UA|county of herefordshire|herefordshire|herefordshire council|herefordshire, county of"
                 },
                 {
                     "local-authority-code": "HER",
@@ -9574,7 +9760,8 @@
                     "os-file": "",
                     "os": 7000000000003700.0,
                     "snac": "26UE",
-                    "wdtk-id": 216.0
+                    "wdtk-id": 216.0,
+                    "alt-names-pipe-separated": "Hertsmere"
                 },
                 {
                     "local-authority-code": "HIG",
@@ -9614,7 +9801,8 @@
                     "os-file": "",
                     "os": 7000000000013750.0,
                     "snac": "17UH",
-                    "wdtk-id": 217.0
+                    "wdtk-id": 217.0,
+                    "alt-names-pipe-separated": "High Peak"
                 },
                 {
                     "local-authority-code": "HIL",
@@ -9654,7 +9842,8 @@
                     "os-file": "",
                     "os": 7000000000011530.0,
                     "snac": "00AS",
-                    "wdtk-id": 218.0
+                    "wdtk-id": 218.0,
+                    "alt-names-pipe-separated": "Hillingdon|hillingdon|hillingdon london boro|london borough of hillingdon"
                 },
                 {
                     "local-authority-code": "HIN",
@@ -9694,7 +9883,8 @@
                     "os-file": "",
                     "os": 7000000000023550.0,
                     "snac": "31UE",
-                    "wdtk-id": 614.0
+                    "wdtk-id": 614.0,
+                    "alt-names-pipe-separated": "Hinckley and Bosworth|Hinckley & Bosworth"
                 },
                 {
                     "local-authority-code": "HLD",
@@ -9734,7 +9924,8 @@
                     "os-file": "HIGHLAND",
                     "os": 7000000000029630.0,
                     "snac": "00QT",
-                    "wdtk-id": 613.0
+                    "wdtk-id": 613.0,
+                    "alt-names-pipe-separated": "Highland|Highland Council|highands|highland|highlands|the highland council"
                 },
                 {
                     "local-authority-code": "HMF",
@@ -9774,7 +9965,8 @@
                     "os-file": "",
                     "os": 7000000000011250.0,
                     "snac": "00AN",
-                    "wdtk-id": 208.0
+                    "wdtk-id": 208.0,
+                    "alt-names-pipe-separated": "Hammersmith and Fulham|Hammersmith & Fulham|hammersmith and fulham|hammersmith and fulham london boro|london borough of hammersmith and fulham"
                 },
                 {
                     "local-authority-code": "HNS",
@@ -9814,7 +10006,8 @@
                     "os-file": "",
                     "os": 7000000000011480.0,
                     "snac": "00AT",
-                    "wdtk-id": 1585.0
+                    "wdtk-id": 1585.0,
+                    "alt-names-pipe-separated": "Hounslow|hounslow|hounslow london boro|london borough of hounslow"
                 },
                 {
                     "local-authority-code": "HOR",
@@ -9854,7 +10047,8 @@
                     "os-file": "",
                     "os": 7000000000016340.0,
                     "snac": "45UF",
-                    "wdtk-id": 219.0
+                    "wdtk-id": 219.0,
+                    "alt-names-pipe-separated": "Horsham"
                 },
                 {
                     "local-authority-code": "HPL",
@@ -9894,7 +10088,8 @@
                     "os-file": "HARTLEPOOL_(B)",
                     "os": 7000000000025580.0,
                     "snac": "00EB",
-                    "wdtk-id": 213.0
+                    "wdtk-id": 213.0,
+                    "alt-names-pipe-separated": "Hartlepool|Hartlepool UA|hartlepool|hartlepool borough council"
                 },
                 {
                     "local-authority-code": "HRT",
@@ -9934,7 +10129,8 @@
                     "os-file": "HERTFORDSHIRE_COUNTY",
                     "os": 7000000000003900.0,
                     "snac": "26",
-                    "wdtk-id": 215.0
+                    "wdtk-id": 215.0,
+                    "alt-names-pipe-separated": "Hertfordshire"
                 },
                 {
                     "local-authority-code": "HRW",
@@ -9974,7 +10170,8 @@
                     "os-file": "",
                     "os": 7000000000011390.0,
                     "snac": "00AQ",
-                    "wdtk-id": 609.0
+                    "wdtk-id": 609.0,
+                    "alt-names-pipe-separated": "Harrow|harrow|harrow london boro|london borough of harrow"
                 },
                 {
                     "local-authority-code": "HRY",
@@ -10014,7 +10211,8 @@
                     "os-file": "",
                     "os": 7000000000011290.0,
                     "snac": "00AP",
-                    "wdtk-id": 211.0
+                    "wdtk-id": 211.0,
+                    "alt-names-pipe-separated": "Haringey|haringey|haringey london boro|london borough of haringey"
                 },
                 {
                     "local-authority-code": "HUN",
@@ -10054,7 +10252,8 @@
                     "os-file": "",
                     "os": 7000000000001470.0,
                     "snac": "12UE",
-                    "wdtk-id": 615.0
+                    "wdtk-id": 615.0,
+                    "alt-names-pipe-separated": "Huntingdonshire"
                 },
                 {
                     "local-authority-code": "HYCA",
@@ -10094,7 +10293,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Yorkshire and The Humber CA"
                 },
                 {
                     "local-authority-code": "HYN",
@@ -10134,7 +10334,8 @@
                     "os-file": "",
                     "os": 7000000000004620.0,
                     "snac": "30UG",
-                    "wdtk-id": 220.0
+                    "wdtk-id": 220.0,
+                    "alt-names-pipe-separated": "Hyndburn"
                 },
                 {
                     "local-authority-code": "IOS",
@@ -10174,7 +10375,8 @@
                     "os-file": "ISLES_OF_SCILLY",
                     "os": 7000000000043970.0,
                     "snac": "00HF",
-                    "wdtk-id": 224.0
+                    "wdtk-id": 224.0,
+                    "alt-names-pipe-separated": "Isles of Scilly|isles of scilly"
                 },
                 {
                     "local-authority-code": "IOW",
@@ -10214,7 +10416,8 @@
                     "os-file": "ISLE_OF_WIGHT",
                     "os": 7000000000025460.0,
                     "snac": "00MW",
-                    "wdtk-id": 223.0
+                    "wdtk-id": 223.0,
+                    "alt-names-pipe-separated": "Isle of Wight|Isle Of Wight UA|isle of wight|isle of wight council"
                 },
                 {
                     "local-authority-code": "IPS",
@@ -10254,7 +10457,8 @@
                     "os-file": "",
                     "os": 7000000000015310.0,
                     "snac": "42UD",
-                    "wdtk-id": 221.0
+                    "wdtk-id": 221.0,
+                    "alt-names-pipe-separated": "Ipswich"
                 },
                 {
                     "local-authority-code": "ISL",
@@ -10294,7 +10498,8 @@
                     "os-file": "",
                     "os": 7000000000011280.0,
                     "snac": "00AU",
-                    "wdtk-id": 225.0
+                    "wdtk-id": 225.0,
+                    "alt-names-pipe-separated": "Islington|islington|islington london boro|london borough of islington"
                 },
                 {
                     "local-authority-code": "IVC",
@@ -10334,7 +10539,8 @@
                     "os-file": "INVERCLYDE",
                     "os": 7000000000030620.0,
                     "snac": "00QU",
-                    "wdtk-id": 616.0
+                    "wdtk-id": 616.0,
+                    "alt-names-pipe-separated": "Inverclyde|inverclyde|inverclyde council"
                 },
                 {
                     "local-authority-code": "KEC",
@@ -10374,7 +10580,8 @@
                     "os-file": "",
                     "os": 7000000000011270.0,
                     "snac": "00AW",
-                    "wdtk-id": 227.0
+                    "wdtk-id": 227.0,
+                    "alt-names-pipe-separated": "Kensington and Chelsea|Kensington & Chelsea|kensington and chelsea|kensington and chelsea london boro|royal borough of kensington and chelsea"
                 },
                 {
                     "local-authority-code": "KEN",
@@ -10414,7 +10621,8 @@
                     "os-file": "KENT_COUNTY",
                     "os": 7000000000018210.0,
                     "snac": "29",
-                    "wdtk-id": 228.0
+                    "wdtk-id": 228.0,
+                    "alt-names-pipe-separated": "Kent|kent|kent county|kent county council"
                 },
                 {
                     "local-authority-code": "KET",
@@ -10454,7 +10662,8 @@
                     "os-file": "",
                     "os": 7000000000007400.0,
                     "snac": "34UE",
-                    "wdtk-id": 230.0
+                    "wdtk-id": 230.0,
+                    "alt-names-pipe-separated": "Kettering"
                 },
                 {
                     "local-authority-code": "KHL",
@@ -10494,7 +10703,8 @@
                     "os-file": "CITY_OF_KINGSTON_UPON_HULL_(B)",
                     "os": 7000000000025630.0,
                     "snac": "00FA",
-                    "wdtk-id": 232.0
+                    "wdtk-id": 232.0,
+                    "alt-names-pipe-separated": "Kingston upon Hull|Kingston upon Hull, City of|Kingston Upon Hull UA|city of kingston upon hull|hull city|hull city council|kingston upon hull|kingston upon hull city of|kingston upon hull, city of|kingston-upon-hull city council|kingston-upon-hull"
                 },
                 {
                     "local-authority-code": "KIN",
@@ -10534,7 +10744,8 @@
                     "os-file": "",
                     "os": 7000000000007010.0,
                     "snac": "33UE",
-                    "wdtk-id": 231.0
+                    "wdtk-id": 231.0,
+                    "alt-names-pipe-separated": "Kings Lynn and West Norfolk|King's Lynn & West Norfolk|Kings Lynn & West Norfolk|borough council of kings lynn and west norfolk|king's lynn and west norfolk|king's lynn and west norfolk district|kings lynn and west norfolk|king's lynn and west norfolk borough"
                 },
                 {
                     "local-authority-code": "KIR",
@@ -10574,7 +10785,8 @@
                     "os-file": "KIRKLEES_DISTRICT_(B)",
                     "os": 7000000000016660.0,
                     "snac": "00CZ",
-                    "wdtk-id": 234.0
+                    "wdtk-id": 234.0,
+                    "alt-names-pipe-separated": "Kirklees|kirklees|kirklees council|kirklees district"
                 },
                 {
                     "local-authority-code": "KTT",
@@ -10614,7 +10826,8 @@
                     "os-file": "",
                     "os": 7000000000011410.0,
                     "snac": "00AX",
-                    "wdtk-id": 233.0
+                    "wdtk-id": 233.0,
+                    "alt-names-pipe-separated": "Kingston upon Thames|kingston upon thames|kingston upon thames london boro|kingston-upon-thames|royal borough of kingston upon thames"
                 },
                 {
                     "local-authority-code": "KWL",
@@ -10654,7 +10867,8 @@
                     "os-file": "KNOWSLEY_DISTRICT_(B)",
                     "os": 7000000000044500.0,
                     "snac": "00BX",
-                    "wdtk-id": 235.0
+                    "wdtk-id": 235.0,
+                    "alt-names-pipe-separated": "Knowsley|knowsley|knowsley council|knowsley district"
                 },
                 {
                     "local-authority-code": "LAC",
@@ -10694,7 +10908,8 @@
                     "os-file": "",
                     "os": 7000000000004920.0,
                     "snac": "30UH",
-                    "wdtk-id": 238.0
+                    "wdtk-id": 238.0,
+                    "alt-names-pipe-separated": "Lancaster|lancaster|lancaster city|lancaster city council|lancaster district"
                 },
                 {
                     "local-authority-code": "LAN",
@@ -10734,7 +10949,8 @@
                     "os-file": "LANCASHIRE_COUNTY",
                     "os": 7000000000005150.0,
                     "snac": "30",
-                    "wdtk-id": 237.0
+                    "wdtk-id": 237.0,
+                    "alt-names-pipe-separated": "Lancashire|lancashire|lancashire county|lancashire county council"
                 },
                 {
                     "local-authority-code": "LBC",
@@ -10774,7 +10990,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54910.0
+                    "wdtk-id": 54910.0,
+                    "alt-names-pipe-separated": "Lisburn and Castlereagh|lisburn and castlereagh|lisburn and castlereagh city"
                 },
                 {
                     "local-authority-code": "LBH",
@@ -10814,7 +11031,8 @@
                     "os-file": "",
                     "os": 7000000000011140.0,
                     "snac": "00AY",
-                    "wdtk-id": 236.0
+                    "wdtk-id": 236.0,
+                    "alt-names-pipe-separated": "Lambeth|lambeth|lambeth london boro|london borough of lambeth"
                 },
                 {
                     "local-authority-code": "LCCA",
@@ -10854,7 +11072,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 158380.0
+                    "wdtk-id": 158380.0,
+                    "alt-names-pipe-separated": "Lancashire CA"
                 },
                 {
                     "local-authority-code": "LCE",
@@ -10894,7 +11113,8 @@
                     "os-file": "CITY_OF_LEICESTER_(B)",
                     "os": 7000000000037530.0,
                     "snac": "00FN",
-                    "wdtk-id": 240.0
+                    "wdtk-id": 240.0,
+                    "alt-names-pipe-separated": "Leicester|Leicester City UA|Leicester UA|city of leicester|leicester|leicester city|leicester city council"
                 },
                 {
                     "local-authority-code": "LCR",
@@ -10934,7 +11154,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 52349.0
+                    "wdtk-id": 52349.0,
+                    "alt-names-pipe-separated": "Liverpool City CA|liverpool city region combined authority"
                 },
                 {
                     "local-authority-code": "LDS",
@@ -10974,7 +11195,8 @@
                     "os-file": "LEEDS_DISTRICT_(B)",
                     "os": 7000000000016670.0,
                     "snac": "00DA",
-                    "wdtk-id": 239.0
+                    "wdtk-id": 239.0,
+                    "alt-names-pipe-separated": "Leeds|leeds|leeds city council|leeds district"
                 },
                 {
                     "local-authority-code": "LEC",
@@ -11014,7 +11236,8 @@
                     "os-file": "LEICESTERSHIRE_COUNTY",
                     "os": 7000000000023420.0,
                     "snac": "31",
-                    "wdtk-id": 241.0
+                    "wdtk-id": 241.0,
+                    "alt-names-pipe-separated": "Leicestershire|leicestershire|leicestershire county|leicestershire county council"
                 },
                 {
                     "local-authority-code": "LEE",
@@ -11054,7 +11277,8 @@
                     "os-file": "",
                     "os": 7000000000002890.0,
                     "snac": "21UF",
-                    "wdtk-id": 242.0
+                    "wdtk-id": 242.0,
+                    "alt-names-pipe-separated": "Lewes"
                 },
                 {
                     "local-authority-code": "LEW",
@@ -11094,7 +11318,8 @@
                     "os-file": "",
                     "os": 7000000000011030.0,
                     "snac": "00AZ",
-                    "wdtk-id": 243.0
+                    "wdtk-id": 243.0,
+                    "alt-names-pipe-separated": "Lewisham|lewisham|lewisham london boro|london borough of lewisham"
                 },
                 {
                     "local-authority-code": "LIC",
@@ -11134,7 +11359,8 @@
                     "os-file": "",
                     "os": 7000000000005710.0,
                     "snac": "32UD",
-                    "wdtk-id": 245.0
+                    "wdtk-id": 245.0,
+                    "alt-names-pipe-separated": "City of Lincoln|Lincoln"
                 },
                 {
                     "local-authority-code": "LIF",
@@ -11174,7 +11400,8 @@
                     "os-file": "",
                     "os": 7000000000014790.0,
                     "snac": "41UD",
-                    "wdtk-id": 244.0
+                    "wdtk-id": 244.0,
+                    "alt-names-pipe-separated": "Lichfield"
                 },
                 {
                     "local-authority-code": "LIN",
@@ -11214,7 +11441,8 @@
                     "os-file": "LINCOLNSHIRE_COUNTY",
                     "os": 7000000000005940.0,
                     "snac": "32",
-                    "wdtk-id": 246.0
+                    "wdtk-id": 246.0,
+                    "alt-names-pipe-separated": "Lincolnshire|lincolnshire|lincolnshire county|lincolnshire county council"
                 },
                 {
                     "local-authority-code": "LIV",
@@ -11254,7 +11482,8 @@
                     "os-file": "LIVERPOOL_DISTRICT_(B)",
                     "os": 7000000000005970.0,
                     "snac": "00BY",
-                    "wdtk-id": 3.0
+                    "wdtk-id": 3.0,
+                    "alt-names-pipe-separated": "Liverpool|liverpool|liverpool city council|liverpool district"
                 },
                 {
                     "local-authority-code": "LND",
@@ -11294,7 +11523,8 @@
                     "os-file": "",
                     "os": 7000000000011100.0,
                     "snac": "00AA",
-                    "wdtk-id": 128.0
+                    "wdtk-id": 128.0,
+                    "alt-names-pipe-separated": "City of London|city and county of the city of london|city of london|city of london corporation"
                 },
                 {
                     "local-authority-code": "LUT",
@@ -11334,7 +11564,8 @@
                     "os-file": "LUTON_(B)",
                     "os": 7000000000037530.0,
                     "snac": "00KA",
-                    "wdtk-id": 247.0
+                    "wdtk-id": 247.0,
+                    "alt-names-pipe-separated": "Luton|Luton UA|luton|luton borough council"
                 },
                 {
                     "local-authority-code": "MAI",
@@ -11374,7 +11605,8 @@
                     "os-file": "",
                     "os": 7000000000018220.0,
                     "snac": "29UH",
-                    "wdtk-id": 250.0
+                    "wdtk-id": 250.0,
+                    "alt-names-pipe-separated": "Maidstone"
                 },
                 {
                     "local-authority-code": "MAL",
@@ -11414,7 +11646,8 @@
                     "os-file": "",
                     "os": 7000000000019500.0,
                     "snac": "22UK",
-                    "wdtk-id": 251.0
+                    "wdtk-id": 251.0,
+                    "alt-names-pipe-separated": "Maldon"
                 },
                 {
                     "local-authority-code": "MAN",
@@ -11454,7 +11687,8 @@
                     "os-file": "MANCHESTER_DISTRICT_(B)",
                     "os": 7000000000018820.0,
                     "snac": "00BN",
-                    "wdtk-id": 253.0
+                    "wdtk-id": 253.0,
+                    "alt-names-pipe-separated": "Manchester|manchester|manchester city council|manchester district"
                 },
                 {
                     "local-authority-code": "MAS",
@@ -11494,7 +11728,8 @@
                     "os-file": "",
                     "os": 7000000000008160.0,
                     "snac": "37UF",
-                    "wdtk-id": 254.0
+                    "wdtk-id": 254.0,
+                    "alt-names-pipe-separated": "Mansfield"
                 },
                 {
                     "local-authority-code": "MAV",
@@ -11534,7 +11769,8 @@
                     "os-file": "",
                     "os": 7000000000003290.0,
                     "snac": "47UC",
-                    "wdtk-id": 252.0
+                    "wdtk-id": 252.0,
+                    "alt-names-pipe-separated": "Malvern Hills"
                 },
                 {
                     "local-authority-code": "MDB",
@@ -11574,7 +11810,8 @@
                     "os-file": "MIDDLESBROUGH_(B)",
                     "os": 7000000000025580.0,
                     "snac": "00EC",
-                    "wdtk-id": 264.0
+                    "wdtk-id": 264.0,
+                    "alt-names-pipe-separated": "Middlesbrough|Middlesbrough UA|middlesbrough|middlesbrough borough council"
                 },
                 {
                     "local-authority-code": "MDE",
@@ -11614,7 +11851,8 @@
                     "os-file": "",
                     "os": 7000000000022900.0,
                     "snac": "18UD",
-                    "wdtk-id": 261.0
+                    "wdtk-id": 261.0,
+                    "alt-names-pipe-separated": "Mid Devon"
                 },
                 {
                     "local-authority-code": "MDW",
@@ -11654,7 +11892,8 @@
                     "os-file": "MEDWAY_(B)",
                     "os": 7000000000038900.0,
                     "snac": "00LC",
-                    "wdtk-id": 255.0
+                    "wdtk-id": 255.0,
+                    "alt-names-pipe-separated": "Medway|The Medway Towns UA|Medway Towns UA|medway|medway council"
                 },
                 {
                     "local-authority-code": "MEA",
@@ -11694,7 +11933,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54911.0
+                    "wdtk-id": 54911.0,
+                    "alt-names-pipe-separated": "Mid and East Antrim|mid and east antrim"
                 },
                 {
                     "local-authority-code": "MEL",
@@ -11734,7 +11974,8 @@
                     "os-file": "",
                     "os": 7000000000023350.0,
                     "snac": "31UG",
-                    "wdtk-id": 256.0
+                    "wdtk-id": 256.0,
+                    "alt-names-pipe-separated": "Melton"
                 },
                 {
                     "local-authority-code": "MEN",
@@ -11774,7 +12015,8 @@
                     "os-file": "",
                     "os": 7000000000043460.0,
                     "snac": "40UB",
-                    "wdtk-id": 257.0
+                    "wdtk-id": 257.0,
+                    "alt-names-pipe-separated": "Mendip"
                 },
                 {
                     "local-authority-code": "MIK",
@@ -11814,7 +12056,8 @@
                     "os-file": "MILTON_KEYNES_(B)",
                     "os": 7000000000038410.0,
                     "snac": "00MG",
-                    "wdtk-id": 266.0
+                    "wdtk-id": 266.0,
+                    "alt-names-pipe-separated": "Milton Keynes|Milton Keynes UA|milton keynes|milton keynes council"
                 },
                 {
                     "local-authority-code": "MLN",
@@ -11854,7 +12097,8 @@
                     "os-file": "MIDLOTHIAN",
                     "os": 7000000000030630.0,
                     "snac": "00QW",
-                    "wdtk-id": 265.0
+                    "wdtk-id": 265.0,
+                    "alt-names-pipe-separated": "Midlothian|midlothian|midlothian council"
                 },
                 {
                     "local-authority-code": "MOL",
@@ -11894,7 +12138,8 @@
                     "os-file": "",
                     "os": 7000000000044470.0,
                     "snac": "43UE",
-                    "wdtk-id": 267.0
+                    "wdtk-id": 267.0,
+                    "alt-names-pipe-separated": "Mole Valley"
                 },
                 {
                     "local-authority-code": "MON",
@@ -11934,7 +12179,8 @@
                     "os-file": "SIR_FYNWY_-_MONMOUTHSHIRE",
                     "os": 7000000000025480.0,
                     "snac": "00PP",
-                    "wdtk-id": 268.0
+                    "wdtk-id": 268.0,
+                    "alt-names-pipe-separated": "Monmouthshire|Sir Fynwy|monmouthshire|monmouthshire county council|sir fynwy"
                 },
                 {
                     "local-authority-code": "MRT",
@@ -11974,7 +12220,8 @@
                     "os-file": "",
                     "os": 7000000000010990.0,
                     "snac": "00BA",
-                    "wdtk-id": 259.0
+                    "wdtk-id": 259.0,
+                    "alt-names-pipe-separated": "Merton|london borough of merton|merton|merton london boro"
                 },
                 {
                     "local-authority-code": "MRY",
@@ -12014,7 +12261,8 @@
                     "os-file": "MORAY",
                     "os": 7000000000029950.0,
                     "snac": "00QX",
-                    "wdtk-id": 269.0
+                    "wdtk-id": 269.0,
+                    "alt-names-pipe-separated": "Moray|Moray Council|moray|moray council"
                 },
                 {
                     "local-authority-code": "MSS",
@@ -12054,7 +12302,8 @@
                     "os-file": "",
                     "os": 7000000000016210.0,
                     "snac": "45UG",
-                    "wdtk-id": 263.0
+                    "wdtk-id": 263.0,
+                    "alt-names-pipe-separated": "Mid Sussex"
                 },
                 {
                     "local-authority-code": "MSU",
@@ -12094,7 +12343,8 @@
                     "os-file": "",
                     "os": 7000000000015670.0,
                     "snac": "42UE",
-                    "wdtk-id": 262.0
+                    "wdtk-id": 262.0,
+                    "alt-names-pipe-separated": "Mid Suffolk"
                 },
                 {
                     "local-authority-code": "MTY",
@@ -12134,7 +12384,8 @@
                     "os-file": "MERTHYR_TUDFUL_-_MERTHYR_TYDFIL",
                     "os": 7000000000025490.0,
                     "snac": "00PH",
-                    "wdtk-id": 258.0
+                    "wdtk-id": 258.0,
+                    "alt-names-pipe-separated": "Merthyr Tydfil|Merthyr Tudful|merthyr tudful|merthyr tydfil|merthyr tydfil county borough council|merthyr tydfil ua"
                 },
                 {
                     "local-authority-code": "MUL",
@@ -12174,7 +12425,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54912.0
+                    "wdtk-id": 54912.0,
+                    "alt-names-pipe-separated": "Mid Ulster|Mid-Ulster District Council|mid ulster"
                 },
                 {
                     "local-authority-code": "NAY",
@@ -12214,7 +12466,8 @@
                     "os-file": "NORTH_AYRSHIRE",
                     "os": 7000000000030620.0,
                     "snac": "00QY",
-                    "wdtk-id": 624.0
+                    "wdtk-id": 624.0,
+                    "alt-names-pipe-separated": "North Ayrshire|north ayrshire|north ayrshire council"
                 },
                 {
                     "local-authority-code": "NBL",
@@ -12254,7 +12507,8 @@
                     "os-file": "NORTHUMBERLAND",
                     "os": 7000000000043670.0,
                     "snac": "00EM",
-                    "wdtk-id": 292.0
+                    "wdtk-id": 292.0,
+                    "alt-names-pipe-separated": "Northumberland|Northumberland UA|northumberland|northumberland council"
                 },
                 {
                     "local-authority-code": "NDE",
@@ -12294,7 +12548,8 @@
                     "os-file": "",
                     "os": 7000000000022930.0,
                     "snac": "18UE",
-                    "wdtk-id": 278.0
+                    "wdtk-id": 278.0,
+                    "alt-names-pipe-separated": "North Devon|north devon|north devon council|north devon district"
                 },
                 {
                     "local-authority-code": "NDO",
@@ -12334,7 +12589,8 @@
                     "os-file": "",
                     "os": 7000000000014450.0,
                     "snac": "19UE",
-                    "wdtk-id": 279.0
+                    "wdtk-id": 279.0,
+                    "alt-names-pipe-separated": "North Dorset|north dorset|north dorset district|north dorset district council"
                 },
                 {
                     "local-authority-code": "NEA",
@@ -12374,7 +12630,8 @@
                     "os-file": "",
                     "os": 7000000000008100.0,
                     "snac": "37UG",
-                    "wdtk-id": 271.0
+                    "wdtk-id": 271.0,
+                    "alt-names-pipe-separated": "Newark and Sherwood|Newark & Sherwood"
                 },
                 {
                     "local-authority-code": "NEC",
@@ -12414,7 +12671,8 @@
                     "os-file": "",
                     "os": 7000000000015170.0,
                     "snac": "41UE",
-                    "wdtk-id": 622.0
+                    "wdtk-id": 622.0,
+                    "alt-names-pipe-separated": "Newcastle-under-Lyme|newcastle-under-lyme|newcastle-under-lyme district|newcastle-under-lyme district council"
                 },
                 {
                     "local-authority-code": "NECA",
@@ -12454,7 +12712,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 52428.0
+                    "wdtk-id": 52428.0,
+                    "alt-names-pipe-separated": "North East CA"
                 },
                 {
                     "local-authority-code": "NED",
@@ -12494,7 +12753,8 @@
                     "os-file": "",
                     "os": 7000000000013390.0,
                     "snac": "17UJ",
-                    "wdtk-id": 626.0
+                    "wdtk-id": 626.0,
+                    "alt-names-pipe-separated": "North East Derbyshire"
                 },
                 {
                     "local-authority-code": "NEL",
@@ -12534,7 +12794,8 @@
                     "os-file": "NORTH_EAST_LINCOLNSHIRE_(B)",
                     "os": 7000000000025650.0,
                     "snac": "00FC",
-                    "wdtk-id": 627.0
+                    "wdtk-id": 627.0,
+                    "alt-names-pipe-separated": "North East Lincolnshire|North East Lincolnshire UA|north east lincolnshire|north east lincolnshire council"
                 },
                 {
                     "local-authority-code": "NESA",
@@ -12574,7 +12835,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 52428.0
+                    "wdtk-id": 52428.0,
+                    "alt-names-pipe-separated": "North East Mayoral Combined Authority|North East MCA|North East Strategic Authority"
                 },
                 {
                     "local-authority-code": "NET",
@@ -12614,7 +12876,8 @@
                     "os-file": "NEWCASTLE_UPON_TYNE_DISTRICT_(B)",
                     "os": 7000000000009780.0,
                     "snac": "00CJ",
-                    "wdtk-id": 272.0
+                    "wdtk-id": 272.0,
+                    "alt-names-pipe-separated": "Newcastle upon Tyne|newcastle city council|newcastle upon tyne|newcastle upon tyne district|newcastle-upon-tyne city council"
                 },
                 {
                     "local-authority-code": "NEW",
@@ -12654,7 +12917,8 @@
                     "os-file": "",
                     "os": 7000000000017730.0,
                     "snac": "24UJ",
-                    "wdtk-id": 270.0
+                    "wdtk-id": 270.0,
+                    "alt-names-pipe-separated": "New Forest"
                 },
                 {
                     "local-authority-code": "NFK",
@@ -12694,7 +12958,8 @@
                     "os-file": "NORFOLK_COUNTY",
                     "os": 7000000000007230.0,
                     "snac": "33",
-                    "wdtk-id": 276.0
+                    "wdtk-id": 276.0,
+                    "alt-names-pipe-separated": "Norfolk|norfolk|norfolk county|norfolk county council"
                 },
                 {
                     "local-authority-code": "NGM",
@@ -12734,7 +12999,8 @@
                     "os-file": "CITY_OF_NOTTINGHAM_(B)",
                     "os": 7000000000038850.0,
                     "snac": "00FY",
-                    "wdtk-id": 294.0
+                    "wdtk-id": 294.0,
+                    "alt-names-pipe-separated": "Nottingham|City of Nottingham UA|Nottingham UA|city of nottingham|nottingham|nottingham city|nottingham city council"
                 },
                 {
                     "local-authority-code": "NHE",
@@ -12774,7 +13040,8 @@
                     "os-file": "",
                     "os": 7000000000003890.0,
                     "snac": "26UF",
-                    "wdtk-id": 628.0
+                    "wdtk-id": 628.0,
+                    "alt-names-pipe-separated": "North Hertfordshire"
                 },
                 {
                     "local-authority-code": "NIR-A",
@@ -12814,7 +13081,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95A",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Derry"
                 },
                 {
                     "local-authority-code": "NIR-B",
@@ -12854,7 +13122,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95B",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Limavady"
                 },
                 {
                     "local-authority-code": "NIR-C",
@@ -12894,7 +13163,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95C",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Coleraine"
                 },
                 {
                     "local-authority-code": "NIR-D",
@@ -12934,7 +13204,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95D",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Ballymoney"
                 },
                 {
                     "local-authority-code": "NIR-E",
@@ -12974,7 +13245,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95E",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Moyle"
                 },
                 {
                     "local-authority-code": "NIR-F",
@@ -13014,7 +13286,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95F",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Larne"
                 },
                 {
                     "local-authority-code": "NIR-G",
@@ -13054,7 +13327,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95G",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Ballymena"
                 },
                 {
                     "local-authority-code": "NIR-H",
@@ -13094,7 +13368,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95H",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Magherafelt"
                 },
                 {
                     "local-authority-code": "NIR-I",
@@ -13134,7 +13409,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95I",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Cookstown"
                 },
                 {
                     "local-authority-code": "NIR-J",
@@ -13174,7 +13450,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95J",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Strabane"
                 },
                 {
                     "local-authority-code": "NIR-K",
@@ -13214,7 +13491,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95K",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Omagh"
                 },
                 {
                     "local-authority-code": "NIR-L",
@@ -13254,7 +13532,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95L",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Fermanagh"
                 },
                 {
                     "local-authority-code": "NIR-M",
@@ -13294,7 +13573,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95M",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Dungannon and South Tyrone"
                 },
                 {
                     "local-authority-code": "NIR-N",
@@ -13334,7 +13614,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95N",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Craigavon"
                 },
                 {
                     "local-authority-code": "NIR-O",
@@ -13374,7 +13655,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95O",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Armagh City"
                 },
                 {
                     "local-authority-code": "NIR-P",
@@ -13414,7 +13696,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95P",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Newry and Mourne"
                 },
                 {
                     "local-authority-code": "NIR-Q",
@@ -13454,7 +13737,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95Q",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Banbridge"
                 },
                 {
                     "local-authority-code": "NIR-R",
@@ -13494,7 +13778,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95R",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Down"
                 },
                 {
                     "local-authority-code": "NIR-S",
@@ -13534,7 +13819,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95S",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Lisburn"
                 },
                 {
                     "local-authority-code": "NIR-T",
@@ -13574,7 +13860,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95T",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Antrim"
                 },
                 {
                     "local-authority-code": "NIR-U",
@@ -13614,7 +13901,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95U",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Newtownabbey"
                 },
                 {
                     "local-authority-code": "NIR-V",
@@ -13654,7 +13942,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95V",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Carrickfergus"
                 },
                 {
                     "local-authority-code": "NIR-W",
@@ -13694,7 +13983,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95W",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "North Down"
                 },
                 {
                     "local-authority-code": "NIR-X",
@@ -13734,7 +14024,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95X",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Ards"
                 },
                 {
                     "local-authority-code": "NIR-Y",
@@ -13774,7 +14065,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "95Y",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Castlereagh"
                 },
                 {
                     "local-authority-code": "NKE",
@@ -13814,7 +14106,8 @@
                     "os-file": "",
                     "os": 7000000000005540.0,
                     "snac": "32UE",
-                    "wdtk-id": 280.0
+                    "wdtk-id": 280.0,
+                    "alt-names-pipe-separated": "North Kesteven"
                 },
                 {
                     "local-authority-code": "NLK",
@@ -13854,7 +14147,8 @@
                     "os-file": "NORTH_LANARKSHIRE",
                     "os": 7000000000030500.0,
                     "snac": "00QZ",
-                    "wdtk-id": 281.0
+                    "wdtk-id": 281.0,
+                    "alt-names-pipe-separated": "North Lanarkshire|north lanarkshire|north lanarkshire council"
                 },
                 {
                     "local-authority-code": "NLN",
@@ -13894,7 +14188,8 @@
                     "os-file": "NORTH_LINCOLNSHIRE_(B)",
                     "os": 7000000000025620.0,
                     "snac": "00FD",
-                    "wdtk-id": 282.0
+                    "wdtk-id": 282.0,
+                    "alt-names-pipe-separated": "North Lincolnshire|North Lincolnshire UA|north lincolnshire|north lincolnshire council"
                 },
                 {
                     "local-authority-code": "NMD",
@@ -13934,7 +14229,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 54913.0
+                    "wdtk-id": 54913.0,
+                    "alt-names-pipe-separated": "Newry, Mourne and Down |newry, mourne and down"
                 },
                 {
                     "local-authority-code": "NNO",
@@ -13974,7 +14270,8 @@
                     "os-file": "",
                     "os": 7000000000007020.0,
                     "snac": "33UF",
-                    "wdtk-id": 283.0
+                    "wdtk-id": 283.0,
+                    "alt-names-pipe-separated": "North Norfolk"
                 },
                 {
                     "local-authority-code": "NNT",
@@ -14014,7 +14311,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "North Northamptonshire"
                 },
                 {
                     "local-authority-code": "NOR",
@@ -14054,7 +14352,8 @@
                     "os-file": "",
                     "os": 7000000000007470.0,
                     "snac": "34UF",
-                    "wdtk-id": 629.0
+                    "wdtk-id": 629.0,
+                    "alt-names-pipe-separated": "Northampton"
                 },
                 {
                     "local-authority-code": "NOW",
@@ -14094,7 +14393,8 @@
                     "os-file": "",
                     "os": 7000000000006750.0,
                     "snac": "33UG",
-                    "wdtk-id": 293.0
+                    "wdtk-id": 293.0,
+                    "alt-names-pipe-separated": "Norwich"
                 },
                 {
                     "local-authority-code": "NSM",
@@ -14134,7 +14434,8 @@
                     "os-file": "NORTH_SOMERSET",
                     "os": 7000000000025500.0,
                     "snac": "00HC",
-                    "wdtk-id": 285.0
+                    "wdtk-id": 285.0,
+                    "alt-names-pipe-separated": "North Somerset|North Somerset UA|north somerset|north somerset council|north west somerset"
                 },
                 {
                     "local-authority-code": "NTCA",
@@ -14174,7 +14475,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91532.0
+                    "wdtk-id": 91532.0,
+                    "alt-names-pipe-separated": "newcastle upon tyne, north tyneside and northumberland combined authority|Newcastle Upon Tyne, North Tyneside and Northumberland Combined Authority"
                 },
                 {
                     "local-authority-code": "NTH",
@@ -14214,7 +14516,8 @@
                     "os-file": "NORTHAMPTONSHIRE_COUNTY",
                     "os": 7000000000007370.0,
                     "snac": "34",
-                    "wdtk-id": 291.0
+                    "wdtk-id": 291.0,
+                    "alt-names-pipe-separated": "Northamptonshire|northamptonshire|northamptonshire county|northamptonshire county council"
                 },
                 {
                     "local-authority-code": "NTL",
@@ -14254,7 +14557,8 @@
                     "os-file": "CASTELL-NEDD_PORT_TALBOT_-_NEATH_PORT_TALBOT",
                     "os": 7000000000025490.0,
                     "snac": "00NZ",
-                    "wdtk-id": 621.0
+                    "wdtk-id": 621.0,
+                    "alt-names-pipe-separated": "Neath Port Talbot|Castell-nedd Port Talbot|castell-nedd port talbot|neath port talbot|neath port talbot county borough council"
                 },
                 {
                     "local-authority-code": "NTT",
@@ -14294,7 +14598,8 @@
                     "os-file": "NOTTINGHAMSHIRE_COUNTY",
                     "os": 7000000000008120.0,
                     "snac": "37",
-                    "wdtk-id": 630.0
+                    "wdtk-id": 630.0,
+                    "alt-names-pipe-separated": "Nottinghamshire|nottinghamshire|nottinghamshire county|nottinghamshire county council"
                 },
                 {
                     "local-authority-code": "NTY",
@@ -14334,7 +14639,8 @@
                     "os-file": "NORTH_TYNESIDE_DISTRICT_(B)",
                     "os": 7000000000009690.0,
                     "snac": "00CK",
-                    "wdtk-id": 286.0
+                    "wdtk-id": 286.0,
+                    "alt-names-pipe-separated": "North Tyneside|north tyneside|north tyneside council|north tyneside district|north tyneside metropolitan borough council"
                 },
                 {
                     "local-authority-code": "NUN",
@@ -14374,7 +14680,8 @@
                     "os-file": "",
                     "os": 7000000000010050.0,
                     "snac": "44UC",
-                    "wdtk-id": 1602.0
+                    "wdtk-id": 1602.0,
+                    "alt-names-pipe-separated": "Nuneaton and Bedworth|Nuneaton & Bedworth"
                 },
                 {
                     "local-authority-code": "NWA",
@@ -14414,7 +14721,8 @@
                     "os-file": "",
                     "os": 7000000000010120.0,
                     "snac": "44UB",
-                    "wdtk-id": 287.0
+                    "wdtk-id": 287.0,
+                    "alt-names-pipe-separated": "North Warwickshire"
                 },
                 {
                     "local-authority-code": "NWL",
@@ -14454,7 +14762,8 @@
                     "os-file": "",
                     "os": 7000000000023610.0,
                     "snac": "31UH",
-                    "wdtk-id": 288.0
+                    "wdtk-id": 288.0,
+                    "alt-names-pipe-separated": "North West Leicestershire|north west leicestershire|north west leicestershire district|north west leicestershire district council"
                 },
                 {
                     "local-authority-code": "NWM",
@@ -14494,7 +14803,8 @@
                     "os-file": "",
                     "os": 7000000000010920.0,
                     "snac": "00BB",
-                    "wdtk-id": 273.0
+                    "wdtk-id": 273.0,
+                    "alt-names-pipe-separated": "Newham|london borough of newham|newham|newham london boro"
                 },
                 {
                     "local-authority-code": "NWP",
@@ -14534,7 +14844,8 @@
                     "os-file": "CASNEWYDD_-_NEWPORT",
                     "os": 7000000000044420.0,
                     "snac": "00PR",
-                    "wdtk-id": 274.0
+                    "wdtk-id": 274.0,
+                    "alt-names-pipe-separated": "Newport|Casnewydd|casnewydd|newport|newport city council"
                 },
                 {
                     "local-authority-code": "NYE",
@@ -14574,7 +14885,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "North Yorkshire|north yorkshire"
                 },
                 {
                     "local-authority-code": "NYK",
@@ -14614,7 +14926,8 @@
                     "os-file": "NORTH_YORKSHIRE_COUNTY",
                     "os": 7000000000022020.0,
                     "snac": "36",
-                    "wdtk-id": 290.0
+                    "wdtk-id": 290.0,
+                    "alt-names-pipe-separated": "North Yorkshire|north yorkshire|north yorkshire county|north yorkshire county council"
                 },
                 {
                     "local-authority-code": "OAD",
@@ -14654,7 +14967,8 @@
                     "os-file": "",
                     "os": 7000000000023410.0,
                     "snac": "31UJ",
-                    "wdtk-id": 631.0
+                    "wdtk-id": 631.0,
+                    "alt-names-pipe-separated": "Oadby and Wigston|Oadby & Wigston"
                 },
                 {
                     "local-authority-code": "OLD",
@@ -14694,7 +15008,8 @@
                     "os-file": "OLDHAM_DISTRICT_(B)",
                     "os": 7000000000018690.0,
                     "snac": "00BP",
-                    "wdtk-id": 295.0
+                    "wdtk-id": 295.0,
+                    "alt-names-pipe-separated": "Oldham|oldham|oldham district|oldham metropolitan borough council"
                 },
                 {
                     "local-authority-code": "ORK",
@@ -14734,7 +15049,8 @@
                     "os-file": "ORKNEY_ISLANDS",
                     "os": 7000000000029960.0,
                     "snac": "00RA",
-                    "wdtk-id": 296.0
+                    "wdtk-id": 296.0,
+                    "alt-names-pipe-separated": "Orkney Islands|orkney|orkney islands|orkney islands council"
                 },
                 {
                     "local-authority-code": "OXF",
@@ -14774,7 +15090,8 @@
                     "os-file": "OXFORDSHIRE_COUNTY",
                     "os": 7000000000008320.0,
                     "snac": "38",
-                    "wdtk-id": 28.0
+                    "wdtk-id": 28.0,
+                    "alt-names-pipe-separated": "Oxfordshire|oxfordshire|oxfordshire county|oxfordshire county council"
                 },
                 {
                     "local-authority-code": "OXO",
@@ -14814,7 +15131,8 @@
                     "os-file": "",
                     "os": 7000000000008440.0,
                     "snac": "38UC",
-                    "wdtk-id": 298.0
+                    "wdtk-id": 298.0,
+                    "alt-names-pipe-separated": "Oxford"
                 },
                 {
                     "local-authority-code": "PEM",
@@ -14854,7 +15172,8 @@
                     "os-file": "SIR_BENFRO_-_PEMBROKESHIRE",
                     "os": 7000000000025490.0,
                     "snac": "00NS",
-                    "wdtk-id": 299.0
+                    "wdtk-id": 299.0,
+                    "alt-names-pipe-separated": "Pembrokeshire|Sir Benfro|pembrokeshire|pembrokeshire county council|sir benfro"
                 },
                 {
                     "local-authority-code": "PEN",
@@ -14894,7 +15213,8 @@
                     "os-file": "",
                     "os": 7000000000043740.0,
                     "snac": "30UJ",
-                    "wdtk-id": 300.0
+                    "wdtk-id": 300.0,
+                    "alt-names-pipe-separated": "Pendle"
                 },
                 {
                     "local-authority-code": "PKN",
@@ -14934,7 +15254,8 @@
                     "os-file": "PERTH_AND_KINROSS",
                     "os": 7000000000030110.0,
                     "snac": "00RB",
-                    "wdtk-id": 302.0
+                    "wdtk-id": 302.0,
+                    "alt-names-pipe-separated": "Perth and Kinross|perth and kinross|perth and kinross council"
                 },
                 {
                     "local-authority-code": "PLY",
@@ -14974,7 +15295,8 @@
                     "os-file": "CITY_OF_PLYMOUTH_(B)",
                     "os": 7000000000038870.0,
                     "snac": "00HG",
-                    "wdtk-id": 304.0
+                    "wdtk-id": 304.0,
+                    "alt-names-pipe-separated": "Plymouth|Plymouth UA|city of plymouth|plymouth|plymouth city|plymouth city council"
                 },
                 {
                     "local-authority-code": "POL",
@@ -15014,7 +15336,8 @@
                     "os-file": "",
                     "os": 7000000000038330.0,
                     "snac": "00HP",
-                    "wdtk-id": 305.0
+                    "wdtk-id": 305.0,
+                    "alt-names-pipe-separated": "Poole|Poole UA|borough of poole|poole"
                 },
                 {
                     "local-authority-code": "POR",
@@ -15054,7 +15377,8 @@
                     "os-file": "CITY_OF_PORTSMOUTH_(B)",
                     "os": 7000000000037250.0,
                     "snac": "00MR",
-                    "wdtk-id": 306.0
+                    "wdtk-id": 306.0,
+                    "alt-names-pipe-separated": "Portsmouth|Portsmouth UA|city of portsmouth|portsmouth|portsmouth city council"
                 },
                 {
                     "local-authority-code": "POW",
@@ -15094,7 +15418,8 @@
                     "os-file": "POWYS_-_POWYS",
                     "os": 7000000000025490.0,
                     "snac": "00NN",
-                    "wdtk-id": 307.0
+                    "wdtk-id": 307.0,
+                    "alt-names-pipe-separated": "Powys|powys|powys county council"
                 },
                 {
                     "local-authority-code": "PRE",
@@ -15134,7 +15459,8 @@
                     "os-file": "",
                     "os": 7000000000004850.0,
                     "snac": "30UK",
-                    "wdtk-id": 308.0
+                    "wdtk-id": 308.0,
+                    "alt-names-pipe-separated": "Preston"
                 },
                 {
                     "local-authority-code": "PTE",
@@ -15174,7 +15500,8 @@
                     "os-file": "CITY_OF_PETERBOROUGH_(B)",
                     "os": 7000000000038880.0,
                     "snac": "00JA",
-                    "wdtk-id": 303.0
+                    "wdtk-id": 303.0,
+                    "alt-names-pipe-separated": "Peterborough|Peterborough UA|city of peterborough|peterborough|peterborough city|peterborough city council"
                 },
                 {
                     "local-authority-code": "PUR",
@@ -15214,7 +15541,8 @@
                     "os-file": "",
                     "os": 7000000000014360.0,
                     "snac": "19UG",
-                    "wdtk-id": 309.0
+                    "wdtk-id": 309.0,
+                    "alt-names-pipe-separated": "Purbeck"
                 },
                 {
                     "local-authority-code": "RCC",
@@ -15254,7 +15582,8 @@
                     "os-file": "REDCAR_AND_CLEVELAND_(B)",
                     "os": 7000000000025580.0,
                     "snac": "00EE",
-                    "wdtk-id": 312.0
+                    "wdtk-id": 312.0,
+                    "alt-names-pipe-separated": "Redcar and Cleveland|Redcar & Cleveland UA|redcar and cleveland|redcar and cleveland borough council"
                 },
                 {
                     "local-authority-code": "RCH",
@@ -15294,7 +15623,8 @@
                     "os-file": "ROCHDALE_DISTRICT_(B)",
                     "os": 7000000000018820.0,
                     "snac": "00BQ",
-                    "wdtk-id": 321.0
+                    "wdtk-id": 321.0,
+                    "alt-names-pipe-separated": "Rochdale|rochdale|rochdale district|rochdale metropolitan borough council"
                 },
                 {
                     "local-authority-code": "RCT",
@@ -15334,7 +15664,8 @@
                     "os-file": "RHONDDA_CYNON_TAF_-_RHONDDA_CYNON_TAF",
                     "os": 7000000000025500.0,
                     "snac": "00PF",
-                    "wdtk-id": 317.0
+                    "wdtk-id": 317.0,
+                    "alt-names-pipe-separated": "Rhondda Cynon Taff|rhondda cynon taf|rhondda cynon taf county borough council|rhondda cynon taff|rhondda, cynon, taff|rhondda,cynon,taff"
                 },
                 {
                     "local-authority-code": "RDB",
@@ -15374,7 +15705,8 @@
                     "os-file": "",
                     "os": 7000000000010950.0,
                     "snac": "00BC",
-                    "wdtk-id": 311.0
+                    "wdtk-id": 311.0,
+                    "alt-names-pipe-separated": "Redbridge|london borough of redbridge|redbridge|redbridge london boro"
                 },
                 {
                     "local-authority-code": "RDG",
@@ -15414,7 +15746,8 @@
                     "os-file": "READING_(B)",
                     "os": 7000000000038890.0,
                     "snac": "00MC",
-                    "wdtk-id": 310.0
+                    "wdtk-id": 310.0,
+                    "alt-names-pipe-separated": "Reading|Reading UA|reading|reading borough council"
                 },
                 {
                     "local-authority-code": "RED",
@@ -15454,7 +15787,8 @@
                     "os-file": "",
                     "os": 7000000000003080.0,
                     "snac": "47UD",
-                    "wdtk-id": 313.0
+                    "wdtk-id": 313.0,
+                    "alt-names-pipe-separated": "Redditch"
                 },
                 {
                     "local-authority-code": "REI",
@@ -15494,7 +15828,8 @@
                     "os-file": "",
                     "os": 7000000000013890.0,
                     "snac": "43UF",
-                    "wdtk-id": 314.0
+                    "wdtk-id": 314.0,
+                    "alt-names-pipe-separated": "Reigate and Banstead|Reigate & Banstead|reigate & banstead borough council"
                 },
                 {
                     "local-authority-code": "RFW",
@@ -15534,7 +15869,8 @@
                     "os-file": "RENFREWSHIRE",
                     "os": 7000000000030630.0,
                     "snac": "00RC",
-                    "wdtk-id": 315.0
+                    "wdtk-id": 315.0,
+                    "alt-names-pipe-separated": "Renfrewshire|renfrewshire|renfrewshire council"
                 },
                 {
                     "local-authority-code": "RIB",
@@ -15574,7 +15910,8 @@
                     "os-file": "",
                     "os": 7000000000004710.0,
                     "snac": "30UL",
-                    "wdtk-id": 318.0
+                    "wdtk-id": 318.0,
+                    "alt-names-pipe-separated": "Ribble Valley"
                 },
                 {
                     "local-authority-code": "RIC",
@@ -15614,7 +15951,8 @@
                     "os-file": "",
                     "os": 7000000000011420.0,
                     "snac": "00BD",
-                    "wdtk-id": 319.0
+                    "wdtk-id": 319.0,
+                    "alt-names-pipe-separated": "Richmond upon Thames|london borough of richmond upon thames|richmond upon thames|richmond upon thames london boro|richmond-upon-thames"
                 },
                 {
                     "local-authority-code": "RIH",
@@ -15654,7 +15992,8 @@
                     "os-file": "",
                     "os": 7000000000021980.0,
                     "snac": "36UE",
-                    "wdtk-id": 320.0
+                    "wdtk-id": 320.0,
+                    "alt-names-pipe-separated": "Richmondshire|richmondshire|richmondshire district|richmondshire district council"
                 },
                 {
                     "local-authority-code": "ROC",
@@ -15694,7 +16033,8 @@
                     "os-file": "",
                     "os": 7000000000019620.0,
                     "snac": "22UL",
-                    "wdtk-id": 633.0
+                    "wdtk-id": 633.0,
+                    "alt-names-pipe-separated": "Rochford"
                 },
                 {
                     "local-authority-code": "ROH",
@@ -15734,7 +16074,8 @@
                     "os-file": "",
                     "os": 7000000000002850.0,
                     "snac": "21UG",
-                    "wdtk-id": 323.0
+                    "wdtk-id": 323.0,
+                    "alt-names-pipe-separated": "Rother"
                 },
                 {
                     "local-authority-code": "ROS",
@@ -15774,7 +16115,8 @@
                     "os-file": "",
                     "os": 7000000000004570.0,
                     "snac": "30UM",
-                    "wdtk-id": 322.0
+                    "wdtk-id": 322.0,
+                    "alt-names-pipe-separated": "Rossendale"
                 },
                 {
                     "local-authority-code": "ROT",
@@ -15814,7 +16156,8 @@
                     "os-file": "ROTHERHAM_DISTRICT_(B)",
                     "os": 7000000000009120.0,
                     "snac": "00CF",
-                    "wdtk-id": 324.0
+                    "wdtk-id": 324.0,
+                    "alt-names-pipe-separated": "Rotherham|rotherham|rotherham district|rotherham metropolitan borough council"
                 },
                 {
                     "local-authority-code": "RUG",
@@ -15854,7 +16197,8 @@
                     "os-file": "",
                     "os": 7000000000009880.0,
                     "snac": "44UD",
-                    "wdtk-id": 325.0
+                    "wdtk-id": 325.0,
+                    "alt-names-pipe-separated": "Rugby"
                 },
                 {
                     "local-authority-code": "RUH",
@@ -15894,7 +16238,8 @@
                     "os-file": "",
                     "os": 7000000000017270.0,
                     "snac": "24UL",
-                    "wdtk-id": 327.0
+                    "wdtk-id": 327.0,
+                    "alt-names-pipe-separated": "Rushmoor"
                 },
                 {
                     "local-authority-code": "RUN",
@@ -15934,7 +16279,8 @@
                     "os-file": "",
                     "os": 7000000000014060.0,
                     "snac": "43UG",
-                    "wdtk-id": 634.0
+                    "wdtk-id": 634.0,
+                    "alt-names-pipe-separated": "Runnymede"
                 },
                 {
                     "local-authority-code": "RUS",
@@ -15974,7 +16320,8 @@
                     "os-file": "",
                     "os": 7000000000007730.0,
                     "snac": "37UJ",
-                    "wdtk-id": 326.0
+                    "wdtk-id": 326.0,
+                    "alt-names-pipe-separated": "Rushcliffe"
                 },
                 {
                     "local-authority-code": "RUT",
@@ -16014,7 +16361,8 @@
                     "os-file": "RUTLAND",
                     "os": 7000000000037520.0,
                     "snac": "00FP",
-                    "wdtk-id": 328.0
+                    "wdtk-id": 328.0,
+                    "alt-names-pipe-separated": "Rutland|Rutland UA|rutland|rutland county council"
                 },
                 {
                     "local-authority-code": "RYE",
@@ -16054,7 +16402,8 @@
                     "os-file": "",
                     "os": 7000000000021290.0,
                     "snac": "36UF",
-                    "wdtk-id": 329.0
+                    "wdtk-id": 329.0,
+                    "alt-names-pipe-separated": "Ryedale"
                 },
                 {
                     "local-authority-code": "SAL",
@@ -16094,7 +16443,8 @@
                     "os-file": "",
                     "os": 7000000000003870.0,
                     "snac": "26UG",
-                    "wdtk-id": 367.0
+                    "wdtk-id": 367.0,
+                    "alt-names-pipe-separated": "St Albans"
                 },
                 {
                     "local-authority-code": "SAW",
@@ -16134,7 +16484,8 @@
                     "os-file": "SANDWELL_DISTRICT_(B)",
                     "os": 7000000000000080.0,
                     "snac": "00CS",
-                    "wdtk-id": 331.0
+                    "wdtk-id": 331.0,
+                    "alt-names-pipe-separated": "Sandwell|sandwell|sandwell district|sandwell metropolitan borough council"
                 },
                 {
                     "local-authority-code": "SAY",
@@ -16174,7 +16525,8 @@
                     "os-file": "SOUTH_AYRSHIRE",
                     "os": 7000000000043390.0,
                     "snac": "00RE",
-                    "wdtk-id": 345.0
+                    "wdtk-id": 345.0,
+                    "alt-names-pipe-separated": "South Ayrshire|south ayrshire|south ayrshire council|south ayshire"
                 },
                 {
                     "local-authority-code": "SBU",
@@ -16214,7 +16566,8 @@
                     "os-file": "",
                     "os": 7000000000011690.0,
                     "snac": "11UE",
-                    "wdtk-id": 347.0
+                    "wdtk-id": 347.0,
+                    "alt-names-pipe-separated": "South Bucks|south buckinghamshire district council"
                 },
                 {
                     "local-authority-code": "SCA",
@@ -16254,7 +16607,8 @@
                     "os-file": "",
                     "os": 7000000000001300.0,
                     "snac": "12UG",
-                    "wdtk-id": 348.0
+                    "wdtk-id": 348.0,
+                    "alt-names-pipe-separated": "South Cambridgeshire"
                 },
                 {
                     "local-authority-code": "SCB",
@@ -16294,7 +16648,8 @@
                     "os-file": "SCOTTISH_BORDERS",
                     "os": 7000000000036550.0,
                     "snac": "00QE",
-                    "wdtk-id": 636.0
+                    "wdtk-id": 636.0,
+                    "alt-names-pipe-separated": "The Scottish Borders|scottish borders|the scottish borders"
                 },
                 {
                     "local-authority-code": "SCE",
@@ -16334,7 +16689,8 @@
                     "os-file": "",
                     "os": 7000000000021350.0,
                     "snac": "36UG",
-                    "wdtk-id": 332.0
+                    "wdtk-id": 332.0,
+                    "alt-names-pipe-separated": "Scarborough|scarborough|scarborough borough council|scarborough district"
                 },
                 {
                     "local-authority-code": "SCR",
@@ -16374,7 +16730,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 52350.0
+                    "wdtk-id": 52350.0,
+                    "alt-names-pipe-separated": "Sheffield City Region Combined Authority|Sheffield City Region|Sheffield City CA|sheffield city region combined authority"
                 },
                 {
                     "local-authority-code": "SDE",
@@ -16414,7 +16771,8 @@
                     "os-file": "",
                     "os": 7000000000013540.0,
                     "snac": "17UK",
-                    "wdtk-id": 349.0
+                    "wdtk-id": 349.0,
+                    "alt-names-pipe-separated": "South Derbyshire"
                 },
                 {
                     "local-authority-code": "SED",
@@ -16454,7 +16812,8 @@
                     "os-file": "",
                     "os": 7000000000015640.0,
                     "snac": "42UF",
-                    "wdtk-id": 368.0
+                    "wdtk-id": 368.0,
+                    "alt-names-pipe-separated": "St Edmundsbury"
                 },
                 {
                     "local-authority-code": "SEG",
@@ -16494,7 +16853,8 @@
                     "os-file": "",
                     "os": 7000000000010570.0,
                     "snac": "40UC",
-                    "wdtk-id": 334.0
+                    "wdtk-id": 334.0,
+                    "alt-names-pipe-separated": "Sedgemoor"
                 },
                 {
                     "local-authority-code": "SEL",
@@ -16534,7 +16894,8 @@
                     "os-file": "",
                     "os": 7000000000021050.0,
                     "snac": "36UH",
-                    "wdtk-id": 335.0
+                    "wdtk-id": 335.0,
+                    "alt-names-pipe-separated": "Selby"
                 },
                 {
                     "local-authority-code": "SEV",
@@ -16574,7 +16935,8 @@
                     "os-file": "",
                     "os": 7000000000018590.0,
                     "snac": "29UK",
-                    "wdtk-id": 336.0
+                    "wdtk-id": 336.0,
+                    "alt-names-pipe-separated": "Sevenoaks"
                 },
                 {
                     "local-authority-code": "SFK",
@@ -16614,7 +16976,8 @@
                     "os-file": "SUFFOLK_COUNTY",
                     "os": 7000000000015930.0,
                     "snac": "42",
-                    "wdtk-id": 382.0
+                    "wdtk-id": 382.0,
+                    "alt-names-pipe-separated": "Suffolk|suffolk|suffolk county|suffolk county council"
                 },
                 {
                     "local-authority-code": "SFT",
@@ -16654,7 +17017,8 @@
                     "os-file": "SEFTON_DISTRICT_(B)",
                     "os": 7000000000005960.0,
                     "snac": "00CA",
-                    "wdtk-id": 637.0
+                    "wdtk-id": 637.0,
+                    "alt-names-pipe-separated": "Sefton|sefton|sefton council|sefton district|sefton metropolitan borough council"
                 },
                 {
                     "local-authority-code": "SGC",
@@ -16694,7 +17058,8 @@
                     "os-file": "SOUTH_GLOUCESTERSHIRE",
                     "os": 7000000000025550.0,
                     "snac": "00HD",
-                    "wdtk-id": 350.0
+                    "wdtk-id": 350.0,
+                    "alt-names-pipe-separated": "South Gloucestershire|South Gloucestershire UA|south gloucestershire|south gloucestershire council"
                 },
                 {
                     "local-authority-code": "SHA",
@@ -16734,7 +17099,8 @@
                     "os-file": "",
                     "os": 7000000000022560.0,
                     "snac": "18UG",
-                    "wdtk-id": 351.0
+                    "wdtk-id": 351.0,
+                    "alt-names-pipe-separated": "South Hams|south hams|south hams district|south hams district council"
                 },
                 {
                     "local-authority-code": "SHE",
@@ -16774,7 +17140,8 @@
                     "os-file": "",
                     "os": 7000000000018080.0,
                     "snac": "29UL",
-                    "wdtk-id": 338.0
+                    "wdtk-id": 338.0,
+                    "alt-names-pipe-separated": "Folkestone and Hythe|Shepway District Council|Shepway"
                 },
                 {
                     "local-authority-code": "SHF",
@@ -16814,7 +17181,8 @@
                     "os-file": "SHEFFIELD_DISTRICT_(B)",
                     "os": 7000000000009110.0,
                     "snac": "00CG",
-                    "wdtk-id": 337.0
+                    "wdtk-id": 337.0,
+                    "alt-names-pipe-separated": "Sheffield|sheffield|sheffield city council|sheffield district"
                 },
                 {
                     "local-authority-code": "SHN",
@@ -16854,7 +17222,8 @@
                     "os-file": "ST._HELENS_DISTRICT_(B)",
                     "os": 7000000000006000.0,
                     "snac": "00BZ",
-                    "wdtk-id": 369.0
+                    "wdtk-id": 369.0,
+                    "alt-names-pipe-separated": "St. Helens|St Helens|st helens|st helens council|st. helens|st. helens district|st helens metropolitan borough council"
                 },
                 {
                     "local-authority-code": "SHO",
@@ -16894,7 +17263,8 @@
                     "os-file": "",
                     "os": 7000000000005590.0,
                     "snac": "32UF",
-                    "wdtk-id": 352.0
+                    "wdtk-id": 352.0,
+                    "alt-names-pipe-separated": "South Holland|south holland|south holland district|south holland district council"
                 },
                 {
                     "local-authority-code": "SHR",
@@ -16934,7 +17304,8 @@
                     "os-file": "SHROPSHIRE",
                     "os": 7000000000043820.0,
                     "snac": "00GG",
-                    "wdtk-id": 341.0
+                    "wdtk-id": 341.0,
+                    "alt-names-pipe-separated": "Shropshire|Shropshire UA|shropshire|shropshire council"
                 },
                 {
                     "local-authority-code": "SKE",
@@ -16974,7 +17345,8 @@
                     "os-file": "",
                     "os": 7000000000005550.0,
                     "snac": "32UG",
-                    "wdtk-id": 638.0
+                    "wdtk-id": 638.0,
+                    "alt-names-pipe-separated": "South Kesteven"
                 },
                 {
                     "local-authority-code": "SKP",
@@ -17014,7 +17386,8 @@
                     "os-file": "STOCKPORT_DISTRICT_(B)",
                     "os": 7000000000018750.0,
                     "snac": "00BS",
-                    "wdtk-id": 375.0
+                    "wdtk-id": 375.0,
+                    "alt-names-pipe-separated": "Stockport|stockport|stockport district|stockport metropolitan borough council"
                 },
                 {
                     "local-authority-code": "SLA",
@@ -17054,7 +17427,8 @@
                     "os-file": "",
                     "os": 7000000000012930.0,
                     "snac": "16UG",
-                    "wdtk-id": 353.0
+                    "wdtk-id": 353.0,
+                    "alt-names-pipe-separated": "South Lakeland|south lakeland|south lakeland district|south lakeland district council"
                 },
                 {
                     "local-authority-code": "SLF",
@@ -17094,7 +17468,8 @@
                     "os-file": "SALFORD_DISTRICT_(B)",
                     "os": 7000000000018800.0,
                     "snac": "00BR",
-                    "wdtk-id": 330.0
+                    "wdtk-id": 330.0,
+                    "alt-names-pipe-separated": "Salford|salford|salford city council|salford district"
                 },
                 {
                     "local-authority-code": "SLG",
@@ -17134,7 +17509,8 @@
                     "os-file": "SLOUGH_(B)",
                     "os": 7000000000038890.0,
                     "snac": "00MD",
-                    "wdtk-id": 342.0
+                    "wdtk-id": 342.0,
+                    "alt-names-pipe-separated": "Slough|Slough UA|slough|slough borough council"
                 },
                 {
                     "local-authority-code": "SLK",
@@ -17174,7 +17550,8 @@
                     "os-file": "SOUTH_LANARKSHIRE",
                     "os": 7000000000030840.0,
                     "snac": "00RF",
-                    "wdtk-id": 354.0
+                    "wdtk-id": 354.0,
+                    "alt-names-pipe-separated": "South Lanarkshire|south lanarkshire|south lanarkshire council"
                 },
                 {
                     "local-authority-code": "SMT",
@@ -17214,7 +17591,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Somerset|somerset"
                 },
                 {
                     "local-authority-code": "SND",
@@ -17254,7 +17632,8 @@
                     "os-file": "SUNDERLAND_DISTRICT_(B)",
                     "os": 7000000000009730.0,
                     "snac": "00CM",
-                    "wdtk-id": 383.0
+                    "wdtk-id": 383.0,
+                    "alt-names-pipe-separated": "Sunderland|sunderland|sunderland city council|sunderland district"
                 },
                 {
                     "local-authority-code": "SNO",
@@ -17294,7 +17673,8 @@
                     "os-file": "",
                     "os": 7000000000006720.0,
                     "snac": "33UH",
-                    "wdtk-id": 355.0
+                    "wdtk-id": 355.0,
+                    "alt-names-pipe-separated": "South Norfolk"
                 },
                 {
                     "local-authority-code": "SNR",
@@ -17334,7 +17714,8 @@
                     "os-file": "",
                     "os": 7000000000007300.0,
                     "snac": "34UG",
-                    "wdtk-id": 356.0
+                    "wdtk-id": 356.0,
+                    "alt-names-pipe-separated": "South Northamptonshire"
                 },
                 {
                     "local-authority-code": "SOL",
@@ -17374,7 +17755,8 @@
                     "os-file": "SOLIHULL_DISTRICT_(B)",
                     "os": 7000000000000000.0,
                     "snac": "00CT",
-                    "wdtk-id": 343.0
+                    "wdtk-id": 343.0,
+                    "alt-names-pipe-separated": "Solihull"
                 },
                 {
                     "local-authority-code": "SOM",
@@ -17414,7 +17796,8 @@
                     "os-file": "SOMERSET_COUNTY",
                     "os": 7000000000010570.0,
                     "snac": "40",
-                    "wdtk-id": 344.0
+                    "wdtk-id": 344.0,
+                    "alt-names-pipe-separated": "Somerset|somerset|somerset county|somerset county council"
                 },
                 {
                     "local-authority-code": "SOS",
@@ -17454,7 +17837,8 @@
                     "os-file": "SOUTHEND-ON-SEA_(B)",
                     "os": 7000000000038900.0,
                     "snac": "00KF",
-                    "wdtk-id": 364.0
+                    "wdtk-id": 364.0,
+                    "alt-names-pipe-separated": "Southend-on-Sea|Southend-on-Sea UA|Southend UA"
                 },
                 {
                     "local-authority-code": "SOX",
@@ -17494,7 +17878,8 @@
                     "os-file": "",
                     "os": 7000000000008250.0,
                     "snac": "38UD",
-                    "wdtk-id": 357.0
+                    "wdtk-id": 357.0,
+                    "alt-names-pipe-separated": "South Oxfordshire|south oxfordshire|south oxfordshire district|south oxfordshire district council"
                 },
                 {
                     "local-authority-code": "SPE",
@@ -17534,7 +17919,8 @@
                     "os-file": "",
                     "os": 7000000000014160.0,
                     "snac": "43UH",
-                    "wdtk-id": 366.0
+                    "wdtk-id": 366.0,
+                    "alt-names-pipe-separated": "Spelthorne"
                 },
                 {
                     "local-authority-code": "SRI",
@@ -17574,7 +17960,8 @@
                     "os-file": "",
                     "os": 7000000000004830.0,
                     "snac": "30UN",
-                    "wdtk-id": 358.0
+                    "wdtk-id": 358.0,
+                    "alt-names-pipe-separated": "South Ribble"
                 },
                 {
                     "local-authority-code": "SRY",
@@ -17614,7 +18001,8 @@
                     "os-file": "SURREY_COUNTY",
                     "os": 7000000000013960.0,
                     "snac": "43",
-                    "wdtk-id": 384.0
+                    "wdtk-id": 384.0,
+                    "alt-names-pipe-separated": "Surrey|surrey|surrey county|surrey county council"
                 },
                 {
                     "local-authority-code": "SSO",
@@ -17654,7 +18042,8 @@
                     "os-file": "",
                     "os": 7000000000010490.0,
                     "snac": "40UD",
-                    "wdtk-id": 360.0
+                    "wdtk-id": 360.0,
+                    "alt-names-pipe-separated": "South Somerset"
                 },
                 {
                     "local-authority-code": "SST",
@@ -17694,7 +18083,8 @@
                     "os-file": "",
                     "os": 7000000000014850.0,
                     "snac": "41UF",
-                    "wdtk-id": 361.0
+                    "wdtk-id": 361.0,
+                    "alt-names-pipe-separated": "South Staffordshire|south staffordshire|south staffordshire council|south staffordshire district"
                 },
                 {
                     "local-authority-code": "STA",
@@ -17734,7 +18124,8 @@
                     "os-file": "",
                     "os": 7000000000014890.0,
                     "snac": "41UG",
-                    "wdtk-id": 370.0
+                    "wdtk-id": 370.0,
+                    "alt-names-pipe-separated": "Stafford|stafford|stafford borough council|stafford district"
                 },
                 {
                     "local-authority-code": "STE",
@@ -17774,7 +18165,8 @@
                     "os-file": "CITY_OF_STOKE-ON-TRENT_(B)",
                     "os": 7000000000038400.0,
                     "snac": "00GL",
-                    "wdtk-id": 377.0
+                    "wdtk-id": 377.0,
+                    "alt-names-pipe-separated": "Stoke-on-Trent|Stoke-On-Trent UA"
                 },
                 {
                     "local-authority-code": "STF",
@@ -17814,7 +18206,8 @@
                     "os-file": "",
                     "os": 7000000000015060.0,
                     "snac": "41UH",
-                    "wdtk-id": 372.0
+                    "wdtk-id": 372.0,
+                    "alt-names-pipe-separated": "Staffordshire Moorlands"
                 },
                 {
                     "local-authority-code": "STG",
@@ -17854,7 +18247,8 @@
                     "os-file": "STIRLING",
                     "os": 7000000000030500.0,
                     "snac": "00RG",
-                    "wdtk-id": 374.0
+                    "wdtk-id": 374.0,
+                    "alt-names-pipe-separated": "Stirling|stirling|stirling council"
                 },
                 {
                     "local-authority-code": "STH",
@@ -17894,7 +18288,8 @@
                     "os-file": "CITY_OF_SOUTHAMPTON_(B)",
                     "os": 7000000000037250.0,
                     "snac": "00MS",
-                    "wdtk-id": 363.0
+                    "wdtk-id": 363.0,
+                    "alt-names-pipe-separated": "Southampton|Southampton UA|city of southampton|southampton|southampton city council"
                 },
                 {
                     "local-authority-code": "STN",
@@ -17934,7 +18329,8 @@
                     "os-file": "",
                     "os": 7000000000010870.0,
                     "snac": "00BF",
-                    "wdtk-id": 386.0
+                    "wdtk-id": 386.0,
+                    "alt-names-pipe-separated": "Sutton|london borough of sutton|sutton|sutton london boro"
                 },
                 {
                     "local-authority-code": "STO",
@@ -17974,7 +18370,8 @@
                     "os-file": "",
                     "os": 7000000000020570.0,
                     "snac": "23UF",
-                    "wdtk-id": 380.0
+                    "wdtk-id": 380.0,
+                    "alt-names-pipe-separated": "Stroud"
                 },
                 {
                     "local-authority-code": "STR",
@@ -18014,7 +18411,8 @@
                     "os-file": "",
                     "os": 7000000000009940.0,
                     "snac": "44UE",
-                    "wdtk-id": 379.0
+                    "wdtk-id": 379.0,
+                    "alt-names-pipe-separated": "Stratford-on-Avon"
                 },
                 {
                     "local-authority-code": "STS",
@@ -18054,7 +18452,8 @@
                     "os-file": "STAFFORDSHIRE_COUNTY",
                     "os": 7000000000015050.0,
                     "snac": "41",
-                    "wdtk-id": 371.0
+                    "wdtk-id": 371.0,
+                    "alt-names-pipe-separated": "Staffordshire|staffordshire|staffordshire county|staffordshire county council"
                 },
                 {
                     "local-authority-code": "STT",
@@ -18094,7 +18493,8 @@
                     "os-file": "STOCKTON-ON-TEES_(B)",
                     "os": 7000000000025580.0,
                     "snac": "00EF",
-                    "wdtk-id": 376.0
+                    "wdtk-id": 376.0,
+                    "alt-names-pipe-separated": "Stockton-on-Tees|Stockton-On-Tees UA|Stockton On Tees UA|stockton on tees|stockton-on-tees|stockton-on-tees borough council"
                 },
                 {
                     "local-authority-code": "STV",
@@ -18134,7 +18534,8 @@
                     "os-file": "",
                     "os": 7000000000003740.0,
                     "snac": "26UH",
-                    "wdtk-id": 373.0
+                    "wdtk-id": 373.0,
+                    "alt-names-pipe-separated": "Stevenage|stevenage|stevenage borough council|stevenage district"
                 },
                 {
                     "local-authority-code": "STY",
@@ -18174,7 +18575,8 @@
                     "os-file": "SOUTH_TYNESIDE_DISTRICT_(B)",
                     "os": 7000000000009680.0,
                     "snac": "00CL",
-                    "wdtk-id": 362.0
+                    "wdtk-id": 362.0,
+                    "alt-names-pipe-separated": "South Tyneside|south tyneside|south tyneside council|south tyneside district"
                 },
                 {
                     "local-authority-code": "SUF",
@@ -18214,7 +18616,8 @@
                     "os-file": "",
                     "os": 7000000000015500.0,
                     "snac": "42UG",
-                    "wdtk-id": 381.0
+                    "wdtk-id": 381.0,
+                    "alt-names-pipe-separated": "Suffolk Coastal"
                 },
                 {
                     "local-authority-code": "SUR",
@@ -18254,7 +18657,8 @@
                     "os-file": "",
                     "os": 7000000000014060.0,
                     "snac": "43UJ",
-                    "wdtk-id": 385.0
+                    "wdtk-id": 385.0,
+                    "alt-names-pipe-separated": "Surrey Heath"
                 },
                 {
                     "local-authority-code": "SWA",
@@ -18294,7 +18698,8 @@
                     "os-file": "ABERTAWE_-_SWANSEA",
                     "os": 7000000000025490.0,
                     "snac": "00NX",
-                    "wdtk-id": 388.0
+                    "wdtk-id": 388.0,
+                    "alt-names-pipe-separated": "Swansea|Abertawe|City\u00ef\u00be\u00a0and County of Swansea|abertawe|city and county of swansea council|swansea|swansea city council"
                 },
                 {
                     "local-authority-code": "SWD",
@@ -18334,7 +18739,8 @@
                     "os-file": "SWINDON_(B)",
                     "os": 7000000000038140.0,
                     "snac": "00HX",
-                    "wdtk-id": 389.0
+                    "wdtk-id": 389.0,
+                    "alt-names-pipe-separated": "Swindon|Swindon UA|swindon|swindon borough council"
                 },
                 {
                     "local-authority-code": "SWK",
@@ -18374,7 +18780,8 @@
                     "os-file": "",
                     "os": 7000000000011010.0,
                     "snac": "00BE",
-                    "wdtk-id": 365.0
+                    "wdtk-id": 365.0,
+                    "alt-names-pipe-separated": "Southwark|london borough of southwark|southwark|southwark london boro"
                 },
                 {
                     "local-authority-code": "SWL",
@@ -18414,7 +18821,8 @@
                     "os-file": "",
                     "os": 7000000000018240.0,
                     "snac": "29UM",
-                    "wdtk-id": 387.0
+                    "wdtk-id": 387.0,
+                    "alt-names-pipe-separated": "Swale"
                 },
                 {
                     "local-authority-code": "SWT",
@@ -18454,7 +18862,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91531.0
+                    "wdtk-id": 91531.0,
+                    "alt-names-pipe-separated": "Somerset West and Taunton|Somerset West & Taunton"
                 },
                 {
                     "local-authority-code": "TAM",
@@ -18494,7 +18903,8 @@
                     "os-file": "TAMESIDE_DISTRICT_(B)",
                     "os": 7000000000018700.0,
                     "snac": "00BT",
-                    "wdtk-id": 641.0
+                    "wdtk-id": 641.0,
+                    "alt-names-pipe-separated": "Tameside|tameside|tameside district|tameside metropolitan borough council"
                 },
                 {
                     "local-authority-code": "TAN",
@@ -18534,7 +18944,8 @@
                     "os-file": "",
                     "os": 7000000000013870.0,
                     "snac": "43UK",
-                    "wdtk-id": 391.0
+                    "wdtk-id": 391.0,
+                    "alt-names-pipe-separated": "Tandridge"
                 },
                 {
                     "local-authority-code": "TAU",
@@ -18574,7 +18985,8 @@
                     "os-file": "",
                     "os": 7000000000010370.0,
                     "snac": "40UE",
-                    "wdtk-id": 392.0
+                    "wdtk-id": 392.0,
+                    "alt-names-pipe-separated": "Taunton Deane"
                 },
                 {
                     "local-authority-code": "TAW",
@@ -18614,7 +19026,8 @@
                     "os-file": "",
                     "os": 7000000000014720.0,
                     "snac": "41UK",
-                    "wdtk-id": 390.0
+                    "wdtk-id": 390.0,
+                    "alt-names-pipe-separated": "Tamworth"
                 },
                 {
                     "local-authority-code": "TEI",
@@ -18654,7 +19067,8 @@
                     "os-file": "",
                     "os": 7000000000022880.0,
                     "snac": "18UH",
-                    "wdtk-id": 394.0
+                    "wdtk-id": 394.0,
+                    "alt-names-pipe-separated": "Teignbridge"
                 },
                 {
                     "local-authority-code": "TEN",
@@ -18694,7 +19108,8 @@
                     "os-file": "",
                     "os": 7000000000019540.0,
                     "snac": "22UN",
-                    "wdtk-id": 396.0
+                    "wdtk-id": 396.0,
+                    "alt-names-pipe-separated": "Tendring"
                 },
                 {
                     "local-authority-code": "TES",
@@ -18734,7 +19149,8 @@
                     "os-file": "",
                     "os": 7000000000043510.0,
                     "snac": "24UN",
-                    "wdtk-id": 397.0
+                    "wdtk-id": 397.0,
+                    "alt-names-pipe-separated": "Test Valley"
                 },
                 {
                     "local-authority-code": "TEW",
@@ -18774,7 +19190,8 @@
                     "os-file": "",
                     "os": 7000000000020380.0,
                     "snac": "23UG",
-                    "wdtk-id": 398.0
+                    "wdtk-id": 398.0,
+                    "alt-names-pipe-separated": "Tewkesbury"
                 },
                 {
                     "local-authority-code": "TFW",
@@ -18814,7 +19231,8 @@
                     "os-file": "TELFORD_AND_WREKIN_(B)",
                     "os": 7000000000038850.0,
                     "snac": "00GF",
-                    "wdtk-id": 395.0
+                    "wdtk-id": 395.0,
+                    "alt-names-pipe-separated": "Telford and Wrekin|Telford and the Wrekin UA|Telford & Wrekin UA|telford and wrekin|telford and wrekin council"
                 },
                 {
                     "local-authority-code": "THA",
@@ -18854,7 +19272,8 @@
                     "os-file": "",
                     "os": 7000000000018130.0,
                     "snac": "29UN",
-                    "wdtk-id": 399.0
+                    "wdtk-id": 399.0,
+                    "alt-names-pipe-separated": "Thanet"
                 },
                 {
                     "local-authority-code": "THE",
@@ -18894,7 +19313,8 @@
                     "os-file": "",
                     "os": 7000000000003820.0,
                     "snac": "26UJ",
-                    "wdtk-id": 400.0
+                    "wdtk-id": 400.0,
+                    "alt-names-pipe-separated": "Three Rivers"
                 },
                 {
                     "local-authority-code": "THR",
@@ -18934,7 +19354,8 @@
                     "os-file": "THURROCK_(B)",
                     "os": 7000000000038860.0,
                     "snac": "00KG",
-                    "wdtk-id": 401.0
+                    "wdtk-id": 401.0,
+                    "alt-names-pipe-separated": "Thurrock|Thurrock UA"
                 },
                 {
                     "local-authority-code": "TOB",
@@ -18974,7 +19395,8 @@
                     "os-file": "TORBAY_(B)",
                     "os": 7000000000038880.0,
                     "snac": "00HH",
-                    "wdtk-id": 403.0
+                    "wdtk-id": 403.0,
+                    "alt-names-pipe-separated": "Torbay|Torbay UA|torbay|torbay council"
                 },
                 {
                     "local-authority-code": "TOF",
@@ -19014,7 +19436,8 @@
                     "os-file": "TOR-FAEN_-_TORFAEN",
                     "os": 7000000000044420.0,
                     "snac": "00PM",
-                    "wdtk-id": 404.0
+                    "wdtk-id": 404.0,
+                    "alt-names-pipe-separated": "Torfaen|Tor-faen|torfaen|torfaen county borough council"
                 },
                 {
                     "local-authority-code": "TON",
@@ -19054,7 +19477,8 @@
                     "os-file": "",
                     "os": 7000000000018340.0,
                     "snac": "29UP",
-                    "wdtk-id": 402.0
+                    "wdtk-id": 402.0,
+                    "alt-names-pipe-separated": "Tonbridge and Malling|Tonbridge & Malling"
                 },
                 {
                     "local-authority-code": "TOR",
@@ -19094,7 +19518,8 @@
                     "os-file": "",
                     "os": 7000000000022970.0,
                     "snac": "18UK",
-                    "wdtk-id": 642.0
+                    "wdtk-id": 642.0,
+                    "alt-names-pipe-separated": "Torridge"
                 },
                 {
                     "local-authority-code": "TRF",
@@ -19134,7 +19559,8 @@
                     "os-file": "TRAFFORD_DISTRICT_(B)",
                     "os": 7000000000018780.0,
                     "snac": "00BU",
-                    "wdtk-id": 406.0
+                    "wdtk-id": 406.0,
+                    "alt-names-pipe-separated": "Trafford|trafford|trafford council|trafford district"
                 },
                 {
                     "local-authority-code": "TUN",
@@ -19174,7 +19600,8 @@
                     "os-file": "",
                     "os": 7000000000018650.0,
                     "snac": "29UQ",
-                    "wdtk-id": 407.0
+                    "wdtk-id": 407.0,
+                    "alt-names-pipe-separated": "Tunbridge Wells"
                 },
                 {
                     "local-authority-code": "TVCA",
@@ -19214,7 +19641,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 87984.0
+                    "wdtk-id": 87984.0,
+                    "alt-names-pipe-separated": "Tees Valley CA"
                 },
                 {
                     "local-authority-code": "TWH",
@@ -19254,7 +19682,8 @@
                     "os-file": "",
                     "os": 7000000000011180.0,
                     "snac": "00BG",
-                    "wdtk-id": 405.0
+                    "wdtk-id": 405.0,
+                    "alt-names-pipe-separated": "Tower Hamlets|london borough of tower hamlets|tower hamlets|tower hamlets london boro"
                 },
                 {
                     "local-authority-code": "UTT",
@@ -19294,7 +19723,8 @@
                     "os-file": "",
                     "os": 7000000000020030.0,
                     "snac": "22UQ",
-                    "wdtk-id": 409.0
+                    "wdtk-id": 409.0,
+                    "alt-names-pipe-separated": "Uttlesford"
                 },
                 {
                     "local-authority-code": "VAL",
@@ -19334,7 +19764,8 @@
                     "os-file": "",
                     "os": 7000000000008430.0,
                     "snac": "38UE",
-                    "wdtk-id": 411.0
+                    "wdtk-id": 411.0,
+                    "alt-names-pipe-separated": "Vale of White Horse"
                 },
                 {
                     "local-authority-code": "VGL",
@@ -19374,7 +19805,8 @@
                     "os-file": "BRO_MORGANNWG_-_THE_VALE_OF_GLAMORGAN",
                     "os": 7000000000025500.0,
                     "snac": "00PD",
-                    "wdtk-id": 410.0
+                    "wdtk-id": 410.0,
+                    "alt-names-pipe-separated": "The Vale of Glamorgan|Bro Morgannwg|bro morgannwg|the vale of glamorgan|vale of glamorgan|vale of glamorgan council"
                 },
                 {
                     "local-authority-code": "WAE",
@@ -19414,7 +19846,8 @@
                     "os-file": "",
                     "os": 7000000000014110.0,
                     "snac": "43UL",
-                    "wdtk-id": 420.0
+                    "wdtk-id": 420.0,
+                    "alt-names-pipe-separated": "Waverley"
                 },
                 {
                     "local-authority-code": "WAF",
@@ -19454,7 +19887,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "Westmorland and Furness Council|westmorland and furness Council"
                 },
                 {
                     "local-authority-code": "WAR",
@@ -19494,7 +19928,8 @@
                     "os-file": "WARWICKSHIRE_COUNTY",
                     "os": 7000000000010040.0,
                     "snac": "44",
-                    "wdtk-id": 417.0
+                    "wdtk-id": 417.0,
+                    "alt-names-pipe-separated": "Warwickshire"
                 },
                 {
                     "local-authority-code": "WAT",
@@ -19534,7 +19969,8 @@
                     "os-file": "",
                     "os": 7000000000003790.0,
                     "snac": "26UK",
-                    "wdtk-id": 418.0
+                    "wdtk-id": 418.0,
+                    "alt-names-pipe-separated": "Watford"
                 },
                 {
                     "local-authority-code": "WAV",
@@ -19574,7 +20010,8 @@
                     "os-file": "",
                     "os": 7000000000015440.0,
                     "snac": "42UH",
-                    "wdtk-id": 419.0
+                    "wdtk-id": 419.0,
+                    "alt-names-pipe-separated": "Waveney"
                 },
                 {
                     "local-authority-code": "WAW",
@@ -19614,7 +20051,8 @@
                     "os-file": "",
                     "os": 7000000000043510.0,
                     "snac": "44UF",
-                    "wdtk-id": 644.0
+                    "wdtk-id": 644.0,
+                    "alt-names-pipe-separated": "Warwick"
                 },
                 {
                     "local-authority-code": "WBK",
@@ -19654,7 +20092,8 @@
                     "os-file": "WEST_BERKSHIRE",
                     "os": 7000000000038890.0,
                     "snac": "00MB",
-                    "wdtk-id": 425.0
+                    "wdtk-id": 425.0,
+                    "alt-names-pipe-separated": "West Berkshire|West Berkshire UA|west berkshire|west berkshire council"
                 },
                 {
                     "local-authority-code": "WDE",
@@ -19694,7 +20133,8 @@
                     "os-file": "",
                     "os": 7000000000022760.0,
                     "snac": "18UL",
-                    "wdtk-id": 426.0
+                    "wdtk-id": 426.0,
+                    "alt-names-pipe-separated": "West Devon|west devon|west devon borough council|west devon district"
                 },
                 {
                     "local-authority-code": "WDO",
@@ -19734,7 +20174,8 @@
                     "os-file": "",
                     "os": 7000000000014530.0,
                     "snac": "19UH",
-                    "wdtk-id": 427.0
+                    "wdtk-id": 427.0,
+                    "alt-names-pipe-separated": "West Dorset|west dorset|west dorset district|west dorset district council"
                 },
                 {
                     "local-authority-code": "WDU",
@@ -19774,7 +20215,8 @@
                     "os-file": "WEST_DUNBARTONSHIRE",
                     "os": 7000000000036540.0,
                     "snac": "00QG",
-                    "wdtk-id": 428.0
+                    "wdtk-id": 428.0,
+                    "alt-names-pipe-separated": "West Dunbartonshire|west dunbartonshire|west dunbartonshire council"
                 },
                 {
                     "local-authority-code": "WEA",
@@ -19814,7 +20256,8 @@
                     "os-file": "",
                     "os": 7000000000002670.0,
                     "snac": "21UH",
-                    "wdtk-id": 421.0
+                    "wdtk-id": 421.0,
+                    "alt-names-pipe-separated": "Wealden"
                 },
                 {
                     "local-authority-code": "WECA",
@@ -19854,7 +20297,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 88002.0
+                    "wdtk-id": 88002.0,
+                    "alt-names-pipe-separated": "West of England CA"
                 },
                 {
                     "local-authority-code": "WEL",
@@ -19894,7 +20338,8 @@
                     "os-file": "",
                     "os": 7000000000007350.0,
                     "snac": "34UH",
-                    "wdtk-id": 423.0
+                    "wdtk-id": 423.0,
+                    "alt-names-pipe-separated": "Wellingborough"
                 },
                 {
                     "local-authority-code": "WEW",
@@ -19934,7 +20379,8 @@
                     "os-file": "",
                     "os": 7000000000003720.0,
                     "snac": "26UL",
-                    "wdtk-id": 424.0
+                    "wdtk-id": 424.0,
+                    "alt-names-pipe-separated": "Welwyn Hatfield"
                 },
                 {
                     "local-authority-code": "WEY",
@@ -19974,7 +20420,8 @@
                     "os-file": "",
                     "os": 7000000000014500.0,
                     "snac": "19UJ",
-                    "wdtk-id": 434.0
+                    "wdtk-id": 434.0,
+                    "alt-names-pipe-separated": "Weymouth and Portland|Weymouth & Portland"
                 },
                 {
                     "local-authority-code": "WFT",
@@ -20014,7 +20461,8 @@
                     "os-file": "",
                     "os": 7000000000011210.0,
                     "snac": "00BH",
-                    "wdtk-id": 414.0
+                    "wdtk-id": 414.0,
+                    "alt-names-pipe-separated": "Waltham Forest|london borough of waltham forest|waltham forest|waltham forest london boro"
                 },
                 {
                     "local-authority-code": "WGN",
@@ -20054,7 +20502,8 @@
                     "os-file": "WIGAN_DISTRICT_(B)",
                     "os": 7000000000018860.0,
                     "snac": "00BW",
-                    "wdtk-id": 435.0
+                    "wdtk-id": 435.0,
+                    "alt-names-pipe-separated": "Wigan|wigan|wigan council|wigan district"
                 },
                 {
                     "local-authority-code": "WIL",
@@ -20094,7 +20543,8 @@
                     "os-file": "WILTSHIRE",
                     "os": 7000000000043920.0,
                     "snac": "00HY",
-                    "wdtk-id": 436.0
+                    "wdtk-id": 436.0,
+                    "alt-names-pipe-separated": "Wiltshire|Wiltshire UA|wiltshire|wiltshire council"
                 },
                 {
                     "local-authority-code": "WIN",
@@ -20134,7 +20584,8 @@
                     "os-file": "",
                     "os": 7000000000017750.0,
                     "snac": "24UP",
-                    "wdtk-id": 437.0
+                    "wdtk-id": 437.0,
+                    "alt-names-pipe-separated": "Winchester"
                 },
                 {
                     "local-authority-code": "WKF",
@@ -20174,7 +20625,8 @@
                     "os-file": "WAKEFIELD_DISTRICT_(B)",
                     "os": 7000000000016750.0,
                     "snac": "00DB",
-                    "wdtk-id": 412.0
+                    "wdtk-id": 412.0,
+                    "alt-names-pipe-separated": "Wakefield|wakefield|wakefield district|wakefield metropolitan district council"
                 },
                 {
                     "local-authority-code": "WLA",
@@ -20214,7 +20666,8 @@
                     "os-file": "",
                     "os": 7000000000004910.0,
                     "snac": "30UP",
-                    "wdtk-id": 429.0
+                    "wdtk-id": 429.0,
+                    "alt-names-pipe-separated": "West Lancashire|west lancashire|west lancashire borough council|west lancashire district"
                 },
                 {
                     "local-authority-code": "WLI",
@@ -20254,7 +20707,8 @@
                     "os-file": "",
                     "os": 7000000000043520.0,
                     "snac": "32UH",
-                    "wdtk-id": 645.0
+                    "wdtk-id": 645.0,
+                    "alt-names-pipe-separated": "West Lindsey|west lindsey|west lindsey district|west lindsey district council"
                 },
                 {
                     "local-authority-code": "WLL",
@@ -20294,7 +20748,8 @@
                     "os-file": "WALSALL_DISTRICT_(B)",
                     "os": 7000000000000070.0,
                     "snac": "00CU",
-                    "wdtk-id": 413.0
+                    "wdtk-id": 413.0,
+                    "alt-names-pipe-separated": "Walsall|walsall|walsall council|walsall district"
                 },
                 {
                     "local-authority-code": "WLN",
@@ -20334,7 +20789,8 @@
                     "os-file": "WEST_LOTHIAN",
                     "os": 7000000000030630.0,
                     "snac": "00RH",
-                    "wdtk-id": 430.0
+                    "wdtk-id": 430.0,
+                    "alt-names-pipe-separated": "West Lothian|west lothian|west lothian council"
                 },
                 {
                     "local-authority-code": "WLV",
@@ -20374,7 +20830,8 @@
                     "os-file": "CITY_OF_WOLVERHAMPTON_DISTRICT_(B)",
                     "os": 7000000000000150.0,
                     "snac": "00CW",
-                    "wdtk-id": 648.0
+                    "wdtk-id": 648.0,
+                    "alt-names-pipe-separated": "Wolverhampton|city of wolverhampton|city of wolverhampton district|wolverhampton|wolverhampton city council"
                 },
                 {
                     "local-authority-code": "WMCA",
@@ -20414,7 +20871,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 64997.0
+                    "wdtk-id": 64997.0,
+                    "alt-names-pipe-separated": "West Midlands CA"
                 },
                 {
                     "local-authority-code": "WND",
@@ -20454,7 +20912,8 @@
                     "os-file": "",
                     "os": 7000000000011120.0,
                     "snac": "00BJ",
-                    "wdtk-id": 415.0
+                    "wdtk-id": 415.0,
+                    "alt-names-pipe-separated": "Wandsworth|london borough of wandsworth|wandsworth|wandsworth london boro"
                 },
                 {
                     "local-authority-code": "WNM",
@@ -20494,7 +20953,8 @@
                     "os-file": "WINDSOR_AND_MAIDENHEAD_(B)",
                     "os": 7000000000038890.0,
                     "snac": "00ME",
-                    "wdtk-id": 438.0
+                    "wdtk-id": 438.0,
+                    "alt-names-pipe-separated": "Windsor and Maidenhead|Windsor & Maidenhead UA|royal borough of windsor and maidenhead|windsor and maidenhead"
                 },
                 {
                     "local-authority-code": "WNT",
@@ -20534,7 +20994,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "West Northamptonshire"
                 },
                 {
                     "local-authority-code": "WOC",
@@ -20574,7 +21035,8 @@
                     "os-file": "",
                     "os": 7000000000003130.0,
                     "snac": "47UE",
-                    "wdtk-id": 649.0
+                    "wdtk-id": 649.0,
+                    "alt-names-pipe-separated": "Worcester|worcester|worcester city|worcester city council|worcester district"
                 },
                 {
                     "local-authority-code": "WOI",
@@ -20614,7 +21076,8 @@
                     "os-file": "",
                     "os": 7000000000014190.0,
                     "snac": "43UM",
-                    "wdtk-id": 440.0
+                    "wdtk-id": 440.0,
+                    "alt-names-pipe-separated": "Woking"
                 },
                 {
                     "local-authority-code": "WOK",
@@ -20654,7 +21117,8 @@
                     "os-file": "WOKINGHAM_(B)",
                     "os": 7000000000038890.0,
                     "snac": "00MF",
-                    "wdtk-id": 441.0
+                    "wdtk-id": 441.0,
+                    "alt-names-pipe-separated": "Wokingham|Wokingham UA|wokingham|wokingham borough council"
                 },
                 {
                     "local-authority-code": "WOR",
@@ -20694,7 +21158,8 @@
                     "os-file": "WORCESTERSHIRE_COUNTY",
                     "os": 7000000000002990.0,
                     "snac": "47",
-                    "wdtk-id": 442.0
+                    "wdtk-id": 442.0,
+                    "alt-names-pipe-separated": "Worcestershire|worcestershire|worcestershire county|worcestershire county council"
                 },
                 {
                     "local-authority-code": "WOT",
@@ -20734,7 +21199,8 @@
                     "os-file": "",
                     "os": 7000000000016260.0,
                     "snac": "45UH",
-                    "wdtk-id": 443.0
+                    "wdtk-id": 443.0,
+                    "alt-names-pipe-separated": "Worthing|adur and worthing borough council"
                 },
                 {
                     "local-authority-code": "WOX",
@@ -20774,7 +21240,8 @@
                     "os-file": "",
                     "os": 7000000000008570.0,
                     "snac": "38UF",
-                    "wdtk-id": 646.0
+                    "wdtk-id": 646.0,
+                    "alt-names-pipe-separated": "West Oxfordshire"
                 },
                 {
                     "local-authority-code": "WRL",
@@ -20814,7 +21281,8 @@
                     "os-file": "WIRRAL_DISTRICT_(B)",
                     "os": 7000000000006060.0,
                     "snac": "00CB",
-                    "wdtk-id": 439.0
+                    "wdtk-id": 439.0,
+                    "alt-names-pipe-separated": "Wirral|wirral|wirral council|wirral district"
                 },
                 {
                     "local-authority-code": "WRT",
@@ -20854,7 +21322,8 @@
                     "os-file": "WARRINGTON_(B)",
                     "os": 7000000000038840.0,
                     "snac": "00EU",
-                    "wdtk-id": 416.0
+                    "wdtk-id": 416.0,
+                    "alt-names-pipe-separated": "Warrington|Warrington UA|warrington|warrington borough council"
                 },
                 {
                     "local-authority-code": "WRX",
@@ -20894,7 +21363,8 @@
                     "os-file": "WRECSAM_-_WREXHAM",
                     "os": 7000000000025830.0,
                     "snac": "00NL",
-                    "wdtk-id": 444.0
+                    "wdtk-id": 444.0,
+                    "alt-names-pipe-separated": "Wrexham|Wrecsam|wrecsam|wrexham|wrexham county borough council"
                 },
                 {
                     "local-authority-code": "WSK",
@@ -20934,7 +21404,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 91366.0
+                    "wdtk-id": 91366.0,
+                    "alt-names-pipe-separated": "West Suffolk"
                 },
                 {
                     "local-authority-code": "WSM",
@@ -20974,7 +21445,8 @@
                     "os-file": "",
                     "os": 7000000000003920.0,
                     "snac": "00BK",
-                    "wdtk-id": 433.0
+                    "wdtk-id": 433.0,
+                    "alt-names-pipe-separated": "Westminster|city of westminster|city of westminster london boro|westminster|westminster city"
                 },
                 {
                     "local-authority-code": "WSO",
@@ -21014,7 +21486,8 @@
                     "os-file": "",
                     "os": 7000000000010680.0,
                     "snac": "40UF",
-                    "wdtk-id": 647.0
+                    "wdtk-id": 647.0,
+                    "alt-names-pipe-separated": "West Somerset"
                 },
                 {
                     "local-authority-code": "WSX",
@@ -21054,7 +21527,8 @@
                     "os-file": "WEST_SUSSEX_COUNTY",
                     "os": 7000000000016410.0,
                     "snac": "45",
-                    "wdtk-id": 431.0
+                    "wdtk-id": 431.0,
+                    "alt-names-pipe-separated": "West Sussex|west sussex|west sussex county|west sussex county council"
                 },
                 {
                     "local-authority-code": "WYC",
@@ -21094,7 +21568,8 @@
                     "os-file": "",
                     "os": 7000000000003120.0,
                     "snac": "47UF",
-                    "wdtk-id": 445.0
+                    "wdtk-id": 445.0,
+                    "alt-names-pipe-separated": "Wychavon"
                 },
                 {
                     "local-authority-code": "WYCA",
@@ -21134,7 +21609,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": 52339.0
+                    "wdtk-id": 52339.0,
+                    "alt-names-pipe-separated": "West Yorkshire CA"
                 },
                 {
                     "local-authority-code": "WYE",
@@ -21174,7 +21650,8 @@
                     "os-file": "",
                     "os": 7000000000003210.0,
                     "snac": "47UG",
-                    "wdtk-id": 448.0
+                    "wdtk-id": 448.0,
+                    "alt-names-pipe-separated": "Wyre Forest"
                 },
                 {
                     "local-authority-code": "WYO",
@@ -21214,7 +21691,8 @@
                     "os-file": "",
                     "os": 7000000000011880.0,
                     "snac": "11UF",
-                    "wdtk-id": 446.0
+                    "wdtk-id": 446.0,
+                    "alt-names-pipe-separated": "Wycombe"
                 },
                 {
                     "local-authority-code": "WYR",
@@ -21254,7 +21732,8 @@
                     "os-file": "",
                     "os": 7000000000004920.0,
                     "snac": "30UQ",
-                    "wdtk-id": 447.0
+                    "wdtk-id": 447.0,
+                    "alt-names-pipe-separated": "Wyre|wyre|wyre council|wyre district"
                 },
                 {
                     "local-authority-code": "YNYC",
@@ -21294,7 +21773,8 @@
                     "os-file": "",
                     "os": "",
                     "snac": "",
-                    "wdtk-id": ""
+                    "wdtk-id": "",
+                    "alt-names-pipe-separated": "York and North Yorkshire CA"
                 },
                 {
                     "local-authority-code": "YOR",
@@ -21334,7 +21814,8 @@
                     "os-file": "YORK_(B)",
                     "os": 7000000000025590.0,
                     "snac": "00FF",
-                    "wdtk-id": 129.0
+                    "wdtk-id": 129.0,
+                    "alt-names-pipe-separated": "York|York UA|city of york council|york"
                 },
                 {
                     "local-authority-code": "ZET",
@@ -21374,7 +21855,8 @@
                     "os-file": "SHETLAND_ISLANDS",
                     "os": 7000000000030510.0,
                     "snac": "00RD",
-                    "wdtk-id": 339.0
+                    "wdtk-id": 339.0,
+                    "alt-names-pipe-separated": "Shetland Islands|shetland|shetland islands|shetland islands council"
                 }
             ]
         },
