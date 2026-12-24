@@ -154,8 +154,8 @@ schema:
     example: CPCA
   - name: alt-names
     type: string
-    description: Comma seperated list of alternative names for a local 
-      authority.
+    description: Legacy comma-separated aliases. Use alt-names-pipe-separated
+      to preserve commas within names.
     constraints:
       unique: false
     example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city 
@@ -342,5 +342,12 @@ schema:
     constraints:
       unique: false
     example: '100.0'
+  - name: alt-names-pipe-separated
+    type: string
+    description: Alternative names separated by pipes (|). A blank cell means
+      there are no alternative names.
+    constraints:
+      unique: false
+    example: Cumberland|cumberland
 _sheet_order: 1
-hash: 579e517d2b5a7e6e91c26730ec7c4138
+hash: ab128fcaf64e3b6e8a051a772488a936

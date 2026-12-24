@@ -151,3 +151,31 @@ def test_surrey_reorganisation(
                 expected = successors.get(district, district) if active else district
                 assert lookup[row["lsoa"]] == expected
         assert checked == (set(successors) - {"SRY"}) | {"WOK"}
+
+
+def test_pipe_separated_aliases_round_trip(tmp_path: Path) -> None:
+    """
+    Recover every alias in source order, including names with embedded commas.
+    """
+    build.create_overall_file(dest=tmp_path)
+    register = tmp_path / "uk_local_authorities_future.json"
+    names_by_code = {
+        row["local-authority-code"]: row["alt-names"]
+        for row in json.loads(register.read_text(encoding="utf-8"))
+    }
+    with register.with_suffix(".csv").open(encoding="utf-8", newline="") as lookup:
+        for row in csv.DictReader(lookup):
+            names = names_by_code.pop(row["local-authority-code"])
+            encoded = row["alt-names-pipe-separated"]
+            assert (encoded.split("|") if encoded else []) == names
+            assert row["alt-names"] == ",".join(names)
+    assert not names_by_code
+
+
+@pytest.mark.parametrize("name", ["A|B", ""])
+def test_reject_ambiguous_aliases(name: str) -> None:
+    """
+    An alias must be distinguishable from two aliases or an empty list.
+    """
+    with pytest.raises(ValueError, match="alt-names-pipe-separated"):
+        build.pipe_separated_aliases([name])
