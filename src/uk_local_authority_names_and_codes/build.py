@@ -148,7 +148,7 @@ def create_legacy_compatible():
 
 def create_name_lookup(future: bool = False) -> None:
     """
-    Create a lookup from all variations of name to the single canonical three-letter-code
+    Emit each exact name and organisation code pair once, retaining shared names.
     """
 
     if future:
@@ -172,6 +172,7 @@ def create_name_lookup(future: bool = False) -> None:
         .explode()
         .to_frame()
         .reset_index()
+        .drop_duplicates()
     )
     ndf = ndf[ndf.columns[::-1]]
     lookup = out_dir / "lookup_name_to_registry.csv"
