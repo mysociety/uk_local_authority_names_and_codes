@@ -1,6 +1,10 @@
 name: uk_la_past_current
 title: UK Local Authorities (past and current)
-description: A dataset that includes current and some past local authorities
+description: >-
+  A register of current and selected former local authorities across the UK,
+  with their names, codes and dates of operation where known. You can look up a
+  council by name, GSS code or 2011 small area, follow changes in local
+  government and match council records across datasets.
 version: 1.9.0
 keywords:
 - UK Local data
@@ -14,6 +18,11 @@ contributors:
   path: https://mysociety.org
   role: author
 custom:
+  shared_fields:
+    local-authority-code:
+      description: >-
+        The mySociety code for the council in the register. Several names,
+        geography codes or small areas can refer to the same council.
   build: uk_local_authority_names_and_codes.build:create_past_current_files
   tests:
   - test_basic_requirements

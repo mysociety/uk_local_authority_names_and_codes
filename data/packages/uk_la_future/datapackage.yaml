@@ -1,7 +1,10 @@
 name: uk_la_future
 title: UK Local Authorities (including future)
-description: "A dataset that includes current and previous local authorities, as well
-  as some planned but not in force yet\n"
+description: >-
+  A register of UK local authorities, covering current councils, selected
+  former councils and those due to be created. It lists their names, codes
+  and dates of operation where known. You can use it to find out which
+  councils are due to take over from an existing council and when.
 version: 1.13.0
 keywords:
 - UK Local data
@@ -15,6 +18,11 @@ contributors:
   path: https://mysociety.org
   role: author
 custom:
+  shared_fields:
+    local-authority-code:
+      description: >-
+        The mySociety code for the council listed under this name. A council can
+        appear under several names, all with the same code.
   build: uk_local_authority_names_and_codes.build:create_future_only
   tests:
   - test_basic_requirements
