@@ -4,7 +4,9 @@ the various source files
 
 """
 
-from datetime import datetime
+from __future__ import annotations
+
+from datetime import date
 from pathlib import Path
 from shutil import copyfile
 
@@ -40,7 +42,7 @@ def to_json_and_csv(df: pd.DataFrame, directory: Path, filename: str):
     df.to_csv(Path(directory, f"{filename}.csv"), index=False)
 
 
-def create_overall_file(dest: Path):
+def create_overall_file(dest: Path, *, as_of: date | None = None) -> None:
     """
     Combine all json and lookup data into one json file that contains all info.
     Creates "future_uk_local_authorities.json", "future_uk_local_authorities.csv".
@@ -57,14 +59,12 @@ def create_overall_file(dest: Path):
         orient="records",
     )
 
-    # current authorities are all those that have no end time, or where the end time is in the future
-
-    now = pd.Timestamp(datetime.now().date())
-
-    no_end_time = df["end-date"] == ""
-    in_future = pd.to_datetime(df["end-date"]) > now  # type: ignore
-
-    df["current-authority"] = no_end_time | in_future
+    today = pd.Timestamp(as_of or date.today())
+    starts = pd.to_datetime(df["start-date"])
+    ends = pd.to_datetime(df["end-date"])
+    df["current-authority"] = (starts.isna() | (starts <= today)) & (
+        ends.isna() | (ends > today)
+    )
 
     for p in sorted(Path(top_level, "data", "source", "lookups").glob("*.csv")):
         ndf = pd.read_csv(p)
@@ -89,32 +89,23 @@ def create_overall_file(dest: Path):
     to_json_and_csv(df, dest, "uk_local_authorities_future")
 
 
-def create_without_future():
+def create_without_future(*, as_of: date | None = None) -> None:
     """
-    Some councils do not exist yet, and the current table has certain assumptions this would break
-    if it was the primary table.
-
-    Instead, we take the table and remove the future councils.
-
-    To do this we:
-
-    removes any councils with a start-date in the future
-    blank out end-date and replaced-by when an end-date is in the future.
-    an additional trigger for the build github action of a daily action to update the file when a significant date passes
-
+    Exclude future authorities, references to them and scheduled replacements.
     """
-
-    now = pd.Timestamp(datetime.now().date())
+    today = pd.Timestamp(as_of or date.today())
     df = pd.read_json(
         Path(data_dir, "interim", "uk_local_authorities_future.json"),
         typ="frame",
         orient="records",
     )
 
-    # remove future starting councils
-    df = df.loc[~(pd.to_datetime(df["start-date"]) > now)]  # type: ignore
+    future = pd.to_datetime(df["start-date"]) > today
+    future_codes = df.loc[future, "local-authority-code"]
+    df = df.loc[~future].copy()
+    df.loc[df["combined-authority"].isin(future_codes), "combined-authority"] = ""
 
-    end_date_in_future = pd.to_datetime(df["end-date"]) > now  # type: ignore
+    end_date_in_future = pd.to_datetime(df["end-date"]) > today
     df.loc[end_date_in_future, "end-date"] = ""  # type: ignore
     df.loc[end_date_in_future, "replaced-by"] = ""  # type: ignore
 
@@ -285,9 +276,10 @@ def create_future_only():
 
 def create_past_current_files() -> None:
     blue_print("Creating overall file")
-    create_overall_file(dest=data_dir / "interim")
+    today = date.today()
+    create_overall_file(dest=data_dir / "interim", as_of=today)
     blue_print("Creating current version")
-    create_without_future()
+    create_without_future(as_of=today)
     blue_print("Creating name lookup")
     create_name_lookup()
     blue_print("Creating gss lookup")

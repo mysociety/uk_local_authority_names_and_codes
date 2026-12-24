@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import json
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -58,3 +59,36 @@ def test_current_name_lookup_refreshes_legacy_copy(
     build.create_name_lookup()
 
     assert legacy.read_bytes() == (package / legacy.name).read_bytes()
+
+
+@pytest.mark.parametrize(
+    ("as_of", "active"), [(date(2027, 5, 9), False), (date(2027, 5, 10), True)]
+)
+def test_combined_authority_start_dates(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, as_of: date, active: bool
+) -> None:
+    """
+    Publish the authorities and their council links together on 10 May 2027.
+    """
+    interim = tmp_path / "interim"
+    interim.mkdir()
+    monkeypatch.setattr(build, "data_dir", tmp_path)
+    monkeypatch.setattr(build, "current_package", tmp_path)
+    build.create_overall_file(dest=interim, as_of=as_of)
+    build.create_without_future(as_of=as_of)
+
+    future = json.loads((interim / "uk_local_authorities_future.json").read_text())
+    current = json.loads((tmp_path / "uk_local_authorities_current.json").read_text())
+    for rows, include in [(future, True), (current, active)]:
+        register = {row["local-authority-code"]: row for row in rows}
+        for code, members in {
+            "CUCA": {"CBD", "WAF"},
+            "CWCA": {"CHE", "CHW", "WRT"},
+        }.items():
+            assert (code in register) == include
+            if include:
+                assert register[code]["current-authority"] is active
+            for member in members:
+                assert register[member]["combined-authority"] == (
+                    code if include else ""
+                )
