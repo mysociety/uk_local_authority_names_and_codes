@@ -279,7 +279,7 @@ def create_future_only():
     create_name_lookup(future=True)
 
 
-def create_all_files():
+def create_past_current_files() -> None:
     blue_print("Creating overall file")
     create_overall_file(dest=data_dir / "interim")
     blue_print("Creating current version")
@@ -298,4 +298,4 @@ def create_all_files():
 
 if __name__ == "__main__":
     create_future_only()
-    create_all_files()
+    create_past_current_files()

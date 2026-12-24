@@ -14,7 +14,7 @@ contributors:
   path: https://mysociety.org
   role: author
 custom:
-  build: uk_local_authority_names_and_codes.build:create_all_files
+  build: uk_local_authority_names_and_codes.build:create_past_current_files
   tests:
   - test_basic_requirements
   - test_time
