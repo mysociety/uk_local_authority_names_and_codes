@@ -22,6 +22,16 @@ The output files available are in the `data` directory:
 * `lookup_gss_to_registry.csv` file converts from present and former GSS LAD codes (which refer to the boundary shape rather than the authority to the canonical code. 
 * `lookup_lsoa_to_registry.csv` lookup from lsoa/datazone/soa to *current* local authority. 
 
+## Maintaining field definitions
+
+Edit [shared_fields.yaml](data/packages/shared_fields.yaml) for wording and
+annotations common to the two packages. Each package defines the lookup
+description for `local-authority-code` in `datapackage.yaml` under
+`custom.shared_fields`. Each registry overrides the description and sets
+the identifier role to `primary`. The GSS lookup also overrides its wording
+because it includes former codes. Published schemas include the resolved
+metadata.
+
 ## Reading alternative names
 
 In both register CSVs and the legacy CSV, split `alt-names-pipe-separated` on
@@ -41,29 +51,29 @@ uv run dataset build --all
 uv run dataset validate --all
 ```
 
-## What is 'local-authority-code'
+## Resolving councils and joining datasets
 
-This project originally used the official [local authority registers](https://github.com/openregister/local-authority-data) to provide a canonical three character code and a canonical name for the local authority. This is required because the more common GSS id refers to boundaries rather than legal entities.
+Start with `uk_la_past_current` for current and historical councils. Choose
+`uk_la_future` if planned reorganisations matter. Combining the two registers would
+count many councils twice. Use the name lookup from the package you choose.
 
-The registers are now depricated but the existing three letter codes will continue to be used. Technically these codes are independent of the register (they are BS-6879), but they are less likely to be released quickly and are not widely used anyway.
+Each package includes worked DuckDB queries in `datapackage.json` under
+`custom.recipes`. Examples show how to trace Somerset’s reorganisation,
+look up a former GSS code, identify councils serving a small area and
+find planned successors to Surrey County Council.
 
-As such, there is now a seperate 'BS-6879' column that reflects the official code, and the internal 'local-authority-code' where new additions will be assigned a three digit code for use in this register.
-
-As these codes are not widely used in data releases, it feels likely that maintaining continuity for pipelines and datasets produced using this sheet will be more important than the divergence if different codes are then assigned. 
-
-It is annoying and confusing that `local-authority-code` and `BS-6879` columns may become almost but not entirely identical, but this entire project is required because of a series of similarly annoying and confusing problems, so we might just have to live with that. 
+The mySociety `local-authority-code` identifies an organisation across boundary
+changes. Keep it as text including punctuation, for example `NIR-A`.
+Codes originally drew on the official registers and can diverge from BS-6879.
+Names can refer to several bodies. Select distinct candidate codes, check
+dates and tiers, then join observations to the registry by code.
 
 ## Useful fields
 
-* local-authority-code - internal three character code
-* official-name - 'official' local authority name
-* overlapping-la - for london and non-metropolitan councils, id of GLA or overlapping county council. 
-* alt-name-1 - canonical shorter name
-* alt-name-2 - variations on name
-* alt-name-3 - variations on name
-* gov-uk-slug - slug used for page-urls relevant to a local authority on gov.uk
-* gss-code - current standard 9-character ONS code. *
-* archaic-gss-code - old codes (changed because of boundary changes) to help with mismatches on some datasets (even recent datasets may use the wrong codes).
+* `official-name` gives the recorded long name. See the alias formats above.
+* `county-la` and `combined-authority` link to overlapping organisations.
+* `gss-code` and `former-gss-codes` describe statistical geographies without validity dates.
+* `gov-uk-slug` identifies a council on GOV.UK.
 * snac - old ONS Standard Names and Codes code
 * os - Ordnance Survey code
 * old-ons-la-code - old ONS code for local authorities. 
