@@ -1,8 +1,8 @@
 import rich_click as click
 
 from uk_local_authority_names_and_codes.build import (
-    create_all_files,
     create_future_only,
+    create_past_current_files,
 )
 
 
@@ -14,7 +14,7 @@ def cli():
 @cli.command()
 def build():
     create_future_only()
-    create_all_files()
+    create_past_current_files()
 
 
 def main():
