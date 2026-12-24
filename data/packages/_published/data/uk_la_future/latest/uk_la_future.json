@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.10.0",
+    "version": "1.11.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -26,7 +26,7 @@
             "title": "Lookup table for local authority names to local authority codes (includes future councils)",
             "description": "This is a lookup table for local authority names to local authority codes (includes future councils)",
             "custom": {
-                "row_count": 1787
+                "row_count": 1789
             },
             "name": "lookup_name_to_registry",
             "profile": "tabular-data-resource",
@@ -55,7 +55,7 @@
                     }
                 ]
             },
-            "hash": "e9004ecca6da380deb525b19f5844915",
+            "hash": "8e0f886b29891987524b67b828415417",
             "data": [
                 {
                     "la-name": "Armagh City, Banbridge and Craigavon Borough Council",
@@ -1476,6 +1476,14 @@
                 {
                     "la-name": "london borough of croydon",
                     "local-authority-code": "CRY"
+                },
+                {
+                    "la-name": "Cumbria Combined Authority",
+                    "local-authority-code": "CUCA"
+                },
+                {
+                    "la-name": "Cheshire and Warrington Combined Authority",
+                    "local-authority-code": "CWCA"
                 },
                 {
                     "la-name": "Conwy County Borough Council",
@@ -7211,7 +7219,7 @@
             "title": "UK Local Authorities (past/current/future)",
             "description": "Table of information about local authorities, and mapping between different ID schemes. Includes current, some past, and some future authorities.",
             "custom": {
-                "row_count": 473
+                "row_count": 475
             },
             "name": "uk_local_authorities_future",
             "profile": "tabular-data-resource",
@@ -7398,7 +7406,7 @@
                         "type": "string",
                         "description": "Comma seperated list of alternative names for a local authority.",
                         "constraints": {
-                            "unique": true
+                            "unique": false
                         },
                         "example": "Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city council,aberdeen cuty,aberdeen,city of aberdeen"
                     },
@@ -7418,12 +7426,13 @@
                         "constraints": {
                             "unique": false,
                             "enum": [
+                                "Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10.",
                                 "Renamed from North East Mayoral Combined Authority on 2026-05-18",
                                 "iso code and internal code may differ",
                                 "nan"
                             ]
                         },
-                        "example": "Renamed from North East Mayoral Combined Authority on 2026-05-18"
+                        "example": "Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10."
                     },
                     {
                         "name": "current-authority",
@@ -7650,7 +7659,7 @@
                 ]
             },
             "_sheet_order": 1,
-            "hash": "1519a5a3f8ecb0dac123f261f44326f1",
+            "hash": "2e0e875f42966a0cc1522631d9b01c2e",
             "data": [
                 {
                     "local-authority-code": "ABC",
@@ -10145,7 +10154,7 @@
                     "local-authority-type": "UA",
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
-                    "combined-authority": "",
+                    "combined-authority": "CUCA",
                     "alt-names": "Cumberland,cumberland",
                     "former-gss-codes": "",
                     "notes": "",
@@ -10385,7 +10394,7 @@
                     "local-authority-type": "UA",
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
-                    "combined-authority": "",
+                    "combined-authority": "CWCA",
                     "alt-names": "Cheshire East,Cheshire East UA",
                     "former-gss-codes": "",
                     "notes": "",
@@ -10705,7 +10714,7 @@
                     "local-authority-type": "UA",
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
-                    "combined-authority": "",
+                    "combined-authority": "CWCA",
                     "alt-names": "Cheshire West and Chester,Cheshire West And Chester UA",
                     "former-gss-codes": "",
                     "notes": "",
@@ -11371,6 +11380,86 @@
                     "os": 7000000000010890.0,
                     "snac": "00AH",
                     "wdtk-id": 146.0
+                },
+                {
+                    "local-authority-code": "CUCA",
+                    "official-name": "Cumbria Combined Authority",
+                    "nice-name": "Cumbria CA",
+                    "gss-code": "E47000020",
+                    "start-date": "2027-05-10",
+                    "end-date": "",
+                    "replaced-by": "",
+                    "nation": "England",
+                    "region": "North West",
+                    "local-authority-type": "COMB",
+                    "local-authority-type-name": "Combined authority",
+                    "county-la": "",
+                    "combined-authority": "",
+                    "alt-names": "",
+                    "former-gss-codes": "",
+                    "notes": "Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10.",
+                    "current-authority": false,
+                    "BS-6879": "",
+                    "ecode": "",
+                    "even-older-register-and-code": "",
+                    "gov-uk-slug": "",
+                    "area": "",
+                    "pop-2020": "",
+                    "x": "",
+                    "y": "",
+                    "lat": "",
+                    "long": "",
+                    "powers": "combined",
+                    "lower-or-unitary": false,
+                    "mapit-area-code": "",
+                    "ofcom": "",
+                    "old-ons-la-code": "",
+                    "old-register-and-code": "",
+                    "open-council-data-id": "",
+                    "os-file": "",
+                    "os": "",
+                    "snac": "",
+                    "wdtk-id": ""
+                },
+                {
+                    "local-authority-code": "CWCA",
+                    "official-name": "Cheshire and Warrington Combined Authority",
+                    "nice-name": "Cheshire and Warrington CA",
+                    "gss-code": "E47000019",
+                    "start-date": "2027-05-10",
+                    "end-date": "",
+                    "replaced-by": "",
+                    "nation": "England",
+                    "region": "North West",
+                    "local-authority-type": "COMB",
+                    "local-authority-type-name": "Combined authority",
+                    "county-la": "",
+                    "combined-authority": "",
+                    "alt-names": "",
+                    "former-gss-codes": "",
+                    "notes": "Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10.",
+                    "current-authority": false,
+                    "BS-6879": "",
+                    "ecode": "",
+                    "even-older-register-and-code": "",
+                    "gov-uk-slug": "",
+                    "area": "",
+                    "pop-2020": "",
+                    "x": "",
+                    "y": "",
+                    "lat": "",
+                    "long": "",
+                    "powers": "combined",
+                    "lower-or-unitary": false,
+                    "mapit-area-code": "",
+                    "ofcom": "",
+                    "old-ons-la-code": "",
+                    "old-register-and-code": "",
+                    "open-council-data-id": "",
+                    "os-file": "",
+                    "os": "",
+                    "snac": "",
+                    "wdtk-id": ""
                 },
                 {
                     "local-authority-code": "CWY",
@@ -24625,7 +24714,7 @@
                     "local-authority-type": "UA",
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
-                    "combined-authority": "",
+                    "combined-authority": "CUCA",
                     "alt-names": "Westmorland and Furness Council,westmorland and furness Council",
                     "former-gss-codes": "",
                     "notes": "",
@@ -26025,7 +26114,7 @@
                     "local-authority-type": "UA",
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
-                    "combined-authority": "",
+                    "combined-authority": "CWCA",
                     "alt-names": "Warrington,Warrington UA,warrington,warrington borough council",
                     "former-gss-codes": "",
                     "notes": "",

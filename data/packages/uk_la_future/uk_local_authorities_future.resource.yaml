@@ -3,7 +3,7 @@ description: Table of information about local authorities, and mapping between
   different ID schemes. Includes current, some past, and some future 
   authorities.
 custom:
-  row_count: 473
+  row_count: 475
 path: uk_local_authorities_future.csv
 name: uk_local_authorities_future
 profile: tabular-data-resource
@@ -156,7 +156,7 @@ schema:
     description: Comma seperated list of alternative names for a local 
       authority.
     constraints:
-      unique: true
+      unique: false
     example: Aberdeen City,aberdeen c ity,aberdeen city,aberdeen city 
       council,aberdeen cuty,aberdeen,city of aberdeen
   - name: former-gss-codes
@@ -173,10 +173,13 @@ schema:
     constraints:
       unique: false
       enum:
+      - Established on 2026-02-24. The register uses the start of mayoral 
+        functions on 2027-05-10.
       - Renamed from North East Mayoral Combined Authority on 2026-05-18
       - iso code and internal code may differ
       - nan
-    example: Renamed from North East Mayoral Combined Authority on 2026-05-18
+    example: Established on 2026-02-24. The register uses the start of mayoral 
+      functions on 2027-05-10.
   - name: current-authority
     type: boolean
     description: a boolean saying if the authority is currently a legal 
@@ -339,4 +342,4 @@ schema:
       unique: false
     example: '100.0'
 _sheet_order: 1
-hash: 1519a5a3f8ecb0dac123f261f44326f1
+hash: 2e0e875f42966a0cc1522631d9b01c2e

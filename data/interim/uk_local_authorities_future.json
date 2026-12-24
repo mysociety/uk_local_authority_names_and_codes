@@ -2857,7 +2857,7 @@
         "local-authority-type":"UA",
         "local-authority-type-name":"Unitary authority",
         "county-la":"",
-        "combined-authority":"",
+        "combined-authority":"CUCA",
         "alt-names":[
             "Cumberland",
             "cumberland"
@@ -3128,7 +3128,7 @@
         "local-authority-type":"UA",
         "local-authority-type-name":"Unitary authority",
         "county-la":"",
-        "combined-authority":"",
+        "combined-authority":"CWCA",
         "alt-names":[
             "Cheshire East",
             "Cheshire East UA"
@@ -3490,7 +3490,7 @@
         "local-authority-type":"UA",
         "local-authority-type-name":"Unitary authority",
         "county-la":"",
-        "combined-authority":"",
+        "combined-authority":"CWCA",
         "alt-names":[
             "Cheshire West and Chester",
             "Cheshire West And Chester UA"
@@ -4259,6 +4259,94 @@
         "os":7000000000010890.0,
         "snac":"00AH",
         "wdtk-id":146.0
+    },
+    {
+        "local-authority-code":"CUCA",
+        "official-name":"Cumbria Combined Authority",
+        "nice-name":"Cumbria CA",
+        "gss-code":"E47000020",
+        "start-date":"2027-05-10",
+        "end-date":"",
+        "replaced-by":"",
+        "nation":"England",
+        "region":"North West",
+        "local-authority-type":"COMB",
+        "local-authority-type-name":"Combined authority",
+        "county-la":"",
+        "combined-authority":"",
+        "alt-names":[
+
+        ],
+        "former-gss-codes":[
+
+        ],
+        "notes":"Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10.",
+        "current-authority":false,
+        "BS-6879":"",
+        "ecode":"",
+        "even-older-register-and-code":"",
+        "gov-uk-slug":"",
+        "area":"",
+        "pop-2020":"",
+        "x":"",
+        "y":"",
+        "lat":"",
+        "long":"",
+        "powers":"combined",
+        "lower-or-unitary":false,
+        "mapit-area-code":"",
+        "ofcom":"",
+        "old-ons-la-code":"",
+        "old-register-and-code":"",
+        "open-council-data-id":"",
+        "os-file":"",
+        "os":"",
+        "snac":"",
+        "wdtk-id":""
+    },
+    {
+        "local-authority-code":"CWCA",
+        "official-name":"Cheshire and Warrington Combined Authority",
+        "nice-name":"Cheshire and Warrington CA",
+        "gss-code":"E47000019",
+        "start-date":"2027-05-10",
+        "end-date":"",
+        "replaced-by":"",
+        "nation":"England",
+        "region":"North West",
+        "local-authority-type":"COMB",
+        "local-authority-type-name":"Combined authority",
+        "county-la":"",
+        "combined-authority":"",
+        "alt-names":[
+
+        ],
+        "former-gss-codes":[
+
+        ],
+        "notes":"Established on 2026-02-24. The register uses the start of mayoral functions on 2027-05-10.",
+        "current-authority":false,
+        "BS-6879":"",
+        "ecode":"",
+        "even-older-register-and-code":"",
+        "gov-uk-slug":"",
+        "area":"",
+        "pop-2020":"",
+        "x":"",
+        "y":"",
+        "lat":"",
+        "long":"",
+        "powers":"combined",
+        "lower-or-unitary":false,
+        "mapit-area-code":"",
+        "ofcom":"",
+        "old-ons-la-code":"",
+        "old-register-and-code":"",
+        "open-council-data-id":"",
+        "os-file":"",
+        "os":"",
+        "snac":"",
+        "wdtk-id":""
     },
     {
         "local-authority-code":"CWY",
@@ -19427,7 +19515,7 @@
         "local-authority-type":"UA",
         "local-authority-type-name":"Unitary authority",
         "county-la":"",
-        "combined-authority":"",
+        "combined-authority":"CUCA",
         "alt-names":[
             "Westmorland and Furness Council",
             "westmorland and furness Council"
@@ -21027,7 +21115,7 @@
         "local-authority-type":"UA",
         "local-authority-type-name":"Unitary authority",
         "county-la":"",
-        "combined-authority":"",
+        "combined-authority":"CWCA",
         "alt-names":[
             "Warrington",
             "Warrington UA",
