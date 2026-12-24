@@ -1,0 +1,53 @@
+name: lookup_lsoa_to_registry
+title: LSOA to local authority code lookup
+description: This table links each UK small area from the 2011 Census to a 
+  district or unitary council. It uses a 2021 lookup updated with each council’s
+  direct successor where known. The register also lists overlapping county and 
+  combined authorities. The lookup gives one council per area and provides no 
+  historical breakdown or conversion to newer boundaries.
+custom:
+  row_count: 42619
+  use_for:
+  - Find the council for a 2011 Census small area
+schema:
+  fields:
+  - name: lsoa
+    type: string
+    title: 2011 Census small area code
+    description: The 2011 Census code for a Lower Layer Super Output Area in 
+      England or Wales, a Data Zone in Scotland or a Super Output Area in 
+      Northern Ireland. Codes include letters and numbers, for example 95AA01S1.
+      Codes from later censuses may have no match.
+    example: 95AA01S1
+    constraints:
+      unique: true
+    custom:
+      identifier:
+        scheme: mysoc:gss-lsoa-2011
+        role: geography
+  - name: local-authority-code
+    type: string
+    title: Council code
+    description: The mySociety code for the council in the register. Several 
+      names, geography codes or small areas can refer to the same council.
+    example: ABC
+    constraints:
+      unique: false
+    custom:
+      concept: mysoc:local-authority-code
+      identifier:
+        scheme: mysoc:local-authority
+        role: subject
+  primaryKey: lsoa
+  foreignKeys:
+  - fields: local-authority-code
+    reference:
+      resource: uk_local_authorities_current
+      fields: local-authority-code
+path: lookup_lsoa_to_registry.csv
+profile: tabular-data-resource
+scheme: file
+format: csv
+hashing: md5
+encoding: utf-8
+hash: a63221c4082a24958b1e2d9a560031b3

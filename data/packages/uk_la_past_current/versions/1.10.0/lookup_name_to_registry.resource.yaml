@@ -1,0 +1,51 @@
+name: lookup_name_to_registry
+title: Name to local authority code lookup
+description: Official and alternative names for current and selected former UK 
+  councils, with one row for each name and council code pairing. Several 
+  councils can share a name. For example, Somerset can mean Somerset County 
+  Council or Somerset Council. The date, location and type of council can help 
+  distinguish them.
+custom:
+  row_count: 1785
+  use_for:
+  - Match council names in a spreadsheet
+schema:
+  fields:
+  - name: la-name
+    type: string
+    title: Name used for the council
+    description: An official or alternative council name, including variations 
+      in spelling and capitalisation. A search that ignores case may find the 
+      same council more than once. The dates when each name was in use are 
+      unknown.
+    example: Aberdeen City
+    constraints:
+      unique: false
+  - name: local-authority-code
+    type: string
+    title: Council code
+    description: The mySociety code for the council in the register. Several 
+      names, geography codes or small areas can refer to the same council.
+    example: ABC
+    constraints:
+      unique: false
+    custom:
+      concept: mysoc:local-authority-code
+      identifier:
+        scheme: mysoc:local-authority
+        role: subject
+  primaryKey:
+  - la-name
+  - local-authority-code
+  foreignKeys:
+  - fields: local-authority-code
+    reference:
+      resource: uk_local_authorities_current
+      fields: local-authority-code
+path: lookup_name_to_registry.csv
+profile: tabular-data-resource
+scheme: file
+format: csv
+hashing: md5
+encoding: utf-8
+hash: 7034ac804fa6a1da46e23e0261262eea

@@ -1,0 +1,52 @@
+name: lookup_gss_to_registry
+title: GSS to local authority code lookup
+description: This table links UK statistical geography codes (GSS codes) to the 
+  councils that cover those areas. Each row pairs a council with a current or 
+  former geography code, where available. A council can have several rows as its
+  boundaries change, so matching by council alone can repeat figures.
+custom:
+  row_count: 488
+  use_for:
+  - Match current or historical GSS codes to councils
+schema:
+  fields:
+  - name: gss-code
+    type: string
+    title: GSS geography code
+    description: A GSS code for an area served by a council, including counties 
+      and combined authorities. The codes cover different boundary years and 
+      have no recorded dates of use. A blank means the code is missing. A 
+      reliable match depends on the individual code, the date and the tier of 
+      local government.
+    example: E06000001
+    constraints:
+      unique: false
+    custom:
+      identifier:
+        scheme: mysoc:gss-lad-unknown
+        role: geography
+  - name: local-authority-code
+    type: string
+    title: Council code
+    description: The mySociety code for the council in the register. Several 
+      names, geography codes or small areas can refer to the same council.
+    example: ABC
+    constraints:
+      unique: false
+    custom:
+      concept: mysoc:local-authority-code
+      identifier:
+        scheme: mysoc:local-authority
+        role: subject
+  foreignKeys:
+  - fields: local-authority-code
+    reference:
+      resource: uk_local_authorities_current
+      fields: local-authority-code
+path: lookup_gss_to_registry.csv
+profile: tabular-data-resource
+scheme: file
+format: csv
+hashing: md5
+encoding: utf-8
+hash: 833f31b52cb253750fca0639bf6d11b4

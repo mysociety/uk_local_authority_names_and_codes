@@ -1,11 +1,10 @@
 name: uk_la_future
 title: UK Local Authorities (including future)
-description: >-
-  A register of UK local authorities, covering current councils, selected
-  former councils and those due to be created. It lists their names, codes
-  and dates of operation where known. You can use it to find out which
+description: A register of UK local authorities, covering current councils, 
+  selected former councils and those due to be created. It lists their names, 
+  codes and dates of operation where known. You can use it to find out which 
   councils are due to take over from an existing council and when.
-version: 1.13.0
+version: 1.14.0
 keywords:
 - UK Local data
 - United Kingdom
@@ -20,31 +19,25 @@ contributors:
 custom:
   shared_fields:
     local-authority-code:
-      description: >-
-        The mySociety code for the council listed under this name. A council can
-        appear under several names, all with the same code.
+      description: The mySociety code for the council listed under this name. A 
+        council can appear under several names, all with the same code.
   recipes:
-  - id: surrey-successors
-    dialect: duckdb
+  - question: Which councils are listed to replace Surrey County Council?
+    sql: "WITH links AS (\n  SELECT \"local-authority-code\" AS predecessor, \"end-date\"\
+      ,\n         trim(unnest(string_split(\"replaced-by\", ','))) AS successor\n\
+      \  FROM uk_la_future.uk_local_authorities_future\n  WHERE \"local-authority-code\"\
+      \ = 'SRY'\n)\nSELECT l.*, c.\"official-name\", c.\"start-date\", c.\"gss-code\"\
+      \nFROM links l LEFT JOIN uk_la_future.uk_local_authorities_future c\n  ON l.successor
+      = c.\"local-authority-code\"\nORDER BY successor\n"
+    caveat: Check the effective date and latest plans. The links give no shares 
+      for allocating a county total. Ask for a location to choose between 
+      successors.
+    minimum_rows: 2
+    id: surrey-successors
     views:
     - uk_la_future.uk_local_authorities_future
     result_grain: One direct link from Surrey County Council to a successor.
-    question: Which councils are listed to replace Surrey County Council?
-    caveat: >-
-      Check the effective date and latest plans. The links give no shares for
-      allocating a county total. Ask for a location to choose between successors.
-    minimum_rows: 2
-    sql: |
-      WITH links AS (
-        SELECT "local-authority-code" AS predecessor, "end-date",
-               trim(unnest(string_split("replaced-by", ','))) AS successor
-        FROM uk_la_future.uk_local_authorities_future
-        WHERE "local-authority-code" = 'SRY'
-      )
-      SELECT l.*, c."official-name", c."start-date", c."gss-code"
-      FROM links l LEFT JOIN uk_la_future.uk_local_authorities_future c
-        ON l.successor = c."local-authority-code"
-      ORDER BY successor
+    dialect: duckdb
   build: uk_local_authority_names_and_codes.build:create_future_only
   tests:
   - test_basic_requirements
@@ -102,3 +95,4 @@ custom:
     1.11.0: 'Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future'
     1.12.0: 'Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future'
     1.13.0: 'New field(s) added to end of resource: alt-names-pipe-separated'
+    1.14.0: 'Change in data for resource(s): lookup_name_to_registry'

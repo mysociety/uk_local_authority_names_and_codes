@@ -2,7 +2,7 @@
     "name": "uk_la_past_current",
     "title": "UK Local Authorities (past and current)",
     "description": "A register of current and selected former local authorities across the UK, with their names, codes and dates of operation where known. You can look up a council by name, GSS code or 2011 small area, follow changes in local government and match council records across datasets.",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "keywords": [
         "UK Local data",
         "UK"
@@ -135,151 +135,15 @@
             "1.6.1": "Minor change in data for resource(s): uk_local_authorities_current",
             "1.7.0": "Change in data for resource(s): lookup_gss_to_registry,uk_local_authorities_current,lookup_name_to_registry",
             "1.8.0": "Change in data for resource(s): lookup_gss_to_registry,lookup_name_to_registry",
-            "1.9.0": "New field(s) added to end of resource: alt-names-pipe-separated"
+            "1.9.0": "New field(s) added to end of resource: alt-names-pipe-separated",
+            "1.10.0": "Change in data for resource(s): lookup_name_to_registry"
         },
         "datasette": {
             "about": "Info & Downloads",
-            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0"
+            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_10_0"
         }
     },
     "resources": [
-        {
-            "name": "lookup_gss_to_registry",
-            "title": "GSS to local authority code lookup",
-            "description": "This table links UK statistical geography codes (GSS codes) to the councils that cover those areas. Each row pairs a council with a current or former geography code, where available. A council can have several rows as its boundaries change, so matching by council alone can repeat figures.",
-            "custom": {
-                "row_count": 488,
-                "use_for": [
-                    "Match current or historical GSS codes to councils"
-                ],
-                "datasette": {
-                    "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_gss_to_registry"
-                }
-            },
-            "schema": {
-                "fields": [
-                    {
-                        "name": "gss-code",
-                        "type": "string",
-                        "title": "GSS geography code",
-                        "description": "A GSS code for an area served by a council, including counties and combined authorities. The codes cover different boundary years and have no recorded dates of use. A blank means the code is missing. A reliable match depends on the individual code, the date and the tier of local government.",
-                        "example": "E06000001",
-                        "constraints": {
-                            "unique": false
-                        },
-                        "custom": {
-                            "identifier": {
-                                "scheme": "mysoc:gss-lad-unknown",
-                                "role": "geography"
-                            }
-                        }
-                    },
-                    {
-                        "name": "local-authority-code",
-                        "type": "string",
-                        "title": "Council code",
-                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
-                        "example": "ABC",
-                        "constraints": {
-                            "unique": false
-                        },
-                        "custom": {
-                            "concept": "mysoc:local-authority-code",
-                            "identifier": {
-                                "scheme": "mysoc:local-authority",
-                                "role": "subject"
-                            }
-                        }
-                    }
-                ],
-                "foreignKeys": [
-                    {
-                        "fields": "local-authority-code",
-                        "reference": {
-                            "resource": "uk_local_authorities_current",
-                            "fields": "local-authority-code"
-                        }
-                    }
-                ]
-            },
-            "path": "lookup_gss_to_registry.csv",
-            "profile": "tabular-data-resource",
-            "scheme": "file",
-            "format": "csv",
-            "hashing": "md5",
-            "encoding": "utf-8",
-            "hash": "833f31b52cb253750fca0639bf6d11b4"
-        },
-        {
-            "name": "lookup_lsoa_to_registry",
-            "title": "LSOA to local authority code lookup",
-            "description": "This table links each UK small area from the 2011 Census to a district or unitary council. It uses a 2021 lookup updated with each council\u2019s direct successor where known. The register also lists overlapping county and combined authorities. The lookup gives one council per area and provides no historical breakdown or conversion to newer boundaries.",
-            "custom": {
-                "row_count": 42619,
-                "use_for": [
-                    "Find the council for a 2011 Census small area"
-                ],
-                "datasette": {
-                    "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_lsoa_to_registry"
-                }
-            },
-            "schema": {
-                "fields": [
-                    {
-                        "name": "lsoa",
-                        "type": "string",
-                        "title": "2011 Census small area code",
-                        "description": "The 2011 Census code for a Lower Layer Super Output Area in England or Wales, a Data Zone in Scotland or a Super Output Area in Northern Ireland. Codes include letters and numbers, for example 95AA01S1. Codes from later censuses may have no match.",
-                        "example": "95AA01S1",
-                        "constraints": {
-                            "unique": true
-                        },
-                        "custom": {
-                            "identifier": {
-                                "scheme": "mysoc:gss-lsoa-2011",
-                                "role": "geography"
-                            }
-                        }
-                    },
-                    {
-                        "name": "local-authority-code",
-                        "type": "string",
-                        "title": "Council code",
-                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
-                        "example": "ABC",
-                        "constraints": {
-                            "unique": false
-                        },
-                        "custom": {
-                            "concept": "mysoc:local-authority-code",
-                            "identifier": {
-                                "scheme": "mysoc:local-authority",
-                                "role": "subject"
-                            }
-                        }
-                    }
-                ],
-                "primaryKey": "lsoa",
-                "foreignKeys": [
-                    {
-                        "fields": "local-authority-code",
-                        "reference": {
-                            "resource": "uk_local_authorities_current",
-                            "fields": "local-authority-code"
-                        }
-                    }
-                ]
-            },
-            "path": "lookup_lsoa_to_registry.csv",
-            "profile": "tabular-data-resource",
-            "scheme": "file",
-            "format": "csv",
-            "hashing": "md5",
-            "encoding": "utf-8",
-            "hash": "a63221c4082a24958b1e2d9a560031b3"
-        },
         {
             "name": "uk_local_authorities_current",
             "title": "UK Local Authorities (past/current)",
@@ -292,7 +156,7 @@
                 ],
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#uk_local_authorities_current"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_10_0#uk_local_authorities_current"
                 }
             },
             "schema": {
@@ -838,8 +702,145 @@
             "format": "csv",
             "hashing": "md5",
             "encoding": "utf-8",
-            "_sheet_order": 1,
+            "_sheet_order": -1,
             "hash": "3fee64ae94b5fa4e555b59c181f470ef"
+        },
+        {
+            "name": "lookup_gss_to_registry",
+            "title": "GSS to local authority code lookup",
+            "description": "This table links UK statistical geography codes (GSS codes) to the councils that cover those areas. Each row pairs a council with a current or former geography code, where available. A council can have several rows as its boundaries change, so matching by council alone can repeat figures.",
+            "custom": {
+                "row_count": 488,
+                "use_for": [
+                    "Match current or historical GSS codes to councils"
+                ],
+                "datasette": {
+                    "about": "Info & Downloads",
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_10_0#lookup_gss_to_registry"
+                }
+            },
+            "schema": {
+                "fields": [
+                    {
+                        "name": "gss-code",
+                        "type": "string",
+                        "title": "GSS geography code",
+                        "description": "A GSS code for an area served by a council, including counties and combined authorities. The codes cover different boundary years and have no recorded dates of use. A blank means the code is missing. A reliable match depends on the individual code, the date and the tier of local government.",
+                        "example": "E06000001",
+                        "constraints": {
+                            "unique": false
+                        },
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:gss-lad-unknown",
+                                "role": "geography"
+                            }
+                        }
+                    },
+                    {
+                        "name": "local-authority-code",
+                        "type": "string",
+                        "title": "Council code",
+                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
+                        "example": "ABC",
+                        "constraints": {
+                            "unique": false
+                        },
+                        "custom": {
+                            "concept": "mysoc:local-authority-code",
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "subject"
+                            }
+                        }
+                    }
+                ],
+                "foreignKeys": [
+                    {
+                        "fields": "local-authority-code",
+                        "reference": {
+                            "resource": "uk_local_authorities_current",
+                            "fields": "local-authority-code"
+                        }
+                    }
+                ]
+            },
+            "path": "lookup_gss_to_registry.csv",
+            "profile": "tabular-data-resource",
+            "scheme": "file",
+            "format": "csv",
+            "hashing": "md5",
+            "encoding": "utf-8",
+            "hash": "833f31b52cb253750fca0639bf6d11b4"
+        },
+        {
+            "name": "lookup_lsoa_to_registry",
+            "title": "LSOA to local authority code lookup",
+            "description": "This table links each UK small area from the 2011 Census to a district or unitary council. It uses a 2021 lookup updated with each council\u2019s direct successor where known. The register also lists overlapping county and combined authorities. The lookup gives one council per area and provides no historical breakdown or conversion to newer boundaries.",
+            "custom": {
+                "row_count": 42619,
+                "use_for": [
+                    "Find the council for a 2011 Census small area"
+                ],
+                "datasette": {
+                    "about": "Info & Downloads",
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_10_0#lookup_lsoa_to_registry"
+                }
+            },
+            "schema": {
+                "fields": [
+                    {
+                        "name": "lsoa",
+                        "type": "string",
+                        "title": "2011 Census small area code",
+                        "description": "The 2011 Census code for a Lower Layer Super Output Area in England or Wales, a Data Zone in Scotland or a Super Output Area in Northern Ireland. Codes include letters and numbers, for example 95AA01S1. Codes from later censuses may have no match.",
+                        "example": "95AA01S1",
+                        "constraints": {
+                            "unique": true
+                        },
+                        "custom": {
+                            "identifier": {
+                                "scheme": "mysoc:gss-lsoa-2011",
+                                "role": "geography"
+                            }
+                        }
+                    },
+                    {
+                        "name": "local-authority-code",
+                        "type": "string",
+                        "title": "Council code",
+                        "description": "The mySociety code for the council in the register. Several names, geography codes or small areas can refer to the same council.",
+                        "example": "ABC",
+                        "constraints": {
+                            "unique": false
+                        },
+                        "custom": {
+                            "concept": "mysoc:local-authority-code",
+                            "identifier": {
+                                "scheme": "mysoc:local-authority",
+                                "role": "subject"
+                            }
+                        }
+                    }
+                ],
+                "primaryKey": "lsoa",
+                "foreignKeys": [
+                    {
+                        "fields": "local-authority-code",
+                        "reference": {
+                            "resource": "uk_local_authorities_current",
+                            "fields": "local-authority-code"
+                        }
+                    }
+                ]
+            },
+            "path": "lookup_lsoa_to_registry.csv",
+            "profile": "tabular-data-resource",
+            "scheme": "file",
+            "format": "csv",
+            "hashing": "md5",
+            "encoding": "utf-8",
+            "hash": "a63221c4082a24958b1e2d9a560031b3"
         },
         {
             "name": "lookup_name_to_registry",
@@ -852,7 +853,7 @@
                 ],
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_9_0#lookup_name_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_past_current/1_10_0#lookup_name_to_registry"
                 }
             },
             "schema": {
