@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.8.0",
+    "version": "1.9.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -26,7 +26,7 @@
             "title": "Lookup table for local authority names to local authority codes (includes future councils)",
             "description": "This is a lookup table for local authority names to local authority codes (includes future councils)",
             "custom": {
-                "row_count": 1774
+                "row_count": 1786
             },
             "name": "lookup_name_to_registry",
             "profile": "tabular-data-resource",
@@ -55,7 +55,7 @@
                     }
                 ]
             },
-            "hash": "9a68d3e30b10e2749799f49a14535a94",
+            "hash": "145ce7d3c62abd1e18311294d77e8d7e",
             "data": [
                 {
                     "la-name": "Armagh City, Banbridge and Craigavon Borough Council",
@@ -1778,6 +1778,30 @@
                     "local-authority-code": "DST"
                 },
                 {
+                    "la-name": "Devon and Torbay Combined County Authority",
+                    "local-authority-code": "DTCA"
+                },
+                {
+                    "la-name": "Devon and Torbay CA",
+                    "local-authority-code": "DTCA"
+                },
+                {
+                    "la-name": "Devon and Torbay Combined Authority",
+                    "local-authority-code": "DTCA"
+                },
+                {
+                    "la-name": "Devon & Torbay Combined County Authority",
+                    "local-authority-code": "DTCA"
+                },
+                {
+                    "la-name": "Devon & Torbay CA",
+                    "local-authority-code": "DTCA"
+                },
+                {
+                    "la-name": "Devon & Torbay Combined Authority",
+                    "local-authority-code": "DTCA"
+                },
+                {
                     "la-name": "Dudley Metropolitan Borough Council",
                     "local-authority-code": "DUD"
                 },
@@ -3346,6 +3370,14 @@
                     "local-authority-code": "LBH"
                 },
                 {
+                    "la-name": "Lancashire Combined County Authority",
+                    "local-authority-code": "LCCA"
+                },
+                {
+                    "la-name": "Lancashire CA",
+                    "local-authority-code": "LCCA"
+                },
+                {
                     "la-name": "Leicester City Council",
                     "local-authority-code": "LCE"
                 },
@@ -4000,6 +4032,22 @@
                 {
                     "la-name": "north east lincolnshire council",
                     "local-authority-code": "NEL"
+                },
+                {
+                    "la-name": "North East Mayoral Strategic Authority",
+                    "local-authority-code": "NESA"
+                },
+                {
+                    "la-name": "North East Mayoral Combined Authority",
+                    "local-authority-code": "NESA"
+                },
+                {
+                    "la-name": "North East MCA",
+                    "local-authority-code": "NESA"
+                },
+                {
+                    "la-name": "North East Strategic Authority",
+                    "local-authority-code": "NESA"
                 },
                 {
                     "la-name": "Newcastle City Council",
