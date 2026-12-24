@@ -1612,7 +1612,7 @@
         "local-authority-code":"BNS",
         "official-name":"Barnsley Metropolitan Borough Council",
         "nice-name":"Barnsley",
-        "gss-code":"E08000016",
+        "gss-code":"E08000038",
         "start-date":"1974-04-01",
         "end-date":"",
         "replaced-by":"",
@@ -1629,7 +1629,7 @@
             "barnsley metropolitan borough council"
         ],
         "former-gss-codes":[
-
+            "E08000016"
         ],
         "notes":"",
         "current-authority":true,
@@ -4494,7 +4494,7 @@
         "end-date":"",
         "replaced-by":"",
         "nation":"England",
-        "region":"West Midlands",
+        "region":"East Midlands",
         "local-authority-type":"CTY",
         "local-authority-type-name":"County",
         "county-la":"",
@@ -9196,7 +9196,8 @@
             "kingston upon hull",
             "kingston upon hull city of",
             "kingston upon hull, city of",
-            "kingston-upon-hull city council"
+            "kingston-upon-hull city council",
+            "kingston-upon-hull"
         ],
         "former-gss-codes":[
 
@@ -10028,7 +10029,7 @@
         "end-date":"",
         "replaced-by":"",
         "nation":"England",
-        "region":"Yorkshire and The Humber",
+        "region":"East Midlands",
         "local-authority-type":"CTY",
         "local-authority-type-name":"County",
         "county-la":"",
@@ -16400,7 +16401,7 @@
         "local-authority-code":"SHF",
         "official-name":"Sheffield City Council",
         "nice-name":"Sheffield",
-        "gss-code":"E08000019",
+        "gss-code":"E08000039",
         "start-date":"2005-06-08",
         "end-date":"",
         "replaced-by":"",
@@ -16417,7 +16418,7 @@
             "sheffield district"
         ],
         "former-gss-codes":[
-
+            "E08000019"
         ],
         "notes":"",
         "current-authority":true,

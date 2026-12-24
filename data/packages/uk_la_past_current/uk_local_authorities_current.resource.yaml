@@ -164,20 +164,6 @@ schema:
       boundaries of a local authority.
     constraints:
       unique: false
-      enum:
-      - E06000048
-      - E07000097
-      - E07000100
-      - E07000101
-      - E07000104
-      - E08000020
-      - E47000005
-      - S12000009
-      - S12000015
-      - S12000024
-      - S12000044
-      - S12000046,S12000043
-      - nan
     example: E06000048
   - name: notes
     type: string
@@ -352,4 +338,4 @@ schema:
       unique: false
     example: '100.0'
 _sheet_order: 1
-hash: ef5216918778578a1cb17e572e682196
+hash: c5def3a25c8d6e3ec1e9b1f665aee3f1

@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -75,11 +75,12 @@
             "1.7.2": "Minor change in data for resource(s): uk_local_authorities_future",
             "1.7.3": "Minor change in data for resource(s): uk_local_authorities_future",
             "1.8.0": "Change in data for resource(s): uk_local_authorities_future",
-            "1.9.0": "Change in data for resource(s): lookup_name_to_registry"
+            "1.9.0": "Change in data for resource(s): lookup_name_to_registry",
+            "1.10.0": "Change in data for resource(s): lookup_name_to_registry"
         },
         "datasette": {
             "about": "Info & Downloads",
-            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_9_0"
+            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_10_0"
         }
     },
     "resources": [
@@ -87,10 +88,10 @@
             "title": "Lookup table for local authority names to local authority codes (includes future councils)",
             "description": "This is a lookup table for local authority names to local authority codes (includes future councils)",
             "custom": {
-                "row_count": 1786,
+                "row_count": 1787,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_9_0#lookup_name_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_10_0#lookup_name_to_registry"
                 }
             },
             "path": "lookup_name_to_registry.csv",
@@ -122,7 +123,7 @@
                     }
                 ]
             },
-            "hash": "145ce7d3c62abd1e18311294d77e8d7e"
+            "hash": "e9004ecca6da380deb525b19f5844915"
         },
         {
             "title": "UK Local Authorities (past/current/future)",
@@ -131,7 +132,7 @@
                 "row_count": 473,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_9_0#uk_local_authorities_future"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_10_0#uk_local_authorities_future"
                 }
             },
             "path": "uk_local_authorities_future.csv",
@@ -330,22 +331,7 @@
                         "type": "string",
                         "description": "A list of any gss codes for an area that apply to the former boundaries of a local authority.",
                         "constraints": {
-                            "unique": false,
-                            "enum": [
-                                "E06000048",
-                                "E07000097",
-                                "E07000100",
-                                "E07000101",
-                                "E07000104",
-                                "E08000020",
-                                "E47000005",
-                                "S12000009",
-                                "S12000015",
-                                "S12000024",
-                                "S12000044",
-                                "S12000046,S12000043",
-                                "nan"
-                            ]
+                            "unique": false
                         },
                         "example": "E06000048"
                     },
@@ -588,7 +574,7 @@
                 ]
             },
             "_sheet_order": 1,
-            "hash": "7e25104525e0aaae3209cd1bb9a6b423"
+            "hash": "1519a5a3f8ecb0dac123f261f44326f1"
         }
     ]
 }

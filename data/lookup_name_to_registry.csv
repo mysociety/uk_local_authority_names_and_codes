@@ -240,6 +240,9 @@ caerffili,CAY
 caerphilly,CAY
 caerphilly county borough,CAY
 caerphilly county borough council,CAY
+Cumberland Council,CBD
+Cumberland,CBD
+cumberland,CBD
 Central Bedfordshire Council,CBF
 Central Bedfordshire,CBF
 Central Bedfordshire UA,CBF
@@ -397,11 +400,15 @@ Dumfries and Galloway,DGY
 Dumfries & Galloway Council,DGY
 dumfries and galloway,DGY
 dumfries and galloway council,DGY
-Doncaster Metropolitan Borough Council,DNC
+City of Doncaster Council,DNC
 Doncaster,DNC
 doncaster,DNC
 doncaster district,DNC
 doncaster metropolitan borough council,DNC
+city of doncaster council,DNC
+city of doncaster,DNC
+doncaster city council,DNC
+doncaster city,DNC
 Dundee City Council,DND
 Dundee City,DND
 city of dundee,DND
@@ -422,6 +429,12 @@ Dorset Council,DST
 Dorset Council,DST
 Dorset,DST
 dorset,DST
+Devon and Torbay Combined County Authority,DTCA
+Devon and Torbay CA,DTCA
+Devon and Torbay Combined Authority,DTCA
+Devon & Torbay Combined County Authority,DTCA
+Devon & Torbay CA,DTCA
+Devon & Torbay Combined Authority,DTCA
 Dudley Metropolitan Borough Council,DUD
 Dudley,DUD
 dudley,DUD
@@ -507,6 +520,8 @@ eilean,ELS
 eilean siar,ELS
 na h-eileanan an iar,ELS
 western isles,ELS
+East Midlands Combined County Authority,EMCA
+East Midlands CC,EMCA
 London Borough of Enfield,ENF
 Enfield,ENF
 enfield,ENF
@@ -586,6 +601,8 @@ Gedling,GED
 Greater London Authority,GLA
 Greater London,GLA
 greater london,GLA
+Greater Lincolnshire Combined County Authority,GLCA
+Greater Lincolnshire CA,GLCA
 Glasgow City Council,GLG
 Glasgow City,GLG
 city of glasgow,GLG
@@ -718,6 +735,8 @@ haringey london boro,HRY
 london borough of haringey,HRY
 Huntingdonshire District Council,HUN
 Huntingdonshire,HUN
+Hull and East Yorkshire Mayoral Combined Authority,HYCA
+Yorkshire and The Humber CA,HYCA
 Hyndburn Borough Council,HYN
 Hyndburn,HYN
 Council of the Isles of Scilly,IOS
@@ -763,6 +782,7 @@ kingston upon hull,KHL
 kingston upon hull city of,KHL
 "kingston upon hull, city of",KHL
 kingston-upon-hull city council,KHL
+kingston-upon-hull,KHL
 Borough Council of Kings Lynn and West Norfolk,KIN
 Kings Lynn and West Norfolk,KIN
 King's Lynn & West Norfolk,KIN
@@ -808,6 +828,8 @@ Lambeth,LBH
 lambeth,LBH
 lambeth london boro,LBH
 london borough of lambeth,LBH
+Lancashire Combined County Authority,LCCA
+Lancashire CA,LCCA
 Leicester City Council,LCE
 Leicester,LCE
 Leicester City UA,LCE
@@ -972,6 +994,10 @@ North East Lincolnshire,NEL
 North East Lincolnshire UA,NEL
 north east lincolnshire,NEL
 north east lincolnshire council,NEL
+North East Mayoral Strategic Authority,NESA
+North East Mayoral Combined Authority,NESA
+North East MCA,NESA
+North East Strategic Authority,NESA
 Newcastle City Council,NET
 Newcastle upon Tyne,NET
 newcastle city council,NET
@@ -1119,6 +1145,9 @@ Casnewydd,NWP
 casnewydd,NWP
 newport,NWP
 newport city council,NWP
+North Yorkshire Council,NYE
+North Yorkshire,NYE
+north yorkshire,NYE
 North Yorkshire County Council,NYK
 North Yorkshire,NYK
 north yorkshire,NYK
@@ -1380,6 +1409,9 @@ South Lanarkshire Council,SLK
 South Lanarkshire,SLK
 south lanarkshire,SLK
 south lanarkshire council,SLK
+Somerset Council,SMT
+Somerset,SMT
+somerset,SMT
 Sunderland City Council,SND
 Sunderland,SND
 sunderland,SND
@@ -1573,6 +1605,9 @@ vale of glamorgan,VGL
 vale of glamorgan council,VGL
 Waverley Borough Council,WAE
 Waverley,WAE
+Westmorland and Furness Council,WAF
+Westmorland and Furness Council,WAF
+westmorland and furness Council,WAF
 Warwickshire County Council,WAR
 Warwickshire,WAR
 Watford Borough Council,WAT
@@ -1739,6 +1774,8 @@ Wyre,WYR
 wyre,WYR
 wyre council,WYR
 wyre district,WYR
+York and North Yorkshire Mayoral Combined Authority,YNYC
+York and North Yorkshire CA,YNYC
 City of York Council,YOR
 York,YOR
 York UA,YOR

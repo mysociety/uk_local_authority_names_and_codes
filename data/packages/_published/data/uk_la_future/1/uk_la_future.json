@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -26,7 +26,7 @@
             "title": "Lookup table for local authority names to local authority codes (includes future councils)",
             "description": "This is a lookup table for local authority names to local authority codes (includes future councils)",
             "custom": {
-                "row_count": 1786
+                "row_count": 1787
             },
             "name": "lookup_name_to_registry",
             "profile": "tabular-data-resource",
@@ -55,7 +55,7 @@
                     }
                 ]
             },
-            "hash": "145ce7d3c62abd1e18311294d77e8d7e",
+            "hash": "e9004ecca6da380deb525b19f5844915",
             "data": [
                 {
                     "la-name": "Armagh City, Banbridge and Craigavon Borough Council",
@@ -3187,6 +3187,10 @@
                 },
                 {
                     "la-name": "kingston-upon-hull city council",
+                    "local-authority-code": "KHL"
+                },
+                {
+                    "la-name": "kingston-upon-hull",
                     "local-authority-code": "KHL"
                 },
                 {
@@ -7403,22 +7407,7 @@
                         "type": "string",
                         "description": "A list of any gss codes for an area that apply to the former boundaries of a local authority.",
                         "constraints": {
-                            "unique": false,
-                            "enum": [
-                                "E06000048",
-                                "E07000097",
-                                "E07000100",
-                                "E07000101",
-                                "E07000104",
-                                "E08000020",
-                                "E47000005",
-                                "S12000009",
-                                "S12000015",
-                                "S12000024",
-                                "S12000044",
-                                "S12000046,S12000043",
-                                "nan"
-                            ]
+                            "unique": false
                         },
                         "example": "E06000048"
                     },
@@ -7661,7 +7650,7 @@
                 ]
             },
             "_sheet_order": 1,
-            "hash": "7e25104525e0aaae3209cd1bb9a6b423",
+            "hash": "1519a5a3f8ecb0dac123f261f44326f1",
             "data": [
                 {
                     "local-authority-code": "ABC",
@@ -9067,7 +9056,7 @@
                     "local-authority-code": "BNS",
                     "official-name": "Barnsley Metropolitan Borough Council",
                     "nice-name": "Barnsley",
-                    "gss-code": "E08000016",
+                    "gss-code": "E08000038",
                     "start-date": "1974-04-01",
                     "end-date": "",
                     "replaced-by": "",
@@ -9078,7 +9067,7 @@
                     "county-la": "",
                     "combined-authority": "SCR",
                     "alt-names": "Barnsley,barnsley,barnsley district,barnsley metropolitan borough council",
-                    "former-gss-codes": "",
+                    "former-gss-codes": "E08000016",
                     "notes": "",
                     "current-authority": true,
                     "BS-6879": "BNS",
@@ -11592,7 +11581,7 @@
                     "end-date": "",
                     "replaced-by": "",
                     "nation": "England",
-                    "region": "West Midlands",
+                    "region": "East Midlands",
                     "local-authority-type": "CTY",
                     "local-authority-type-name": "County",
                     "county-la": "",
@@ -15677,7 +15666,7 @@
                     "local-authority-type-name": "Unitary authority",
                     "county-la": "",
                     "combined-authority": "HYCA",
-                    "alt-names": "Kingston upon Hull,Kingston upon Hull, City of,Kingston Upon Hull UA,city of kingston upon hull,hull city,hull city council,kingston upon hull,kingston upon hull city of,kingston upon hull, city of,kingston-upon-hull city council",
+                    "alt-names": "Kingston upon Hull,Kingston upon Hull, City of,Kingston Upon Hull UA,city of kingston upon hull,hull city,hull city council,kingston upon hull,kingston upon hull city of,kingston upon hull, city of,kingston-upon-hull city council,kingston-upon-hull",
                     "former-gss-codes": "",
                     "notes": "",
                     "current-authority": true,
@@ -16392,7 +16381,7 @@
                     "end-date": "",
                     "replaced-by": "",
                     "nation": "England",
-                    "region": "Yorkshire and The Humber",
+                    "region": "East Midlands",
                     "local-authority-type": "CTY",
                     "local-authority-type-name": "County",
                     "county-la": "",
@@ -21987,7 +21976,7 @@
                     "local-authority-code": "SHF",
                     "official-name": "Sheffield City Council",
                     "nice-name": "Sheffield",
-                    "gss-code": "E08000019",
+                    "gss-code": "E08000039",
                     "start-date": "2005-06-08",
                     "end-date": "",
                     "replaced-by": "",
@@ -21998,7 +21987,7 @@
                     "county-la": "",
                     "combined-authority": "SCR",
                     "alt-names": "Sheffield,sheffield,sheffield city council,sheffield district",
-                    "former-gss-codes": "",
+                    "former-gss-codes": "E08000019",
                     "notes": "",
                     "current-authority": true,
                     "BS-6879": "SHF",
