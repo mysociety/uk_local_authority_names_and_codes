@@ -2,7 +2,7 @@
     "name": "uk_la_future",
     "title": "UK Local Authorities (including future)",
     "description": "A dataset that includes current and previous local authorities, as well as some planned but not in force yet\n",
-    "version": "1.11.0",
+    "version": "1.12.0",
     "keywords": [
         "UK Local data",
         "United Kingdom"
@@ -77,11 +77,12 @@
             "1.8.0": "Change in data for resource(s): uk_local_authorities_future",
             "1.9.0": "Change in data for resource(s): lookup_name_to_registry",
             "1.10.0": "Change in data for resource(s): lookup_name_to_registry",
-            "1.11.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future"
+            "1.11.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future",
+            "1.12.0": "Change in data for resource(s): lookup_name_to_registry,uk_local_authorities_future"
         },
         "datasette": {
             "about": "Info & Downloads",
-            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_11_0"
+            "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0"
         }
     },
     "resources": [
@@ -89,10 +90,10 @@
             "title": "Lookup table for local authority names to local authority codes (includes future councils)",
             "description": "This is a lookup table for local authority names to local authority codes (includes future councils)",
             "custom": {
-                "row_count": 1789,
+                "row_count": 1791,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_11_0#lookup_name_to_registry"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0#lookup_name_to_registry"
                 }
             },
             "path": "lookup_name_to_registry.csv",
@@ -124,16 +125,16 @@
                     }
                 ]
             },
-            "hash": "8e0f886b29891987524b67b828415417"
+            "hash": "e4fe073a96d10483144e2fd4c0ecdd41"
         },
         {
             "title": "UK Local Authorities (past/current/future)",
             "description": "Table of information about local authorities, and mapping between different ID schemes. Includes current, some past, and some future authorities.",
             "custom": {
-                "row_count": 475,
+                "row_count": 477,
                 "datasette": {
                     "about": "Info & Downloads",
-                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_11_0#uk_local_authorities_future"
+                    "about_url": "https://pages.mysociety.org/uk_local_authority_names_and_codes/datasets/uk_la_future/1_12_0#uk_local_authorities_future"
                 }
             },
             "path": "uk_local_authorities_future.csv",
@@ -203,6 +204,7 @@
                                 "2021-04-01",
                                 "2023-04-01",
                                 "2024-05-07",
+                                "2027-04-01",
                                 "nan"
                             ]
                         },
@@ -576,7 +578,7 @@
                 ]
             },
             "_sheet_order": 1,
-            "hash": "2e0e875f42966a0cc1522631d9b01c2e"
+            "hash": "579e517d2b5a7e6e91c26730ec7c4138"
         }
     ]
 }

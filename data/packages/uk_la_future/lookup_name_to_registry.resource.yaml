@@ -3,7 +3,7 @@ title: Lookup table for local authority names to local authority codes (includes
 description: This is a lookup table for local authority names to local authority
   codes (includes future councils)
 custom:
-  row_count: 1789
+  row_count: 1791
 path: lookup_name_to_registry.csv
 name: lookup_name_to_registry
 profile: tabular-data-resource
@@ -26,4 +26,4 @@ schema:
     constraints:
       unique: false
     example: ABC
-hash: 8e0f886b29891987524b67b828415417
+hash: e4fe073a96d10483144e2fd4c0ecdd41

@@ -3,7 +3,7 @@ description: Table of information about local authorities, and mapping between
   different ID schemes. Includes current, some past, and some future 
   authorities.
 custom:
-  row_count: 475
+  row_count: 477
 path: uk_local_authorities_future.csv
 name: uk_local_authorities_future
 profile: tabular-data-resource
@@ -59,6 +59,7 @@ schema:
       - '2021-04-01'
       - '2023-04-01'
       - '2024-05-07'
+      - '2027-04-01'
       - nan
     example: '2015-03-31'
   - name: replaced-by
@@ -342,4 +343,4 @@ schema:
       unique: false
     example: '100.0'
 _sheet_order: 1
-hash: 2e0e875f42966a0cc1522631d9b01c2e
+hash: 579e517d2b5a7e6e91c26730ec7c4138
