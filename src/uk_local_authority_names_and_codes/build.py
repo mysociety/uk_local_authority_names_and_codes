@@ -6,6 +6,7 @@ the various source files
 
 from datetime import datetime
 from pathlib import Path
+from shutil import copyfile
 
 import nbformat
 import pandas as pd
@@ -141,7 +142,7 @@ def create_legacy_compatible():
     to_json_and_csv(df, data_dir, "uk_local_authorities")
 
 
-def create_name_lookup(future: bool = False):
+def create_name_lookup(future: bool = False) -> None:
     """
     Create a lookup from all variations of name to the single canonical three-letter-code
     """
@@ -169,7 +170,10 @@ def create_name_lookup(future: bool = False):
         .reset_index()
     )
     ndf = ndf[ndf.columns[::-1]]
-    ndf.to_csv(Path(out_dir, "lookup_name_to_registry.csv"), index=False)
+    lookup = out_dir / "lookup_name_to_registry.csv"
+    ndf.to_csv(lookup, index=False)
+    if not future:
+        copyfile(lookup, data_dir / lookup.name)
 
 
 def create_gss_lookup():
