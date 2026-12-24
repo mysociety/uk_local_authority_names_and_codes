@@ -30,12 +30,25 @@ future_package = Path(top_level, "data", "packages", "uk_la_future")
 data_dir = Path(top_level, "data")
 
 
-def to_json_and_csv(df: pd.DataFrame, directory: Path, filename: str):
+def pipe_separated_aliases(names: list[str]) -> str:
     """
-    Save the json and csv to the directory
+    Encode aliases so each name can be recovered by splitting on a pipe.
+    """
+    for name in names:
+        if not name or "|" in name:
+            raise ValueError(
+                f"Cannot encode alternative name {name!r} in alt-names-pipe-separated"
+            )
+    return "|".join(names)
+
+
+def to_json_and_csv(df: pd.DataFrame, directory: Path, filename: str) -> None:
+    """
+    Keep arrays in JSON and append a lossless alternative to the legacy CSV field.
     """
     df.to_json(Path(directory, f"{filename}.json"), orient="records", indent=4)
 
+    df["alt-names-pipe-separated"] = df["alt-names"].apply(pipe_separated_aliases)
     df["alt-names"] = df["alt-names"].apply(",".join)
     df["former-gss-codes"] = df["former-gss-codes"].apply(",".join)
 

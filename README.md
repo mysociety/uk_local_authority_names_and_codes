@@ -22,6 +22,15 @@ The output files available are in the `data` directory:
 * `lookup_gss_to_registry.csv` file converts from present and former GSS LAD codes (which refer to the boundary shape rather than the authority to the canonical code. 
 * `lookup_lsoa_to_registry.csv` lookup from lsoa/datazone/soa to *current* local authority. 
 
+## Reading alternative names
+
+In both register CSVs and the legacy CSV, split `alt-names-pipe-separated` on
+`|` to get individual names. A blank cell means there are no alternative names.
+For example, `Armagh City, Banbridge and Craigavon` is a single name.
+The original `alt-names` column still uses commas for compatibility.
+
+In the standalone register JSON files, `alt-names` is already an array.
+
 ## Testing offline
 
 Initialise the submodule, then build and validate both packages with uv.
