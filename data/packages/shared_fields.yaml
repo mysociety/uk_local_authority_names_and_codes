@@ -1,0 +1,215 @@
+shared_fields:
+  la-name:
+    type: string
+    description: >-
+      An official or alternative council name, including variations in spelling
+      and capitalisation. A search that ignores case may find the same council
+      more than once. The dates when each name was in use are unknown.
+  local-authority-code:
+    type: string
+    custom:
+      concept: mysoc:local-authority-code
+      identifier:
+        scheme: mysoc:local-authority
+        role: subject
+  official-name:
+    type: string
+    description: >-
+      The council’s full name as recorded in the register. It may differ from
+      the legal name. The register does not show when each name was in use.
+  nice-name:
+    type: string
+    description: >-
+      A shorter name for the council, such as Somerset. Several councils may
+      share it.
+  gss-code:
+    type: string
+    description: >-
+      The main statistical geography code (GSS code) for the area the council
+      serves or last served. The register covers several tiers of government,
+      including counties and combined authorities. Boundary years vary across
+      councils. A blank means no code is available.
+    custom:
+      identifier:
+        scheme: mysoc:gss-lad-unknown
+        role: geography
+  start-date:
+    type: string
+    description: >-
+      The first day the council is treated as active (YYYY-MM-DD). A blank means
+      the start date is unknown, so the register alone cannot establish how far
+      back the council existed.
+  end-date:
+    type: string
+    description: >-
+      The date from which the register treats the council as inactive
+      (YYYY-MM-DD). A blank means no end date is recorded in this package. Some
+      councils have an end date one day before their successor’s start date.
+  replaced-by:
+    type: string
+    description: >-
+      The mySociety codes of the councils that took over, or are due to take
+      over, from this council. Commas separate multiple successors. A blank
+      means no successor is listed. Where responsibilities or areas changed,
+      these links alone cannot tell you how to divide historical figures.
+    custom:
+      identifier:
+        scheme: mysoc:local-authority
+        role: successor
+        multiple: true
+        separator: ','
+  nation:
+    type: string
+    description: >-
+      The UK nation in which the council is based.
+  region:
+    type: string
+    description: >-
+      The region for councils in England, or the nation for councils elsewhere
+      in the UK.
+  local-authority-type:
+    type: string
+    description: >-
+      An abbreviation for the type of council, such as CTY for a county council,
+      NMD for a non-metropolitan district or UA for a unitary authority. The
+      local-authority-type-name column gives the full label.
+  local-authority-type-name:
+    type: string
+    description: >-
+      The type of local authority, such as a London borough or a county council.
+  county-la:
+    type: string
+    description: >-
+      The mySociety code of the county council that provides upper-tier services
+      in the same area, where recorded. The register gives no dates for this
+      relationship.
+    custom:
+      identifier:
+        scheme: mysoc:local-authority
+        role: overlapping-county
+  combined-authority:
+    type: string
+    description: >-
+      The mySociety code of the combined authority or strategic regional
+      authority covering the same area, where recorded. The register gives no
+      dates for membership.
+    custom:
+      identifier:
+        scheme: mysoc:local-authority
+        role: combined-authority
+  alt-names:
+    type: string
+    description: >-
+      Alternative names separated by commas. Some names contain commas
+      themselves, so the alt-names-pipe-separated column is more reliable for
+      separating individual names.
+  former-gss-codes:
+    type: string
+    description: >-
+      Earlier GSS codes for areas served by this council, separated by commas.
+      The dates when each boundary applied are unknown. A blank means no former
+      codes are recorded.
+    custom:
+      identifier:
+        scheme: mysoc:gss-lad-unknown
+        role: former-geography
+        multiple: true
+        separator: ','
+  notes:
+    type: string
+    description: Any notes on columns or values that require special interpretation.
+  current-authority:
+    type: boolean
+    description: >-
+      Whether the council was active when this edition of the register was
+      produced. The register counts a council as active from its start date up
+      to, but excluding, its end date. A missing date leaves that end of the
+      period open.
+  BS-6879:
+    type: string
+    description: >-
+      The council’s code under the BS 6879 standard. This may differ from its
+      mySociety code.
+  ecode:
+    type: string
+    description: A code for local authorities used in financial documents.
+  even-older-register-and-code:
+    type: string
+    description: A combination of register and code used in the former official
+      registers.
+  gov-uk-slug:
+    type: string
+    description: >-
+      The part of a GOV.UK web address that identifies the council.
+  area:
+    type: number
+    description: >-
+      The area covered by the council, in square kilometres.
+  pop-2020:
+    type: number
+    description: The estimated number of people living in the local authority in 2020.
+  x:
+    type: number
+    description: >-
+      The x coordinate of the centre of the council area.
+  y:
+    type: number
+    description: >-
+      The y coordinate of the centre of the council area.
+  lat:
+    type: number
+    description: >-
+      The latitude of the centre of the council area.
+  long:
+    type: number
+    description: >-
+      The longitude of the centre of the council area.
+  powers:
+    type: string
+    description: >-
+      A grouping of councils by the services they provide. County and district
+      councils can serve the same residents, so adding figures across both tiers
+      can count people twice.
+  lower-or-unitary:
+    type: boolean
+    description: >-
+      Whether the council is a lower-tier or unitary authority. This includes
+      Northern Ireland districts and excludes counties, combined authorities and
+      strategic regional authorities.
+  mapit-area-code:
+    type: string
+    description: >-
+      The code for the type of area used by MapIt, where available.
+  ofcom:
+    type: string
+    description: Variant on snac authority code used in coding survey responses
+  old-ons-la-code:
+    type: string
+    description: Old ONS code for local authorities.
+  old-register-and-code:
+    type: string
+    description: A lookup to the paired register and code on the former register
+      project.
+  open-council-data-id:
+    type: number
+    description: >-
+      The council’s identifier on opencouncildata.co.uk.
+  os-file:
+    type: string
+    description: >-
+      The council name used in some Ordnance Survey datasets.
+  os:
+    type: number
+    description: >-
+      The numeric identifier assigned by Ordnance Survey.
+  snac:
+    type: string
+    description: Old ONS Standard Names and Codes code
+  wdtk-id:
+    type: number
+    description: >-
+      The council’s identifier on WhatDoTheyKnow.
+  alt-names-pipe-separated:
+    type: string
+    description: Alternative names separated by pipes (|). A blank cell means there
+      are no alternative names.

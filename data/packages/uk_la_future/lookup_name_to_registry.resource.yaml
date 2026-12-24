@@ -1,7 +1,11 @@
 title: Lookup table for local authority names to local authority codes (includes
   future councils)
-description: This is a lookup table for local authority names to local authority
-  codes (includes future councils)
+description: >-
+  Official and alternative names for current, former and planned UK councils,
+  with one row for each name and council code pairing. Several councils can
+  share a name. For example, Somerset can mean Somerset County Council or
+  Somerset Council. The date, location and type of council can help distinguish
+  them.
 custom:
   row_count: 1789
 path: lookup_name_to_registry.csv
@@ -15,15 +19,20 @@ schema:
   fields:
   - name: la-name
     type: string
-    description: Local authority name
     constraints:
       unique: false
     example: Aberdeen City
   - name: local-authority-code
     type: string
-    description: Local authority code (three letters for standard councils, four
-      letters for combined authorities)
     constraints:
       unique: false
     example: ABC
+  primaryKey:
+  - la-name
+  - local-authority-code
+  foreignKeys:
+  - fields: local-authority-code
+    reference:
+      resource: uk_local_authorities_future
+      fields: local-authority-code
 hash: bf385da8f9a6c0e4212fe0da2a10d136
